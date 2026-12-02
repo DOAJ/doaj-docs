@@ -71,7 +71,6 @@ Branches with documentation available:
 * [feature/3762_ci_test_failures](feature/3762_ci_test_failures/README.md)
 * [feature/ewp_4320_form](feature/ewp_4320_form/README.md)
 * [feature/ewp_4453_legacy_bindings](feature/ewp_4453_legacy_bindings/README.md)
-* [feature/3985_references_article_metadata](feature/3985_references_article_metadata/README.md)
 * [feature/3942_passwordless_login](feature/3942_passwordless_login/README.md)
 * [feature/4169_account_details](feature/4169_account_details/README.md)
 * [feature/4370_tooltip_pub_app](feature/4370_tooltip_pub_app/README.md)

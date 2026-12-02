@@ -77,17 +77,40 @@ B.4.12.2.,Admin,,Confirm only one article with DOI 10.1234/500 and fulltext URL 
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## B.5,----------,## Check button linking to the article's page,----------
-B.5.1.,Admin,"Click ""See this article in doaj"" button under the article's title on the left",
-B.5.1.1.,Admin,,The article's public page is opened in a new tab
-B.5.1.2.,Admin,,"On the article's public page at the top the button ""Edit this article"" is shown"
-B.5.2.,Admin,"Click ""Edit this article"" button",
-B.5.2.1.,Admin,,The artcile's admin metadata form is opened in a new tab with correct data
-B.5.3.,Admin,Confirm above buttons are shown only for admin user. Log out from admin account and log in as publisher,
-B.5.4.,Admin,Navigate to the article's public page as a publisher,
-B.5.4.1.,Admin,,"The button ""Edit this article"" is not displayed"
-B.5.5.,Admin,Log out,
-B.5.6.,Admin,Navigate to the article's public page as an anonymous user,
-B.5.6.1.,Admin,,"The button ""Edit this article"" is not displayed"
+## B.5,----------,## Editing the article references,----------
+,,"Setup: Use the article_references testdrive to setup for this test at /testdrive/article_references, and log in as the admin account specified by the testdrive result.  The testdrive's ""article_with_references"" has the 4 references, and an ""admin_edit"" link to its metadata form",
+,,Setup: At the end of the test please use the 'teardown' link provided by the testdrive to remove test assets from the system,
+,,"Setup: Alternatively, ensure that an article with references is in DOAJ, e.g. by uploading the test resource file ""with_references.xml"" as a publisher",
+B.5.1.,Admin,"Go to admin journal and articles search, find the article ""References!"" and click ""Edit this article""
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/develop/doajtest/xml_upload_test_package/DOAJ/with_references.xml",
+B.5.2.,Admin,"Find the ""References"" field",
+B.5.2.1.,Admin,,"The field is a multi-line textarea, with the help text ""One reference per line"""
+B.5.2.2.,Admin,,"The 4 references of the article are shown, one per line, in the order they were uploaded"
+B.5.3.,Admin,"Add a new reference on a new line, change the text of the first reference, and delete the last reference",
+B.5.4.,Admin,"Click ""Update Article"" button",
+B.5.4.1.,Admin,,"Green banner saying ""Article created/updated"" is shown at the top of the page."
+B.5.5.,Admin,Reload the article metadata form,
+B.5.5.1.,Admin,,"The ""References"" field shows your changes - the edited first reference, the new reference and no deleted reference"
+B.5.6.,Admin,Open the article's public page,
+B.5.6.1.,Admin,,"The ""References"" section shows the same references, in the same order, as the form"
+B.5.7.,Admin,"Go back to the article metadata form, clear the ""References"" field completely and click ""Update Article""",
+B.5.8.,Admin,Open the article's public page,
+B.5.8.1.,Admin,,"No ""References"" section is shown on the page"
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## B.6,----------,## Check button linking to the article's page,----------
+B.6.1.,Admin,"Click ""See this article in doaj"" button under the article's title on the left",
+B.6.1.1.,Admin,,The article's public page is opened in a new tab
+B.6.1.2.,Admin,,"On the article's public page at the top the button ""Edit this article"" is shown"
+B.6.2.,Admin,"Click ""Edit this article"" button",
+B.6.2.1.,Admin,,The artcile's admin metadata form is opened in a new tab with correct data
+B.6.3.,Admin,Confirm above buttons are shown only for admin user. Log out from admin account and log in as publisher,
+B.6.4.,Admin,Navigate to the article's public page as a publisher,
+B.6.4.1.,Admin,,"The button ""Edit this article"" is not displayed"
+B.6.5.,Admin,Log out,
+B.6.6.,Admin,Navigate to the article's public page as an anonymous user,
+B.6.6.1.,Admin,,"The button ""Edit this article"" is not displayed"
 ----------,----------,----------,----------
 
