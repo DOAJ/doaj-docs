@@ -99,7 +99,6 @@ Branches with documentation available:
 * [feature/2024-12-05_auto_anon_import](feature/2024-12-05_auto_anon_import/README.md)
 * [feature/asynchronous_ris](feature/asynchronous_ris/README.md)
 * [feature/3498_async_articles_bulk_api](feature/3498_async_articles_bulk_api/README.md)
-* [feature/1474_huey_error_timestamps](feature/1474_huey_error_timestamps/README.md)
 * [feature/4365_duplicate_journal_url](feature/4365_duplicate_journal_url/README.md)
 * [feature/4076_state_machine_prototype](feature/4076_state_machine_prototype/README.md)
 * [feature/4217_subject_classifications_report](feature/4217_subject_classifications_report/README.md)
