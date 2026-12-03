@@ -34,6 +34,7 @@ Branches with documentation available:
 * [feature/2861_abstract_rich_text](feature/2861_abstract_rich_text/README.md)
 * [feature/3356_restructure_templates](feature/3356_restructure_templates/README.md)
 * [feature/testbook_enhancements](feature/testbook_enhancements/README.md)
+* [feature/4218_crdc](feature/4218_crdc/README.md)
 * [feature/4187_DOI_Normalisation](feature/4187_DOI_Normalisation/README.md)
 * [feature/4328_linter](feature/4328_linter/README.md)
 * [feature/4184_account_throws_error](feature/4184_account_throws_error/README.md)
