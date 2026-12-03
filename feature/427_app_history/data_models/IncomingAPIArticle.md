@@ -47,6 +47,9 @@ The JSON structure of the model is as follows:
             }
         ],
         "month": "string",
+        "reference": [
+            "string"
+        ],
         "subject": [
             {
                 "code": "string",
@@ -57,10 +60,10 @@ The JSON structure of the model is as follows:
         "title": "string",
         "year": "string"
     },
-    "created_date": "2026-11-24T13:00:48Z",
+    "created_date": "2026-12-03T17:00:22Z",
     "es_type": "string",
     "id": "string",
-    "last_updated": "2026-11-24T13:00:48Z"
+    "last_updated": "2026-12-03T17:00:22Z"
 }
 ```
 
@@ -90,6 +93,7 @@ Each of the fields is defined as laid out in the table below.  All fields are op
 | bibjson.link.type | The link type.  Should contain "fulltext" and point to the article fulltext URL in bibjson.link.url | str |  |  |
 | bibjson.link.url | The url | str | URL |  |
 | bibjson.month | Month of publication for this article | str |  |  |
+| bibjson.reference |  | str |  |  |
 | bibjson.subject.code | Library of Congress Subject Code.  You can retrieve this value from DOAJ, and it will be **populated for you** when an article is created | str |  |  |
 | bibjson.subject.scheme | Library of Congress Subject Scheme.  You can retrieve this value from DOAJ, and it will be **populated for you** when an article is created | str |  |  |
 | bibjson.subject.term | Library of Congress Subject Term.  You can retrieve this value from DOAJ, and it will be **populated for you** when an article is created | str |  |  |

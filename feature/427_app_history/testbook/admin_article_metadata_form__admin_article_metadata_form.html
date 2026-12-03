@@ -805,8 +805,217 @@
 
 
     <h2>
+        <a id="editing_the_article_references"></a>
+        5. Editing the article references
+        <button type="button" class="add-remove"
+                data-target="admin_article_metadata_form/admin_article_metadata_form/editing_the_article_references"
+                data-action="add"
+                data-add="Add"
+                data-remove="Remove">Add</button>
+    </h2>
+
+    
+
+    
+    <strong>Test context</strong>
+    <ul>
+    
+        <li>role: Admin</li>
+    
+        <li>testdrive: article_references</li>
+    
+    </ul>
+    
+
+
+    
+    <div class="setup"><strong>Setup</strong>:
+        
+            <p>Use the article_references testdrive to setup for this test at /testdrive/article_references, and log in as the admin account specified by the testdrive result.  The testdrive&#39;s &#34;article_with_references&#34; has the 4 references, and an &#34;admin_edit&#34; link to its metadata form</p>
+        
+            <p>At the end of the test please use the &#39;teardown&#39; link provided by the testdrive to remove test assets from the system</p>
+        
+            <p>Alternatively, ensure that an article with references is in DOAJ, e.g. by uploading the test resource file &#34;with_references.xml&#34; as a publisher</p>
+        
+    </div>
+    
+
+    <table>
+        <thead>
+            <tr>
+                <td id="step_id" style="width: 1%">ID</td>
+                <td id="action">Action</td>
+                <td id="result">Expected Result</td>
+                <td style="width: 1%">&nbsp;</td>
+            </tr>
+        </thead>
+        <tbody>
+        
+        
+            <tr>
+                <td>B.5.1</td>
+                <td>
+                    Go to admin journal and articles search, find the article "References!" and click "Edit this article"
+                    
+                    
+                    <br><br>Test Resource: <a href="https://raw.githubusercontent.com/DOAJ/doaj/feature/427_app_history/doajtest/xml_upload_test_package/DOAJ/with_references.xml" target="_blank">https://raw.githubusercontent.com/DOAJ/doaj/feature/427_app_history/doajtest/xml_upload_test_package/DOAJ/with_references.xml</a>
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>B.5.2</td>
+                <td>
+                    Find the "References" field
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>B.5.2.1</td>
+                        <td>&nbsp;</td>
+                        <td>The field is a multi-line textarea, with the help text &#34;One reference per line&#34;</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+                    <tr>
+                        <td>B.5.2.2</td>
+                        <td>&nbsp;</td>
+                        <td>The 4 references of the article are shown, one per line, in the order they were uploaded</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>B.5.3</td>
+                <td>
+                    Add a new reference on a new line, change the text of the first reference, and delete the last reference
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>B.5.4</td>
+                <td>
+                    Click "Update Article" button
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>B.5.4.1</td>
+                        <td>&nbsp;</td>
+                        <td>Green banner saying &#34;Article created/updated&#34; is shown at the top of the page.</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>B.5.5</td>
+                <td>
+                    Reload the article metadata form
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>B.5.5.1</td>
+                        <td>&nbsp;</td>
+                        <td>The &#34;References&#34; field shows your changes - the edited first reference, the new reference and no deleted reference</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>B.5.6</td>
+                <td>
+                    Open the article's public page
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>B.5.6.1</td>
+                        <td>&nbsp;</td>
+                        <td>The &#34;References&#34; section shows the same references, in the same order, as the form</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>B.5.7</td>
+                <td>
+                    Go back to the article metadata form, clear the "References" field completely and click "Update Article"
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>B.5.8</td>
+                <td>
+                    Open the article's public page
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>B.5.8.1</td>
+                        <td>&nbsp;</td>
+                        <td>No &#34;References&#34; section is shown on the page</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+        </tbody>
+    </table>
+
+    <hr>
+
+
+    <h2>
         <a id="check_button_linking_to_the_articles_page"></a>
-        5. Check button linking to the article&#39;s page
+        6. Check button linking to the article&#39;s page
         <button type="button" class="add-remove"
                 data-target="admin_article_metadata_form/admin_article_metadata_form/check_button_linking_to_the_articles_page"
                 data-action="add"
@@ -841,7 +1050,7 @@
         
         
             <tr>
-                <td>B.5.1</td>
+                <td>B.6.1</td>
                 <td>
                     Click "See this article in doaj" button under the article's title on the left
                     
@@ -854,14 +1063,14 @@
                 
                 
                     <tr>
-                        <td>B.5.1.1</td>
+                        <td>B.6.1.1</td>
                         <td>&nbsp;</td>
                         <td>The article&#39;s public page is opened in a new tab</td>
                         <td><input type="checkbox"></td>
                     </tr>
                 
                     <tr>
-                        <td>B.5.1.2</td>
+                        <td>B.6.1.2</td>
                         <td>&nbsp;</td>
                         <td>On the article&#39;s public page at the top the button &#34;Edit this article&#34; is shown</td>
                         <td><input type="checkbox"></td>
@@ -870,7 +1079,7 @@
             
         
             <tr>
-                <td>B.5.2</td>
+                <td>B.6.2</td>
                 <td>
                     Click "Edit this article" button
                     
@@ -883,7 +1092,7 @@
                 
                 
                     <tr>
-                        <td>B.5.2.1</td>
+                        <td>B.6.2.1</td>
                         <td>&nbsp;</td>
                         <td>The artcile&#39;s admin metadata form is opened in a new tab with correct data</td>
                         <td><input type="checkbox"></td>
@@ -892,7 +1101,7 @@
             
         
             <tr>
-                <td>B.5.3</td>
+                <td>B.6.3</td>
                 <td>
                     Confirm above buttons are shown only for admin user. Log out from admin account and log in as publisher
                     
@@ -904,7 +1113,7 @@
             
         
             <tr>
-                <td>B.5.4</td>
+                <td>B.6.4</td>
                 <td>
                     Navigate to the article's public page as a publisher
                     
@@ -917,7 +1126,7 @@
                 
                 
                     <tr>
-                        <td>B.5.4.1</td>
+                        <td>B.6.4.1</td>
                         <td>&nbsp;</td>
                         <td>The button &#34;Edit this article&#34; is not displayed</td>
                         <td><input type="checkbox"></td>
@@ -926,7 +1135,7 @@
             
         
             <tr>
-                <td>B.5.5</td>
+                <td>B.6.5</td>
                 <td>
                     Log out
                     
@@ -938,7 +1147,7 @@
             
         
             <tr>
-                <td>B.5.6</td>
+                <td>B.6.6</td>
                 <td>
                     Navigate to the article's public page as an anonymous user
                     
@@ -951,7 +1160,7 @@
                 
                 
                     <tr>
-                        <td>B.5.6.1</td>
+                        <td>B.6.6.1</td>
                         <td>&nbsp;</td>
                         <td>The button &#34;Edit this article&#34; is not displayed</td>
                         <td><input type="checkbox"></td>
