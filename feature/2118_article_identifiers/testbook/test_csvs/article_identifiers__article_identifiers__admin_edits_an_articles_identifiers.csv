@@ -1,0 +1,24 @@
+----------,----------,----------,----------
+## M.2,----------,## Admin edits an article's identifiers,----------
+M.2.1.,admin,Log in as the admin given on the testdrive page,
+M.2.2.,admin,"Follow the ""admin_edit"" link for ""article_with_identifiers"" on the testdrive page",
+M.2.2.1.,admin,,"The Identifiers section has one row per identifier, 7 in total"
+M.2.2.2.,admin,,"The HANDLE, ARK, URN, DOR and PURL rows have that type selected in the dropdown"
+M.2.2.3.,admin,,"The ""local id"" row has ""Other"" selected and its free-text Type field shows ""local id"""
+M.2.2.4.,admin,,"The eLocation ID field shows ""e1001"""
+M.2.2.5.,admin,,The DOI field still shows the article's DOI
+M.2.3.,admin,"Without changing anything, click the button to save the article",
+M.2.3.1.,admin,,The article is saved
+M.2.3.2.,admin,,"On reloading the page, all 7 identifier rows and the eLocation ID are still there with the same types and values"
+M.2.4.,admin,"Remove the URN row and change the PURL value to ""purl.org/missing-scheme""",
+M.2.5.,admin,Save the article,
+M.2.5.1.,admin,,"The article is not saved; under the PURL row there is the error ""A PURL must be a full URL starting with http:// or https://"""
+M.2.6.,admin,"Change the PURL value to ""https://purl.org/doaj/testdrive/edited"" and save",
+M.2.6.1.,admin,,The article is saved
+M.2.6.2.,admin,,"On reloading the page, there are 6 identifier rows (no URN) and the PURL shows the new value"
+M.2.7.,admin,"Follow the ""admin_edit"" link for ""article_without_identifiers"" on the testdrive page",
+M.2.7.1.,admin,,The Identifiers section has a single empty row
+M.2.8.,admin,"Add a DOR identifier ""20.1001.1.12345678.2024.9.9.9.9"" and save the article",
+M.2.8.1.,admin,,The article is saved
+M.2.8.2.,admin,,"The article's public page (""public_page"" link on the testdrive page) lists the DOR as plain text"
+----------,----------,----------,----------

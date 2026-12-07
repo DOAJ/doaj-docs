@@ -1,0 +1,47 @@
+----------,----------,----------,----------
+## M.1,----------,## Publisher adds identifiers using the article metadata form,----------
+M.1.1.,publisher,"Run the testdrive for article_identifiers. Keep the testdrive page open; it lists the accounts, the journal and the articles used in these tests
+
+http://testdoaj.cottagelabs.com//testdrive/article_identifiers",
+M.1.2.,publisher,Log in as the publisher given on the testdrive page,
+M.1.3.,publisher,"Go to the ""Enter Article Metadata"" tab in the ""Publisher Area""
+
+http://testdoaj.cottagelabs.com//publisher/metadata",
+M.1.3.1.,publisher,,"Below the Full-Text URL and DOI fields there is an ""Identifiers"" section with one empty row"
+M.1.3.2.,publisher,,"The row has a ""Select type"" dropdown, an empty identifier field and a ""Remove Identifier"" button"
+M.1.3.3.,publisher,,"The ""Remove Identifier"" button is hidden while there is only one row"
+M.1.3.4.,publisher,,"Under ""Location(s)"" there is an ""eLocation ID"" field next to the Start and End page fields"
+M.1.4.,publisher,Open the identifier type dropdown,
+M.1.4.1.,publisher,,"The options are ""Select type"", HANDLE, ARK, URN, DOR, PURL and Other"
+M.1.4.2.,publisher,,DOI is not offered (the DOI has its own field)
+M.1.5.,publisher,"Select ""Other""",
+M.1.5.1.,publisher,,"A free-text ""Type"" field appears next to the dropdown"
+M.1.6.,publisher,Select HANDLE instead,
+M.1.6.1.,publisher,,"The free-text ""Type"" field is hidden again"
+M.1.7.,publisher,"Click ""Add More Identifiers"" twice",
+M.1.7.1.,publisher,,"Two more empty rows are added, each with its own ""Remove Identifier"" button"
+M.1.8.,publisher,"Click ""Remove Identifier"" on the last row",
+M.1.8.1.,publisher,,That row is removed and the other rows keep what was entered in them
+M.1.9.,publisher,"Fill in a title, an author, the Full-Text URL ""https://example.com/testdrive/form-1"", select the testdrive journal's Print and Online ISSNs, and enter the eLocation ID ""e42""",
+M.1.10.,publisher,"Fill in the identifier rows: row 1 HANDLE ""not-a-handle""; row 2 left empty",
+M.1.11.,publisher,"Click ""Add Article""",
+M.1.11.1.,publisher,,The article is not created
+M.1.11.2.,publisher,,"Under row 1 there is the error ""A Handle is a prefix of digits and dots, a ""/"", and a suffix, e.g. 20.500.12345/678"""
+M.1.12.,publisher,"Change row 1 to HANDLE ""20.500.12345/form-1"". In row 2 select ARK and leave the identifier empty",
+M.1.13.,publisher,"Click ""Add Article""",
+M.1.13.1.,publisher,,The article is not created
+M.1.13.2.,publisher,,"Under the Identifiers section there is the error ""Please provide both the type and the identifier value. DOI, ISSN and eLocation ID have their own fields and cannot be added here."""
+M.1.14.,publisher,"In row 2 select ""Other"", type ""doi"" into the free-text Type field and enter ""10.1234/sneaky""",
+M.1.15.,publisher,"Click ""Add Article""",
+M.1.15.1.,publisher,,"The article is not created, and the same Identifiers error is shown (DOI cannot be added as an ""Other"" identifier)"
+M.1.16.,publisher,"Change row 2 to HANDLE ""20.500.12345/form-2"". Add three more rows: ARK ""ark:/12345/form"", URN ""urn:nbn:de:1234-form"" and ""Other"" with Type ""Local ID"" and value ""LOCAL-FORM-1""",
+M.1.17.,publisher,"Click ""Add Article""",
+M.1.17.1.,publisher,,"The confirmation message ""Article created/updated"" is shown, with a link to the new article"
+M.1.18.,publisher,Follow the link to the new article's public page,
+M.1.18.1.,publisher,,"Both Handles are listed under the heading ""Handle"", each linking to https://hdl.handle.net/..."
+M.1.18.2.,publisher,,"The ARK is listed under ""ARK"", linking to https://n2t.net/ark:/12345/form"
+M.1.18.3.,publisher,,"The URN is listed under ""URN"" as plain text (no link)"
+M.1.18.4.,publisher,,"The ""Other"" identifier is listed under ""local id"" as plain text"
+M.1.18.5.,publisher,,"""eLocation ID"" shows ""e42"""
+M.1.18.6.,publisher,,"The DOI field was left empty, so no DOI is shown"
+----------,----------,----------,----------

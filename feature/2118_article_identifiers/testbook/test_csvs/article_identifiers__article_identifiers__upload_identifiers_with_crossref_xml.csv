@@ -1,0 +1,18 @@
+----------,----------,----------,----------
+## M.5,----------,## Upload identifiers with Crossref XML,----------
+M.5.1.,publisher,"Log in as the publisher given on the testdrive page and go to the ""Upload Article XML"" tab
+
+http://testdoaj.cottagelabs.com//publisher/uploadfile",
+M.5.2.,publisher,"Upload the file ""identifiers.xml"" from the Crossref 4.4.2 folder in resources, choosing the Crossref 4.4.2 schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/4.4.2/identifiers.xml",
+M.5.2.1.,publisher,,"After processing, the upload is successful and one article was created"
+M.5.3.,publisher,"Open the public page of the article ""Identifiers uploaded from Crossref 4.4.2 XML""",
+M.5.3.1.,publisher,,"It lists an ""article_number"" identifier ""AN-4.4.2"" and a ""pii"" identifier ""S0000-0000(24)4.4.2-X"", as plain text"
+M.5.3.2.,publisher,,"""eLocation ID"" shows ""e4.4.2"" (the publisher_item eLocator)"
+M.5.3.3.,publisher,,"The DOI is still ""10.1234/td-ids-crossref-4.4.2"""
+M.5.4.,publisher,"Repeat with ""identifiers.xml"" from the Crossref 5.3.1 folder, choosing the Crossref 5.3.1 schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/5.3.1/identifiers.xml",
+M.5.4.1.,publisher,,"The article ""Identifiers uploaded from Crossref 5.3.1 XML"" shows ""article_number"" AN-5.3.1, ""pii"" S0000-0000(24)5.3.1-X and eLocation ID ""e5.3.1"""
+----------,----------,----------,----------

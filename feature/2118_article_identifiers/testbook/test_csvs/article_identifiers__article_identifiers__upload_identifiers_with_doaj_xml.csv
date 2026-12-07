@@ -1,0 +1,24 @@
+----------,----------,----------,----------
+## M.4,----------,## Upload identifiers with DOAJ XML,----------
+M.4.1.,publisher,"Log in as the publisher given on the testdrive page and go to the ""Upload Article XML"" tab
+
+http://testdoaj.cottagelabs.com//publisher/uploadfile",
+M.4.2.,publisher,"Upload the file ""identifiers.xml"" from the DOAJ folder in resources, choosing the DOAJ schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/DOAJ/identifiers.xml",
+M.4.2.1.,publisher,,The file is accepted for processing
+M.4.3.,publisher,Wait for the upload to be processed (refresh the page) and check its status in the upload history,
+M.4.3.1.,publisher,,"The status is ""successfully processed"" and one article was created"
+M.4.4.,publisher,"Find the article ""Identifiers uploaded from DOAJ XML"" (e.g. from the journal's ToC, linked on the testdrive page) and open its public page",
+M.4.4.1.,publisher,,"It lists two Handles, an ARK, a URN, a DOR, a PURL and a ""local id"" identifier"
+M.4.4.2.,publisher,,"""eLocation ID"" shows ""e2024"""
+M.4.5.,publisher,"Upload the file ""identifiers_invalid_format.xml"" from the DOAJ folder in resources
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/DOAJ/identifiers_invalid_format.xml",
+M.4.5.1.,publisher,,"After processing, the upload has failed"
+M.4.5.2.,publisher,,"The reason given includes 'Invalid HANDLE identifier ""not-a-handle""'"
+M.4.6.,publisher,"Upload the file ""identifiers_invalid_type.xml"" from the DOAJ folder in resources
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/DOAJ/identifiers_invalid_type.xml",
+M.4.6.1.,publisher,,"The upload fails schema validation (the identifier type ""doi"" is not allowed; DOIs go in the doi element)"
+----------,----------,----------,----------

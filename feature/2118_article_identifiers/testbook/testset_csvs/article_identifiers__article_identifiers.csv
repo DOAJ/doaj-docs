@@ -1,0 +1,154 @@
+Step Number,User/User Role,Action,Expected Test Results,Testers feedback on script
+~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
+~~~~~~~~~~,~~~~~~~~~~,# Article Identifiers: Article Identifiers,~~~~~~~~~~
+~~~~~~~~~~,~~~~~~~~~~,article_identifiers/article_identifiers,~~~~~~~~~~
+~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
+----------,----------,----------,----------
+## M.1,----------,## Publisher adds identifiers using the article metadata form,----------
+M.1.1.,publisher,"Run the testdrive for article_identifiers. Keep the testdrive page open; it lists the accounts, the journal and the articles used in these tests
+
+http://testdoaj.cottagelabs.com//testdrive/article_identifiers",
+M.1.2.,publisher,Log in as the publisher given on the testdrive page,
+M.1.3.,publisher,"Go to the ""Enter Article Metadata"" tab in the ""Publisher Area""
+
+http://testdoaj.cottagelabs.com//publisher/metadata",
+M.1.3.1.,publisher,,"Below the Full-Text URL and DOI fields there is an ""Identifiers"" section with one empty row"
+M.1.3.2.,publisher,,"The row has a ""Select type"" dropdown, an empty identifier field and a ""Remove Identifier"" button"
+M.1.3.3.,publisher,,"The ""Remove Identifier"" button is hidden while there is only one row"
+M.1.3.4.,publisher,,"Under ""Location(s)"" there is an ""eLocation ID"" field next to the Start and End page fields"
+M.1.4.,publisher,Open the identifier type dropdown,
+M.1.4.1.,publisher,,"The options are ""Select type"", HANDLE, ARK, URN, DOR, PURL and Other"
+M.1.4.2.,publisher,,DOI is not offered (the DOI has its own field)
+M.1.5.,publisher,"Select ""Other""",
+M.1.5.1.,publisher,,"A free-text ""Type"" field appears next to the dropdown"
+M.1.6.,publisher,Select HANDLE instead,
+M.1.6.1.,publisher,,"The free-text ""Type"" field is hidden again"
+M.1.7.,publisher,"Click ""Add More Identifiers"" twice",
+M.1.7.1.,publisher,,"Two more empty rows are added, each with its own ""Remove Identifier"" button"
+M.1.8.,publisher,"Click ""Remove Identifier"" on the last row",
+M.1.8.1.,publisher,,That row is removed and the other rows keep what was entered in them
+M.1.9.,publisher,"Fill in a title, an author, the Full-Text URL ""https://example.com/testdrive/form-1"", select the testdrive journal's Print and Online ISSNs, and enter the eLocation ID ""e42""",
+M.1.10.,publisher,"Fill in the identifier rows: row 1 HANDLE ""not-a-handle""; row 2 left empty",
+M.1.11.,publisher,"Click ""Add Article""",
+M.1.11.1.,publisher,,The article is not created
+M.1.11.2.,publisher,,"Under row 1 there is the error ""A Handle is a prefix of digits and dots, a ""/"", and a suffix, e.g. 20.500.12345/678"""
+M.1.12.,publisher,"Change row 1 to HANDLE ""20.500.12345/form-1"". In row 2 select ARK and leave the identifier empty",
+M.1.13.,publisher,"Click ""Add Article""",
+M.1.13.1.,publisher,,The article is not created
+M.1.13.2.,publisher,,"Under the Identifiers section there is the error ""Please provide both the type and the identifier value. DOI, ISSN and eLocation ID have their own fields and cannot be added here."""
+M.1.14.,publisher,"In row 2 select ""Other"", type ""doi"" into the free-text Type field and enter ""10.1234/sneaky""",
+M.1.15.,publisher,"Click ""Add Article""",
+M.1.15.1.,publisher,,"The article is not created, and the same Identifiers error is shown (DOI cannot be added as an ""Other"" identifier)"
+M.1.16.,publisher,"Change row 2 to HANDLE ""20.500.12345/form-2"". Add three more rows: ARK ""ark:/12345/form"", URN ""urn:nbn:de:1234-form"" and ""Other"" with Type ""Local ID"" and value ""LOCAL-FORM-1""",
+M.1.17.,publisher,"Click ""Add Article""",
+M.1.17.1.,publisher,,"The confirmation message ""Article created/updated"" is shown, with a link to the new article"
+M.1.18.,publisher,Follow the link to the new article's public page,
+M.1.18.1.,publisher,,"Both Handles are listed under the heading ""Handle"", each linking to https://hdl.handle.net/..."
+M.1.18.2.,publisher,,"The ARK is listed under ""ARK"", linking to https://n2t.net/ark:/12345/form"
+M.1.18.3.,publisher,,"The URN is listed under ""URN"" as plain text (no link)"
+M.1.18.4.,publisher,,"The ""Other"" identifier is listed under ""local id"" as plain text"
+M.1.18.5.,publisher,,"""eLocation ID"" shows ""e42"""
+M.1.18.6.,publisher,,"The DOI field was left empty, so no DOI is shown"
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## M.2,----------,## Admin edits an article's identifiers,----------
+M.2.1.,admin,Log in as the admin given on the testdrive page,
+M.2.2.,admin,"Follow the ""admin_edit"" link for ""article_with_identifiers"" on the testdrive page",
+M.2.2.1.,admin,,"The Identifiers section has one row per identifier, 7 in total"
+M.2.2.2.,admin,,"The HANDLE, ARK, URN, DOR and PURL rows have that type selected in the dropdown"
+M.2.2.3.,admin,,"The ""local id"" row has ""Other"" selected and its free-text Type field shows ""local id"""
+M.2.2.4.,admin,,"The eLocation ID field shows ""e1001"""
+M.2.2.5.,admin,,The DOI field still shows the article's DOI
+M.2.3.,admin,"Without changing anything, click the button to save the article",
+M.2.3.1.,admin,,The article is saved
+M.2.3.2.,admin,,"On reloading the page, all 7 identifier rows and the eLocation ID are still there with the same types and values"
+M.2.4.,admin,"Remove the URN row and change the PURL value to ""purl.org/missing-scheme""",
+M.2.5.,admin,Save the article,
+M.2.5.1.,admin,,"The article is not saved; under the PURL row there is the error ""A PURL must be a full URL starting with http:// or https://"""
+M.2.6.,admin,"Change the PURL value to ""https://purl.org/doaj/testdrive/edited"" and save",
+M.2.6.1.,admin,,The article is saved
+M.2.6.2.,admin,,"On reloading the page, there are 6 identifier rows (no URN) and the PURL shows the new value"
+M.2.7.,admin,"Follow the ""admin_edit"" link for ""article_without_identifiers"" on the testdrive page",
+M.2.7.1.,admin,,The Identifiers section has a single empty row
+M.2.8.,admin,"Add a DOR identifier ""20.1001.1.12345678.2024.9.9.9.9"" and save the article",
+M.2.8.1.,admin,,The article is saved
+M.2.8.2.,admin,,"The article's public page (""public_page"" link on the testdrive page) lists the DOR as plain text"
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## M.3,----------,## Identifiers on the public article page,----------
+M.3.1.,anonymous,"Follow the ""public_page"" link for ""article_with_identifiers"" on the testdrive page (if you ran the admin test above first, the URN and PURL will reflect your edits)",
+M.3.1.1.,anonymous,,"Below the DOI, each identifier is listed with its type as the heading - Handle (twice), ARK, URN, DOR, PURL and ""local id"""
+M.3.1.2.,anonymous,,The Handles link to https://hdl.handle.net/20.500.12345/testdrive-1 and .../testdrive-2
+M.3.1.3.,anonymous,,The ARK links to https://n2t.net/ark:/12345/testdrive
+M.3.1.4.,anonymous,,The PURL links to its own URL
+M.3.1.5.,anonymous,,"The URN, DOR and ""local id"" identifiers are shown as plain text"
+M.3.1.6.,anonymous,,"""eLocation ID"" shows ""e1001"""
+M.3.2.,anonymous,"Follow the ""public_page"" link for ""article_without_identifiers""",
+M.3.2.1.,anonymous,,Only the DOI is shown; there are no identifier or eLocation ID entries
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## M.4,----------,## Upload identifiers with DOAJ XML,----------
+M.4.1.,publisher,"Log in as the publisher given on the testdrive page and go to the ""Upload Article XML"" tab
+
+http://testdoaj.cottagelabs.com//publisher/uploadfile",
+M.4.2.,publisher,"Upload the file ""identifiers.xml"" from the DOAJ folder in resources, choosing the DOAJ schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/DOAJ/identifiers.xml",
+M.4.2.1.,publisher,,The file is accepted for processing
+M.4.3.,publisher,Wait for the upload to be processed (refresh the page) and check its status in the upload history,
+M.4.3.1.,publisher,,"The status is ""successfully processed"" and one article was created"
+M.4.4.,publisher,"Find the article ""Identifiers uploaded from DOAJ XML"" (e.g. from the journal's ToC, linked on the testdrive page) and open its public page",
+M.4.4.1.,publisher,,"It lists two Handles, an ARK, a URN, a DOR, a PURL and a ""local id"" identifier"
+M.4.4.2.,publisher,,"""eLocation ID"" shows ""e2024"""
+M.4.5.,publisher,"Upload the file ""identifiers_invalid_format.xml"" from the DOAJ folder in resources
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/DOAJ/identifiers_invalid_format.xml",
+M.4.5.1.,publisher,,"After processing, the upload has failed"
+M.4.5.2.,publisher,,"The reason given includes 'Invalid HANDLE identifier ""not-a-handle""'"
+M.4.6.,publisher,"Upload the file ""identifiers_invalid_type.xml"" from the DOAJ folder in resources
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/DOAJ/identifiers_invalid_type.xml",
+M.4.6.1.,publisher,,"The upload fails schema validation (the identifier type ""doi"" is not allowed; DOIs go in the doi element)"
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## M.5,----------,## Upload identifiers with Crossref XML,----------
+M.5.1.,publisher,"Log in as the publisher given on the testdrive page and go to the ""Upload Article XML"" tab
+
+http://testdoaj.cottagelabs.com//publisher/uploadfile",
+M.5.2.,publisher,"Upload the file ""identifiers.xml"" from the Crossref 4.4.2 folder in resources, choosing the Crossref 4.4.2 schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/4.4.2/identifiers.xml",
+M.5.2.1.,publisher,,"After processing, the upload is successful and one article was created"
+M.5.3.,publisher,"Open the public page of the article ""Identifiers uploaded from Crossref 4.4.2 XML""",
+M.5.3.1.,publisher,,"It lists an ""article_number"" identifier ""AN-4.4.2"" and a ""pii"" identifier ""S0000-0000(24)4.4.2-X"", as plain text"
+M.5.3.2.,publisher,,"""eLocation ID"" shows ""e4.4.2"" (the publisher_item eLocator)"
+M.5.3.3.,publisher,,"The DOI is still ""10.1234/td-ids-crossref-4.4.2"""
+M.5.4.,publisher,"Repeat with ""identifiers.xml"" from the Crossref 5.3.1 folder, choosing the Crossref 5.3.1 schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/5.3.1/identifiers.xml",
+M.5.4.1.,publisher,,"The article ""Identifiers uploaded from Crossref 5.3.1 XML"" shows ""article_number"" AN-5.3.1, ""pii"" S0000-0000(24)5.3.1-X and eLocation ID ""e5.3.1"""
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## M.6,----------,## Identifiers in OAI-PMH and the API,----------
+M.6.1.,anonymous,"Follow the ""oai_dc"" link for ""article_with_identifiers"" on the testdrive page",
+M.6.1.1.,anonymous,,"The record has a dc:identifier for each Handle, ARK, URN, DOR, PURL and ""local id"" value, as well as the DOI and ISSNs"
+M.6.1.2.,anonymous,,"There is no dc:identifier for the eLocation ID ""e1001"""
+M.6.2.,anonymous,"Follow the ""api"" link for ""article_with_identifiers"" on the testdrive page",
+M.6.2.1.,anonymous,,The bibjson.identifier list contains only the DOI and ISSNs; the new identifier types are not (yet) part of the API
+M.6.3.,anonymous,"Save the ""bibjson"" part of that response to a file article.json as {""bibjson"": ...}, then update the article through the API with the publisher's API key from the testdrive page, e.g. curl -X PUT -H ""Content-Type: application/json"" -d @article.json ""[base url]/api/articles/[article id]?api_key=[api key]""",
+M.6.3.1.,anonymous,,The API responds with 204 (no content)
+M.6.4.,anonymous,Open the article's public page again,
+M.6.4.1.,anonymous,,"All the Handle, ARK, URN, DOR, PURL and ""local id"" identifiers and the eLocation ID are still shown - an API update does not remove identifiers the API can't see"
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## M.7,----------,## Clean up,----------
+M.7.1.,anonymous,Click the link at the bottom of the testdrive page to remove the testdrive data,
+M.7.1.1.,anonymous,,"The accounts, the journal and all articles with the ISSNs 1111-1111 / 2222-2222 (including those created through the form or by uploading XML) are removed"
+----------,----------,----------,----------
+

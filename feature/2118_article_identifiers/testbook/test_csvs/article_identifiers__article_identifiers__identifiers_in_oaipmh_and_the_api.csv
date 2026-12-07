@@ -1,0 +1,12 @@
+----------,----------,----------,----------
+## M.6,----------,## Identifiers in OAI-PMH and the API,----------
+M.6.1.,anonymous,"Follow the ""oai_dc"" link for ""article_with_identifiers"" on the testdrive page",
+M.6.1.1.,anonymous,,"The record has a dc:identifier for each Handle, ARK, URN, DOR, PURL and ""local id"" value, as well as the DOI and ISSNs"
+M.6.1.2.,anonymous,,"There is no dc:identifier for the eLocation ID ""e1001"""
+M.6.2.,anonymous,"Follow the ""api"" link for ""article_with_identifiers"" on the testdrive page",
+M.6.2.1.,anonymous,,The bibjson.identifier list contains only the DOI and ISSNs; the new identifier types are not (yet) part of the API
+M.6.3.,anonymous,"Save the ""bibjson"" part of that response to a file article.json as {""bibjson"": ...}, then update the article through the API with the publisher's API key from the testdrive page, e.g. curl -X PUT -H ""Content-Type: application/json"" -d @article.json ""[base url]/api/articles/[article id]?api_key=[api key]""",
+M.6.3.1.,anonymous,,The API responds with 204 (no content)
+M.6.4.,anonymous,Open the article's public page again,
+M.6.4.1.,anonymous,,"All the Handle, ARK, URN, DOR, PURL and ""local id"" identifiers and the eLocation ID are still shown - an API update does not remove identifiers the API can't see"
+----------,----------,----------,----------
