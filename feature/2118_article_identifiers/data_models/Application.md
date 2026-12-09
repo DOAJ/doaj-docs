@@ -12,13 +12,13 @@ The JSON structure of the model is as follows:
             "name": "string"
         },
         "current_journal": "string",
-        "date_applied": "2026-12-07T10:50:45Z",
-        "date_rejected": "2026-12-07T10:50:45Z",
+        "date_applied": "2026-12-09T12:15:28Z",
+        "date_rejected": "2026-12-09T12:15:28Z",
         "editor": "string",
         "editor_group": "string",
         "flag": {
             "assigned_to": "string",
-            "deadline": "2026-12-07",
+            "deadline": "2026-12-09",
             "note_id": "string"
         },
         "index": {
@@ -63,7 +63,7 @@ The JSON structure of the model is as follows:
             ],
             "url": "string"
         },
-        "discontinued_date": "2026-12-07",
+        "discontinued_date": "2026-12-09",
         "editorial": {
             "board_url": "string",
             "review_process": [
@@ -152,7 +152,7 @@ The JSON structure of the model is as follows:
             "url": "string"
         }
     },
-    "created_date": "2026-12-07T10:50:45Z",
+    "created_date": "2026-12-09T12:15:28Z",
     "es_type": "string",
     "id": "string",
     "index": {
@@ -182,7 +182,7 @@ The JSON structure of the model is as follows:
         "license": [
             "string"
         ],
-        "most_urgent_flag_deadline": "2026-12-07",
+        "most_urgent_flag_deadline": "2026-12-09",
         "schema_code": [
             "string"
         ],
@@ -200,8 +200,8 @@ The JSON structure of the model is as follows:
         ],
         "unpunctitle": "string"
     },
-    "last_manual_update": "2026-12-07T10:50:45Z",
-    "last_updated": "2026-12-07T10:50:45Z"
+    "last_manual_update": "2026-12-09T12:15:28Z",
+    "last_updated": "2026-12-09T12:15:28Z"
 }
 ```
 

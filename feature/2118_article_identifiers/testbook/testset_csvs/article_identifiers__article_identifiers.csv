@@ -101,7 +101,7 @@ M.4.2.1.,publisher,,The file is accepted for processing
 M.4.3.,publisher,Wait for the upload to be processed (refresh the page) and check its status in the upload history,
 M.4.3.1.,publisher,,"The status is ""successfully processed"" and one article was created"
 M.4.4.,publisher,"Find the article ""Identifiers uploaded from DOAJ XML"" (e.g. from the journal's ToC, linked on the testdrive page) and open its public page",
-M.4.4.1.,publisher,,"It lists two Handles, an ARK, a URN, a DOR, a PURL and a ""local id"" identifier"
+M.4.4.1.,publisher,,"It lists two Handles, an ARK, a URN, a DOR, a PURL, a ""local id"" identifier ""LOCAL-DOAJ-XML-1"" and an identifier with no name, ""UNNAMED-DOAJ-XML-1"", under the heading ""Other identifier"""
 M.4.4.2.,publisher,,"""eLocation ID"" shows ""e2024"""
 M.4.5.,publisher,"Upload the file ""identifiers_invalid_format.xml"" from the DOAJ folder in resources
 
@@ -124,13 +124,23 @@ M.5.2.,publisher,"Upload the file ""identifiers.xml"" from the Crossref 4.4.2 fo
 Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/4.4.2/identifiers.xml",
 M.5.2.1.,publisher,,"After processing, the upload is successful and one article was created"
 M.5.3.,publisher,"Open the public page of the article ""Identifiers uploaded from Crossref 4.4.2 XML""",
-M.5.3.1.,publisher,,"It lists an ""article_number"" identifier ""AN-4.4.2"" and a ""pii"" identifier ""S0000-0000(24)4.4.2-X"", as plain text"
-M.5.3.2.,publisher,,"""eLocation ID"" shows ""e4.4.2"" (the publisher_item eLocator)"
-M.5.3.3.,publisher,,"The DOI is still ""10.1234/td-ids-crossref-4.4.2"""
+M.5.3.1.,publisher,,"The Handle ""20.500.12345/crossref-442"" is listed under ""Handle"", linking to https://hdl.handle.net/20.500.12345/crossref-442"
+M.5.3.2.,publisher,,"As plain text: an ""article_number"" identifier ""AN-4.4.2"", a ""pii"" identifier ""S0000-0000(24)4.4.2-X"", a ""pmid"" identifier ""38000442"" and ""CR-OTHER-442"" under ""Other identifier"""
+M.5.3.3.,publisher,,"""eLocation ID"" shows ""e4.4.2"" (the publisher_item eLocator)"
+M.5.3.4.,publisher,,"The DOI is still ""10.1234/td-ids-crossref-4.4.2"""
 M.5.4.,publisher,"Repeat with ""identifiers.xml"" from the Crossref 5.3.1 folder, choosing the Crossref 5.3.1 schema
 
 Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/5.3.1/identifiers.xml",
-M.5.4.1.,publisher,,"The article ""Identifiers uploaded from Crossref 5.3.1 XML"" shows ""article_number"" AN-5.3.1, ""pii"" S0000-0000(24)5.3.1-X and eLocation ID ""e5.3.1"""
+M.5.4.1.,publisher,,"The article ""Identifiers uploaded from Crossref 5.3.1 XML"" shows the Handle 20.500.12345/crossref-531 (linked), ""article_number"" AN-5.3.1, ""pii"" S0000-0000(24)5.3.1-X, ""pmid"" 38000531, ""Other identifier"" CR-OTHER-531 and eLocation ID ""e5.3.1"""
+M.5.5.,publisher,"Upload the file ""identifiers_invalid_format.xml"" from the Crossref 4.4.2 folder, choosing the Crossref 4.4.2 schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/4.4.2/identifiers_invalid_format.xml",
+M.5.5.1.,publisher,,"After processing, the upload has failed"
+M.5.5.2.,publisher,,"The reason given includes 'Invalid HANDLE identifier ""not-a-handle""'"
+M.5.6.,publisher,"Repeat with ""identifiers_invalid_format.xml"" from the Crossref 5.3.1 folder, choosing the Crossref 5.3.1 schema
+
+Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/feature/2118_article_identifiers/doajtest/xml_upload_test_package/Crossref/5.3.1/identifiers_invalid_format.xml",
+M.5.6.1.,publisher,,The upload fails with the same reason
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
