@@ -1,16 +1,16 @@
 ----------,----------,----------,----------
-## O.1,----------,## Preparation,----------
+## N.1,----------,## Preparation,----------
 ,,Setup: Use the article_references testdrive to setup for this test at /testdrive/article_references and log in as the publisher account specified by the testdrive,
 ,,Setup: At the end of the test session please use the 'teardown' link provided by the testdrive to remove test assets from the system,
-O.1.1.,publisher,"Go to the ""Upload Article XML"" tab in the ""Publisher Area"" and upload the test resource file ""with_references.xml"" using the ""DOAJ Native XML"" format
+N.1.1.,publisher,"Go to the ""Upload Article XML"" tab in the ""Publisher Area"" and upload the test resource file ""with_references.xml"" using the ""DOAJ Native XML"" format
 
 http://testdoaj.cottagelabs.com//publisher/uploadfile
 
 Test Resource: https://raw.githubusercontent.com/DOAJ/doaj/master/doajtest/xml_upload_test_package/DOAJ/with_references.xml",
-O.1.2.,publisher,"wait a short amount of time for the job to process, then reload the page (do not re-submit the form data).  If the job remains in ""pending"", reload the page until the status changes.",
-O.1.2.1.,publisher,,"Your file is shown in the ""History of uploads"" with status ""successfully processed"", and the Note ""1 articles imported (1 new, 0 updated)"""
-O.1.3.,publisher,"Go to the Table of Contents for the journal at /toc/2222-2222, go to the Articles tab and open the article ""References!"".  Make a note of the article id in the URL, you will need it for the following tests.
+N.1.2.,publisher,"wait a short amount of time for the job to process, then reload the page (do not re-submit the form data).  If the job remains in ""pending"", reload the page until the status changes.",
+N.1.2.1.,publisher,,"Your file is shown in the ""History of uploads"" with status ""successfully processed"", and the Note ""1 articles imported (1 new, 0 updated)"""
+N.1.3.,publisher,"Go to the Table of Contents for the journal at /toc/2222-2222, go to the Articles tab and open the article ""References!"".  Make a note of the article id in the URL, you will need it for the following tests.
 
 http://testdoaj.cottagelabs.com//toc/2222-2222",
-O.1.3.1.,publisher,,"The article page for ""References!"" is shown"
+N.1.3.1.,publisher,,"The article page for ""References!"" is shown"
 ----------,----------,----------,----------
