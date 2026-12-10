@@ -76,7 +76,6 @@ Branches with documentation available:
 * [feature/4169_account_details](feature/4169_account_details/README.md)
 * [feature/4370_tooltip_pub_app](feature/4370_tooltip_pub_app/README.md)
 * [feature/4158_update_request_link](feature/4158_update_request_link/README.md)
-* [feature/2959_multiple_affiliations](feature/2959_multiple_affiliations/README.md)
 * [feature/3907_migrate_prioities_spreadsheet](feature/3907_migrate_prioities_spreadsheet/README.md)
 * [feature/3939_remove_kafka](feature/3939_remove_kafka/README.md)
 * [feature/3190_remove_esprit](feature/3190_remove_esprit/README.md)
