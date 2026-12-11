@@ -100,6 +100,7 @@ Branches with documentation available:
 * [feature/3498_async_articles_bulk_api](feature/3498_async_articles_bulk_api/README.md)
 * [feature/4076_state_machine_prototype](feature/4076_state_machine_prototype/README.md)
 * [feature/4217_subject_classifications_report](feature/4217_subject_classifications_report/README.md)
+* [feature/1055_harvester_metadata_SciELO](feature/1055_harvester_metadata_SciELO/README.md)
 * [feature/4031_journals_added_sheet_duplicated](feature/4031_journals_added_sheet_duplicated/README.md)
 * [feature/4173_url_foundation](feature/4173_url_foundation/README.md)
 * [feature/ewp_copy](feature/ewp_copy/README.md)
