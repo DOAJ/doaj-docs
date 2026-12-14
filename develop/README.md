@@ -1,6 +1,6 @@
 # Documentation Index for develop
 
-generated 2026-12-10 22:29
+generated 2026-12-14 14:28
 
 ## Functional Tests
 
@@ -8,10 +8,10 @@ generated 2026-12-10 22:29
 
 ## Data Models
 
-* [IncomingAPIArticle](data_models/IncomingAPIArticle)
-* [OutgoingAPIJournal](data_models/OutgoingAPIJournal)
 * [IncomingAPIApplication](data_models/IncomingAPIApplication)
 * [Journal](data_models/Journal)
+* [OutgoingAPIJournal](data_models/OutgoingAPIJournal)
+* [IncomingAPIArticle](data_models/IncomingAPIArticle)
 * [Application](data_models/Application)
 
 
@@ -21,14 +21,14 @@ generated 2026-12-10 22:29
 
 ## Application/Journal Forms
 
-* [Journal Bulk_Edit](forms/journal.bulk_edit.csv)
 * [Application Associate_Editor](forms/application.associate_editor.csv)
-* [Application Admin](forms/application.admin.csv)
 * [Journal Associate_Editor](forms/journal.associate_editor.csv)
 * [Journal Admin](forms/journal.admin.csv)
-* [Application Editor](forms/application.editor.csv)
 * [Application Update_Request](forms/application.update_request.csv)
 * [Application Public](forms/application.public.csv)
+* [Application Admin](forms/application.admin.csv)
+* [Application Editor](forms/application.editor.csv)
 * [Journal Editor](forms/journal.editor.csv)
+* [Journal Bulk_Edit](forms/journal.bulk_edit.csv)
 
 
