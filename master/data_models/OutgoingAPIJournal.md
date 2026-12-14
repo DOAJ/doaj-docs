@@ -6,7 +6,7 @@ The JSON structure of the model is as follows:
 {
     "admin": {
         "in_doaj": true,
-        "last_full_review": "2026-12-10",
+        "last_full_review": "2026-12-14",
         "ticked": true
     },
     "bibjson": {
@@ -40,7 +40,7 @@ The JSON structure of the model is as follows:
             ],
             "url": "string"
         },
-        "discontinued_date": "2026-12-10",
+        "discontinued_date": "2026-12-14",
         "editorial": {
             "board_url": "string",
             "review_process": [
@@ -129,11 +129,11 @@ The JSON structure of the model is as follows:
             "url": "string"
         }
     },
-    "created_date": "2026-12-10T22:29:36Z",
+    "created_date": "2026-12-14T14:27:33Z",
     "es_type": "string",
     "id": "string",
-    "last_manual_update": "2026-12-10T22:29:36Z",
-    "last_updated": "2026-12-10T22:29:36Z"
+    "last_manual_update": "2026-12-14T14:27:33Z",
+    "last_updated": "2026-12-14T14:27:33Z"
 }
 ```
 
