@@ -41,7 +41,7 @@ The JSON structure of the model is as follows:
             ],
             "url": "string"
         },
-        "discontinued_date": "2026-10-20",
+        "discontinued_date": "2026-12-15",
         "editorial": {
             "board_url": "string",
             "review_process": [
@@ -130,10 +130,10 @@ The JSON structure of the model is as follows:
             "url": "string"
         }
     },
-    "created_date": "2026-10-20T06:34:06Z",
+    "created_date": "2026-12-15T13:40:50Z",
     "id": "string",
-    "last_manual_update": "2026-10-20T06:34:06Z",
-    "last_updated": "2026-10-20T06:34:06Z"
+    "last_manual_update": "2026-12-15T13:40:50Z",
+    "last_updated": "2026-12-15T13:40:50Z"
 }
 ```
 
