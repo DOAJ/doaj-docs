@@ -130,10 +130,10 @@ The JSON structure of the model is as follows:
             "url": "string"
         }
     },
-    "created_date": "2026-12-15T03:51:04Z",
+    "created_date": "2026-12-15T04:32:57Z",
     "id": "string",
-    "last_manual_update": "2026-12-15T03:51:04Z",
-    "last_updated": "2026-12-15T03:51:04Z"
+    "last_manual_update": "2026-12-15T04:32:57Z",
+    "last_updated": "2026-12-15T04:32:57Z"
 }
 ```
 
