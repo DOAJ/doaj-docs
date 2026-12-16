@@ -733,3 +733,718 @@
 
     <hr>
 
+
+    <h2>
+        <a id="login_to_an_account_which_has_not_completed_registration"></a>
+        6. Login to an account which has not completed registration
+        <button type="button" class="add-remove"
+                data-target="user_management/login_and_registration/login_to_an_account_which_has_not_completed_registration"
+                data-action="add"
+                data-add="Add"
+                data-remove="Remove">Add</button>
+    </h2>
+
+    
+
+    
+    <strong>Test context</strong>
+    <ul>
+    
+        <li>role: anonymous</li>
+    
+        <li>testdrive: login_no_password</li>
+    
+    </ul>
+    
+
+
+    
+
+    <table>
+        <thead>
+            <tr>
+                <td id="step_id" style="width: 1%">ID</td>
+                <td id="action">Action</td>
+                <td id="result">Expected Result</td>
+                <td style="width: 1%">&nbsp;</td>
+            </tr>
+        </thead>
+        <tbody>
+        
+        
+            <tr>
+                <td>CK.6.1</td>
+                <td>
+                    Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password. The first account listed has a password, the second (password "null") has registered but never set one. Keep the testdrive tab open (leaving it deletes the accounts) and do the rest in a private window
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//testdrive/login_no_password" target="_blank">http://testdoaj.cottagelabs.com//testdrive/login_no_password</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>CK.6.2</td>
+                <td>
+                    Go to /account/login, enter the email of the second account, click "Prefer to use a password?", enter any password and click "Log in with password"
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/login" target="_blank">http://testdoaj.cottagelabs.com//account/login</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.6.2.1</td>
+                        <td>&nbsp;</td>
+                        <td>There is no server error</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+                    <tr>
+                        <td>CK.6.2.2</td>
+                        <td>&nbsp;</td>
+                        <td>The message &#34;Account not recognised. Check your email address or username, reset your password or register.&#34; is displayed under the username field, and &#34;reset your password&#34; and &#34;register&#34; are working links</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+                    <tr>
+                        <td>CK.6.2.3</td>
+                        <td>&nbsp;</td>
+                        <td>There is no &#34;Login could not be completed due to account status&#34; banner</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.6.3</td>
+                <td>
+                    Repeat with the unregistered_email supplied by the testdrive
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.6.3.1</td>
+                        <td>&nbsp;</td>
+                        <td>The page is exactly the same as for the second account (same message, same place, no extra banner)</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.6.4</td>
+                <td>
+                    Repeat both of the above using the username of the second account, then a made-up username
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.6.4.1</td>
+                        <td>&nbsp;</td>
+                        <td>Both show the same message as above</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.6.5</td>
+                <td>
+                    Reload /account/login, enter the email of the second account and click "Send me a login link"
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.6.5.1</td>
+                        <td>&nbsp;</td>
+                        <td>The same &#34;Account not recognised&#34; message is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+                    <tr>
+                        <td>CK.6.5.2</td>
+                        <td>&nbsp;</td>
+                        <td>No login code form is shown and no email is sent</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.6.6</td>
+                <td>
+                    Repeat with the unregistered_email
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.6.6.1</td>
+                        <td>&nbsp;</td>
+                        <td>The page is exactly the same as for the second account</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+        </tbody>
+    </table>
+
+    <hr>
+
+
+    <h2>
+        <a id="login_with_an_invalid_action_does_not_reveal_whether_an_account_exists"></a>
+        7. Login with an invalid action does not reveal whether an account exists
+        <button type="button" class="add-remove"
+                data-target="user_management/login_and_registration/login_with_an_invalid_action_does_not_reveal_whether_an_account_exists"
+                data-action="add"
+                data-add="Add"
+                data-remove="Remove">Add</button>
+    </h2>
+
+    
+
+    
+    <strong>Test context</strong>
+    <ul>
+    
+        <li>role: anonymous</li>
+    
+        <li>testdrive: login_no_password</li>
+    
+    </ul>
+    
+
+
+    
+
+    <table>
+        <thead>
+            <tr>
+                <td id="step_id" style="width: 1%">ID</td>
+                <td id="action">Action</td>
+                <td id="result">Expected Result</td>
+                <td style="width: 1%">&nbsp;</td>
+            </tr>
+        </thead>
+        <tbody>
+        
+        
+            <tr>
+                <td>CK.7.1</td>
+                <td>
+                    Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//testdrive/login_no_password" target="_blank">http://testdoaj.cottagelabs.com//testdrive/login_no_password</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>CK.7.2</td>
+                <td>
+                    Go to /account/login, enter the email of the first account, then run this in the browser developer console - document.getElementById('action').value='garbage'; document.querySelector('.form-login').submit()
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/login" target="_blank">http://testdoaj.cottagelabs.com//account/login</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.7.2.1</td>
+                        <td>&nbsp;</td>
+                        <td>The message &#34;There was a problem with your request.&#34; is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+                    <tr>
+                        <td>CK.7.2.2</td>
+                        <td>&nbsp;</td>
+                        <td>The &#34;Account not recognised&#34; message is NOT displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.7.3</td>
+                <td>
+                    Repeat with the unregistered_email
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.7.3.1</td>
+                        <td>&nbsp;</td>
+                        <td>The page is exactly the same as for the first account</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+        </tbody>
+    </table>
+
+    <hr>
+
+
+    <h2>
+        <a id="login_still_works_for_a_fully_registered_account"></a>
+        8. Login still works for a fully registered account
+        <button type="button" class="add-remove"
+                data-target="user_management/login_and_registration/login_still_works_for_a_fully_registered_account"
+                data-action="add"
+                data-add="Add"
+                data-remove="Remove">Add</button>
+    </h2>
+
+    
+
+    
+    <strong>Test context</strong>
+    <ul>
+    
+        <li>role: anonymous</li>
+    
+        <li>testdrive: login_no_password</li>
+    
+    </ul>
+    
+
+
+    
+
+    <table>
+        <thead>
+            <tr>
+                <td id="step_id" style="width: 1%">ID</td>
+                <td id="action">Action</td>
+                <td id="result">Expected Result</td>
+                <td style="width: 1%">&nbsp;</td>
+            </tr>
+        </thead>
+        <tbody>
+        
+        
+            <tr>
+                <td>CK.8.1</td>
+                <td>
+                    Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//testdrive/login_no_password" target="_blank">http://testdoaj.cottagelabs.com//testdrive/login_no_password</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>CK.8.2</td>
+                <td>
+                    Go to /account/login and log in to the first account with a wrong password
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/login" target="_blank">http://testdoaj.cottagelabs.com//account/login</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.8.2.1</td>
+                        <td>&nbsp;</td>
+                        <td>The message &#34;The password you entered is incorrect&#34; is displayed under the password field</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.8.3</td>
+                <td>
+                    Log in with the correct password
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.8.3.1</td>
+                        <td>&nbsp;</td>
+                        <td>You are logged in and &#34;Welcome back.&#34; is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.8.4</td>
+                <td>
+                    Log out, go to /account/login, enter the email of the first account and click "Send me a login link"
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/login" target="_blank">http://testdoaj.cottagelabs.com//account/login</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.8.4.1</td>
+                        <td>&nbsp;</td>
+                        <td>A message says a login link has been sent, and the verification code form is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+        </tbody>
+    </table>
+
+    <hr>
+
+
+    <h2>
+        <a id="registration_and_password_reset_do_not_reveal_an_incomplete_registration"></a>
+        9. Registration and password reset do not reveal an incomplete registration
+        <button type="button" class="add-remove"
+                data-target="user_management/login_and_registration/registration_and_password_reset_do_not_reveal_an_incomplete_registration"
+                data-action="add"
+                data-add="Add"
+                data-remove="Remove">Add</button>
+    </h2>
+
+    
+
+    
+    <strong>Test context</strong>
+    <ul>
+    
+        <li>role: anonymous</li>
+    
+        <li>testdrive: login_no_password</li>
+    
+    </ul>
+    
+
+
+    
+
+    <table>
+        <thead>
+            <tr>
+                <td id="step_id" style="width: 1%">ID</td>
+                <td id="action">Action</td>
+                <td id="result">Expected Result</td>
+                <td style="width: 1%">&nbsp;</td>
+            </tr>
+        </thead>
+        <tbody>
+        
+        
+            <tr>
+                <td>CK.9.1</td>
+                <td>
+                    Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//testdrive/login_no_password" target="_blank">http://testdoaj.cottagelabs.com//testdrive/login_no_password</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>CK.9.2</td>
+                <td>
+                    Go to /account/register, register with the email of the second account and any name
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/register" target="_blank">http://testdoaj.cottagelabs.com//account/register</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.9.2.1</td>
+                        <td>&nbsp;</td>
+                        <td>The &#34;That email address is already in use&#34; error is NOT displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+                    <tr>
+                        <td>CK.9.2.2</td>
+                        <td>&nbsp;</td>
+                        <td>You are redirected to the homepage and asked to verify your email address</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.9.3</td>
+                <td>
+                    Repeat with the unregistered_email
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.9.3.1</td>
+                        <td>&nbsp;</td>
+                        <td>The result is the same as for the second account, apart from the email address shown</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.9.4</td>
+                <td>
+                    Register with the email of the first account
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/register" target="_blank">http://testdoaj.cottagelabs.com//account/register</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.9.4.1</td>
+                        <td>&nbsp;</td>
+                        <td>The &#34;That email address is already in use&#34; error is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.9.5</td>
+                <td>
+                    Go to /account/forgot and submit the email of the second account
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/forgot" target="_blank">http://testdoaj.cottagelabs.com//account/forgot</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.9.5.1</td>
+                        <td>&nbsp;</td>
+                        <td>The message &#34;If an account exists for that email address or username, we have sent it instructions to reset your password.&#34; is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.9.6</td>
+                <td>
+                    Repeat with a made-up email address, then a made-up username
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//account/forgot" target="_blank">http://testdoaj.cottagelabs.com//account/forgot</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.9.6.1</td>
+                        <td>&nbsp;</td>
+                        <td>The page and message are exactly the same as for the second account</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+        </tbody>
+    </table>
+
+    <hr>
+
+
+    <h2>
+        <a id="entering_a_login_code_does_not_reveal_an_incomplete_registration"></a>
+        10. Entering a login code does not reveal an incomplete registration
+        <button type="button" class="add-remove"
+                data-target="user_management/login_and_registration/entering_a_login_code_does_not_reveal_an_incomplete_registration"
+                data-action="add"
+                data-add="Add"
+                data-remove="Remove">Add</button>
+    </h2>
+
+    
+
+    
+    <strong>Test context</strong>
+    <ul>
+    
+        <li>role: anonymous</li>
+    
+        <li>testdrive: login_no_password</li>
+    
+    </ul>
+    
+
+
+    
+
+    <table>
+        <thead>
+            <tr>
+                <td id="step_id" style="width: 1%">ID</td>
+                <td id="action">Action</td>
+                <td id="result">Expected Result</td>
+                <td style="width: 1%">&nbsp;</td>
+            </tr>
+        </thead>
+        <tbody>
+        
+        
+            <tr>
+                <td>CK.10.1</td>
+                <td>
+                    Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+                    
+                    <br><br>Application Link: <a href="http://testdoaj.cottagelabs.com//testdrive/login_no_password" target="_blank">http://testdoaj.cottagelabs.com//testdrive/login_no_password</a>
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+        
+            <tr>
+                <td>CK.10.2</td>
+                <td>
+                    Visit /account/verify-code?code=000000&email= followed by the email of the second account
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.10.2.1</td>
+                        <td>&nbsp;</td>
+                        <td>The &#34;Account not recognised&#34; message is displayed</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+            <tr>
+                <td>CK.10.3</td>
+                <td>
+                    Repeat with a made-up email address
+                    
+                    
+                </td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            
+                
+                
+                    <tr>
+                        <td>CK.10.3.1</td>
+                        <td>&nbsp;</td>
+                        <td>The page and message are exactly the same as for the second account</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                
+            
+        
+        </tbody>
+    </table>
+
+    <hr>
+

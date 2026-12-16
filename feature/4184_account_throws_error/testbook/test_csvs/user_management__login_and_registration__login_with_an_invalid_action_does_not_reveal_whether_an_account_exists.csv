@@ -1,0 +1,13 @@
+----------,----------,----------,----------
+## CK.7,----------,## Login with an invalid action does not reveal whether an account exists,----------
+CK.7.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.7.2.,anonymous,"Go to /account/login, enter the email of the first account, then run this in the browser developer console - document.getElementById('action').value='garbage'; document.querySelector('.form-login').submit()
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.7.2.1.,anonymous,,"The message ""There was a problem with your request."" is displayed"
+CK.7.2.2.,anonymous,,"The ""Account not recognised"" message is NOT displayed"
+CK.7.3.,anonymous,Repeat with the unregistered_email,
+CK.7.3.1.,anonymous,,The page is exactly the same as for the first account
+----------,----------,----------,----------

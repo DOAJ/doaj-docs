@@ -1,0 +1,10 @@
+----------,----------,----------,----------
+## CK.10,----------,## Entering a login code does not reveal an incomplete registration,----------
+CK.10.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.10.2.,anonymous,Visit /account/verify-code?code=000000&email= followed by the email of the second account,
+CK.10.2.1.,anonymous,,"The ""Account not recognised"" message is displayed"
+CK.10.3.,anonymous,Repeat with a made-up email address,
+CK.10.3.1.,anonymous,,The page and message are exactly the same as for the second account
+----------,----------,----------,----------

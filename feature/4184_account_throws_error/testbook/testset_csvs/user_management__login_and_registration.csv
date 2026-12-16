@@ -70,3 +70,93 @@ CK.5.5.,anonymous,Click on the login link in the email,
 CK.5.5.1.,anonymous,,User is automatically logged in without needing to enter the verification code
 ----------,----------,----------,----------
 
+----------,----------,----------,----------
+## CK.6,----------,## Login to an account which has not completed registration,----------
+CK.6.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password. The first account listed has a password, the second (password ""null"") has registered but never set one. Keep the testdrive tab open (leaving it deletes the accounts) and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.6.2.,anonymous,"Go to /account/login, enter the email of the second account, click ""Prefer to use a password?"", enter any password and click ""Log in with password""
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.6.2.1.,anonymous,,There is no server error
+CK.6.2.2.,anonymous,,"The message ""Account not recognised. Check your email address or username, reset your password or register."" is displayed under the username field, and ""reset your password"" and ""register"" are working links"
+CK.6.2.3.,anonymous,,"There is no ""Login could not be completed due to account status"" banner"
+CK.6.3.,anonymous,Repeat with the unregistered_email supplied by the testdrive,
+CK.6.3.1.,anonymous,,"The page is exactly the same as for the second account (same message, same place, no extra banner)"
+CK.6.4.,anonymous,"Repeat both of the above using the username of the second account, then a made-up username",
+CK.6.4.1.,anonymous,,Both show the same message as above
+CK.6.5.,anonymous,"Reload /account/login, enter the email of the second account and click ""Send me a login link""",
+CK.6.5.1.,anonymous,,"The same ""Account not recognised"" message is displayed"
+CK.6.5.2.,anonymous,,No login code form is shown and no email is sent
+CK.6.6.,anonymous,Repeat with the unregistered_email,
+CK.6.6.1.,anonymous,,The page is exactly the same as for the second account
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## CK.7,----------,## Login with an invalid action does not reveal whether an account exists,----------
+CK.7.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.7.2.,anonymous,"Go to /account/login, enter the email of the first account, then run this in the browser developer console - document.getElementById('action').value='garbage'; document.querySelector('.form-login').submit()
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.7.2.1.,anonymous,,"The message ""There was a problem with your request."" is displayed"
+CK.7.2.2.,anonymous,,"The ""Account not recognised"" message is NOT displayed"
+CK.7.3.,anonymous,Repeat with the unregistered_email,
+CK.7.3.1.,anonymous,,The page is exactly the same as for the first account
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## CK.8,----------,## Login still works for a fully registered account,----------
+CK.8.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.8.2.,anonymous,"Go to /account/login and log in to the first account with a wrong password
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.8.2.1.,anonymous,,"The message ""The password you entered is incorrect"" is displayed under the password field"
+CK.8.3.,anonymous,Log in with the correct password,
+CK.8.3.1.,anonymous,,"You are logged in and ""Welcome back."" is displayed"
+CK.8.4.,anonymous,"Log out, go to /account/login, enter the email of the first account and click ""Send me a login link""
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.8.4.1.,anonymous,,"A message says a login link has been sent, and the verification code form is displayed"
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## CK.9,----------,## Registration and password reset do not reveal an incomplete registration,----------
+CK.9.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.9.2.,anonymous,"Go to /account/register, register with the email of the second account and any name
+
+http://testdoaj.cottagelabs.com//account/register",
+CK.9.2.1.,anonymous,,"The ""That email address is already in use"" error is NOT displayed"
+CK.9.2.2.,anonymous,,You are redirected to the homepage and asked to verify your email address
+CK.9.3.,anonymous,Repeat with the unregistered_email,
+CK.9.3.1.,anonymous,,"The result is the same as for the second account, apart from the email address shown"
+CK.9.4.,anonymous,"Register with the email of the first account
+
+http://testdoaj.cottagelabs.com//account/register",
+CK.9.4.1.,anonymous,,"The ""That email address is already in use"" error is displayed"
+CK.9.5.,anonymous,"Go to /account/forgot and submit the email of the second account
+
+http://testdoaj.cottagelabs.com//account/forgot",
+CK.9.5.1.,anonymous,,"The message ""If an account exists for that email address or username, we have sent it instructions to reset your password."" is displayed"
+CK.9.6.,anonymous,"Repeat with a made-up email address, then a made-up username
+
+http://testdoaj.cottagelabs.com//account/forgot",
+CK.9.6.1.,anonymous,,The page and message are exactly the same as for the second account
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## CK.10,----------,## Entering a login code does not reveal an incomplete registration,----------
+CK.10.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.10.2.,anonymous,Visit /account/verify-code?code=000000&email= followed by the email of the second account,
+CK.10.2.1.,anonymous,,"The ""Account not recognised"" message is displayed"
+CK.10.3.,anonymous,Repeat with a made-up email address,
+CK.10.3.1.,anonymous,,The page and message are exactly the same as for the second account
+----------,----------,----------,----------
+

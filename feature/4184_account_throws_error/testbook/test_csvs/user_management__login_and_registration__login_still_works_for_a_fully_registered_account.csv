@@ -1,0 +1,16 @@
+----------,----------,----------,----------
+## CK.8,----------,## Login still works for a fully registered account,----------
+CK.8.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password, keep that tab open, and do the rest in a private window
+
+http://testdoaj.cottagelabs.com//testdrive/login_no_password",
+CK.8.2.,anonymous,"Go to /account/login and log in to the first account with a wrong password
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.8.2.1.,anonymous,,"The message ""The password you entered is incorrect"" is displayed under the password field"
+CK.8.3.,anonymous,Log in with the correct password,
+CK.8.3.1.,anonymous,,"You are logged in and ""Welcome back."" is displayed"
+CK.8.4.,anonymous,"Log out, go to /account/login, enter the email of the first account and click ""Send me a login link""
+
+http://testdoaj.cottagelabs.com//account/login",
+CK.8.4.1.,anonymous,,"A message says a login link has been sent, and the verification code form is displayed"
+----------,----------,----------,----------
