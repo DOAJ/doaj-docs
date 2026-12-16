@@ -1,6 +1,6 @@
 ----------,----------,----------,----------
 ## CK.6,----------,## Login to an account which has not completed registration,----------
-CK.6.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password. The first account listed has a password, the second (password ""null"") has registered but never set one. Keep the testdrive tab open (leaving it deletes the accounts) and do the rest in a private window
+CK.6.1.,anonymous,"Log into DOAJ with your own account (the testdrive page needs a login), then activate the testdrive at /testdrive/login_no_password. The first account listed has a password, the second (password ""(not set)"") has registered but never set one. Keep the testdrive tab open (leaving it deletes the accounts) and do the rest in a private window
 
 http://testdoaj.cottagelabs.com//testdrive/login_no_password",
 CK.6.2.,anonymous,"Go to /account/login, enter the email of the second account, click ""Prefer to use a password?"", enter any password and click ""Log in with password""
@@ -9,13 +9,13 @@ http://testdoaj.cottagelabs.com//account/login",
 CK.6.2.1.,anonymous,,There is no server error
 CK.6.2.2.,anonymous,,"The message ""Account not recognised. Check your email address or username, reset your password or register."" is displayed under the username field, and ""reset your password"" and ""register"" are working links"
 CK.6.2.3.,anonymous,,"There is no ""Login could not be completed due to account status"" banner"
-CK.6.3.,anonymous,Repeat with the unregistered_email supplied by the testdrive,
+CK.6.3.,anonymous,Repeat with the unregistered email supplied by the testdrive,
 CK.6.3.1.,anonymous,,"The page is exactly the same as for the second account (same message, same place, no extra banner)"
 CK.6.4.,anonymous,"Repeat both of the above using the username of the second account, then a made-up username",
 CK.6.4.1.,anonymous,,Both show the same message as above
 CK.6.5.,anonymous,"Reload /account/login, enter the email of the second account and click ""Send me a login link""",
 CK.6.5.1.,anonymous,,"The same ""Account not recognised"" message is displayed"
 CK.6.5.2.,anonymous,,No login code form is shown and no email is sent
-CK.6.6.,anonymous,Repeat with the unregistered_email,
+CK.6.6.,anonymous,Repeat with the unregistered email,
 CK.6.6.1.,anonymous,,The page is exactly the same as for the second account
 ----------,----------,----------,----------
