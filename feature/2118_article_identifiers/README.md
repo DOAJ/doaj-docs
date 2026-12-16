@@ -1,6 +1,6 @@
 # Documentation Index for 2118_article_identifiers
 
-generated 2026-12-09 12:15
+generated 2026-12-16 08:28
 
 ## Functional Tests
 

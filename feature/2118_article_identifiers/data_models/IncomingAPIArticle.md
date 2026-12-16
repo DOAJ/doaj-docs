@@ -60,10 +60,10 @@ The JSON structure of the model is as follows:
         "title": "string",
         "year": "string"
     },
-    "created_date": "2026-12-09T12:15:29Z",
+    "created_date": "2026-12-16T08:28:43Z",
     "es_type": "string",
     "id": "string",
-    "last_updated": "2026-12-09T12:15:29Z"
+    "last_updated": "2026-12-16T08:28:43Z"
 }
 ```
 
