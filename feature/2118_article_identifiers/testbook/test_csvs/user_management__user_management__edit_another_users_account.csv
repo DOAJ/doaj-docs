@@ -1,59 +1,59 @@
 ----------,----------,----------,----------
-## CN.5,----------,## Edit another user's account,----------
-CN.5.1.,admin,Select a user account to modify,
-CN.5.2.,admin,"Locate that user in the user search, and select ""Edit this user""",
-CN.5.2.1.,admin,,The user's account page is displayed
-CN.5.2.2.,admin,,A warning alerts you 'NOTE you are editing a user account that is not your own. Be careful!'
-CN.5.3.,admin,Add one or more workflow attributes,
-CN.5.4.,admin,Add one or more language attributes,
-CN.5.5.,admin,Add one or more country attributes,
-CN.5.6.,admin,Add one or more free text tag attributes,
-CN.5.7.,admin,"Modify your name and click ""Update Account""",
-CN.5.7.1.,admin,,You receive a flash message saying your record is updated
-CN.5.7.2.,admin,,Your name has been updated
-CN.5.8.,admin,"Modify your email address to one which is already in use in the system and click ""Update Account""",
-CN.5.8.1.,admin,,You see a warning at the top which says: Are you sure you want to change your email address? You will be logged out + will need to verify your account again.
-CN.5.9.,admin,Click OK,
-CN.5.9.1.,admin,,You see an error message under 'Email address': Email address is already in use
-CN.5.10.,admin,Modify the email address to a new one which does not exist and click Update Account,
-CN.5.10.1.,admin,,You see a warning at the top which says: Are you sure you want to change your email address? You will be logged out + will need to verify your account again.
-CN.5.11.,admin,Click OK,
-CN.5.11.1.,admin,,You are logged out and are taken to the home page
-CN.5.11.2.,admin,,You see a message which says: Email address updated. You have been logged out for email address verification.
-CN.5.11.3.,admin,,You see a message which says:  Debug mode - url for reset is /account/reset/39494d7f170f41439323dfa8cf8d392d
-CN.5.12.,admin,Click  Debug mode - url for reset is /account/reset/39494d7f170f41439323dfa8cf8d392d and set a new password,
-CN.5.12.1.,admin,,You are taken back to the home page and you are logged in
-CN.5.12.2.,admin,,You see a message 'New password has been set and you're now logged in.'
-CN.5.13.,admin,Go back to Settings under My Account,
-CN.5.13.1.,admin,,Your new email address is stored
-CN.5.14.,admin,"Click ""Generate a new API Key""",
-CN.5.14.1.,admin,,Your API Key at the top of the page is updated
-CN.5.14.2.,admin,,You receive a flash message saying your record is updated and the API key has changed
-CN.5.15.,admin,"Click ""Click to Copy"" icon next to your API key",
-CN.5.15.1.,admin,,The API key is copied to your clipboard
-CN.5.15.2.,admin,,Confirmation message appears and dissapears after a moment
-CN.5.16.,admin,"Enter mismatched passwords into the ""Change your password"" boxes and click ""Update Account""",
-CN.5.16.1.,admin,,You receive an error warning 'Passwords must match'
-CN.5.17.,admin,"Enter matching passwords into the ""Change your password"" boxes and click ""Update""",
-CN.5.17.1.,admin,,You receive a flash message saying your record is updated
-CN.5.18.,admin,"Click ""logout"" on the top right of the page",
-CN.5.18.1.,admin,,You see a flash message confirming that you are logged out and you are taken to the home page
-CN.5.19.,admin,"Click ""login"" on the top right of the page",
-CN.5.20.,admin,Log in with your updated password,
-CN.5.20.1.,admin,,You see a Welcome back message
-CN.5.21.,admin,"Add a role to your user account and click ""Update""",
-CN.5.21.1.,admin,,You receive a flash message saying your record is updated
-CN.5.21.2.,admin,,The new role is associated with your account
-CN.5.22.,admin,"Delete the role you added by pressing the ""x"" next to the name of the role, then click ""Update""",
-CN.5.22.1.,admin,,You receive a flash message saying your record is updated
-CN.5.22.2.,admin,,The new role has gone
-CN.5.23.,admin,WARNING: only carry out the next steps on a test system where your account can be recovered later,
-CN.5.24.,admin,"Click ""Delete""",
-CN.5.24.1.,admin,,A flash message says: 'Check the box to confirm you really mean it!'
-CN.5.25.,admin,"Check the ""yes, I'm sure"" checkbox",
-CN.5.26.,admin,"Click ""Delete""",
-CN.5.26.1.,admin,,A flash message tells you the user account + number has been deleted
-CN.5.26.2.,admin,,You are redirected to the account search page
-CN.5.27.,admin,Put the username of the account you deleted into the search box,
-CN.5.27.1.,admin,,There are no results to display
+## CQ.5,----------,## Edit another user's account,----------
+CQ.5.1.,admin,Select a user account to modify,
+CQ.5.2.,admin,"Locate that user in the user search, and select ""Edit this user""",
+CQ.5.2.1.,admin,,The user's account page is displayed
+CQ.5.2.2.,admin,,A warning alerts you 'NOTE you are editing a user account that is not your own. Be careful!'
+CQ.5.3.,admin,Add one or more workflow attributes,
+CQ.5.4.,admin,Add one or more language attributes,
+CQ.5.5.,admin,Add one or more country attributes,
+CQ.5.6.,admin,Add one or more free text tag attributes,
+CQ.5.7.,admin,"Modify your name and click ""Update Account""",
+CQ.5.7.1.,admin,,You receive a flash message saying your record is updated
+CQ.5.7.2.,admin,,Your name has been updated
+CQ.5.8.,admin,"Modify your email address to one which is already in use in the system and click ""Update Account""",
+CQ.5.8.1.,admin,,You see a warning at the top which says: Are you sure you want to change your email address? You will be logged out + will need to verify your account again.
+CQ.5.9.,admin,Click OK,
+CQ.5.9.1.,admin,,You see an error message under 'Email address': Email address is already in use
+CQ.5.10.,admin,Modify the email address to a new one which does not exist and click Update Account,
+CQ.5.10.1.,admin,,You see a warning at the top which says: Are you sure you want to change your email address? You will be logged out + will need to verify your account again.
+CQ.5.11.,admin,Click OK,
+CQ.5.11.1.,admin,,You are logged out and are taken to the home page
+CQ.5.11.2.,admin,,You see a message which says: Email address updated. You have been logged out for email address verification.
+CQ.5.11.3.,admin,,You see a message which says:  Debug mode - url for reset is /account/reset/39494d7f170f41439323dfa8cf8d392d
+CQ.5.12.,admin,Click  Debug mode - url for reset is /account/reset/39494d7f170f41439323dfa8cf8d392d and set a new password,
+CQ.5.12.1.,admin,,You are taken back to the home page and you are logged in
+CQ.5.12.2.,admin,,You see a message 'New password has been set and you're now logged in.'
+CQ.5.13.,admin,Go back to Settings under My Account,
+CQ.5.13.1.,admin,,Your new email address is stored
+CQ.5.14.,admin,"Click ""Generate a new API Key""",
+CQ.5.14.1.,admin,,Your API Key at the top of the page is updated
+CQ.5.14.2.,admin,,You receive a flash message saying your record is updated and the API key has changed
+CQ.5.15.,admin,"Click ""Click to Copy"" icon next to your API key",
+CQ.5.15.1.,admin,,The API key is copied to your clipboard
+CQ.5.15.2.,admin,,Confirmation message appears and dissapears after a moment
+CQ.5.16.,admin,"Enter mismatched passwords into the ""Change your password"" boxes and click ""Update Account""",
+CQ.5.16.1.,admin,,You receive an error warning 'Passwords must match'
+CQ.5.17.,admin,"Enter matching passwords into the ""Change your password"" boxes and click ""Update""",
+CQ.5.17.1.,admin,,You receive a flash message saying your record is updated
+CQ.5.18.,admin,"Click ""logout"" on the top right of the page",
+CQ.5.18.1.,admin,,You see a flash message confirming that you are logged out and you are taken to the home page
+CQ.5.19.,admin,"Click ""login"" on the top right of the page",
+CQ.5.20.,admin,Log in with your updated password,
+CQ.5.20.1.,admin,,You see a Welcome back message
+CQ.5.21.,admin,"Add a role to your user account and click ""Update""",
+CQ.5.21.1.,admin,,You receive a flash message saying your record is updated
+CQ.5.21.2.,admin,,The new role is associated with your account
+CQ.5.22.,admin,"Delete the role you added by pressing the ""x"" next to the name of the role, then click ""Update""",
+CQ.5.22.1.,admin,,You receive a flash message saying your record is updated
+CQ.5.22.2.,admin,,The new role has gone
+CQ.5.23.,admin,WARNING: only carry out the next steps on a test system where your account can be recovered later,
+CQ.5.24.,admin,"Click ""Delete""",
+CQ.5.24.1.,admin,,A flash message says: 'Check the box to confirm you really mean it!'
+CQ.5.25.,admin,"Check the ""yes, I'm sure"" checkbox",
+CQ.5.26.,admin,"Click ""Delete""",
+CQ.5.26.1.,admin,,A flash message tells you the user account + number has been deleted
+CQ.5.26.2.,admin,,You are redirected to the account search page
+CQ.5.27.,admin,Put the username of the account you deleted into the search box,
+CQ.5.27.1.,admin,,There are no results to display
 ----------,----------,----------,----------

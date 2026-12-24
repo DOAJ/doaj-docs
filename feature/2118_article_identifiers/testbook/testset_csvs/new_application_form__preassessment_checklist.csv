@@ -4,152 +4,152 @@ Step Number,User/User Role,Action,Expected Test Results,Testers feedback on scri
 ~~~~~~~~~~,~~~~~~~~~~,new_application_form/preassessment_checklist,~~~~~~~~~~
 ~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
 ----------,----------,----------,----------
-## BT.1,----------,## Checkbox is only shown for Mexico and Indonesia,----------
+## BU.1,----------,## Checkbox is only shown for Mexico and Indonesia,----------
 ,,Setup: You need a publisher account that can start a new application (use a fresh account or start a fresh draft),
-BT.1.1.,publisher,"Go to the application form
+BU.1.1.,publisher,"Go to the application form
 
 http://testdoaj.cottagelabs.com//apply",
-BT.1.2.,publisher,"Complete page 1 (Open access compliance) and click Next, or skip to page 2 (About) using the progress bar. Do not touch the ""Publisher's country"" field yet",
-BT.1.2.1.,publisher,,"No pre-assessment checklist checkbox is visible below ""Publisher's country"""
-BT.1.3.,publisher,"In ""Publisher's country"", select any country other than Mexico or Indonesia (e.g. France)",
-BT.1.3.1.,publisher,,No checkbox appears
-BT.1.4.,publisher,"Change ""Publisher's country"" to Mexico",
-BT.1.4.1.,publisher,,"A checkbox appears below the field reading: ""I confirm that I have completed the pre-assessment checklist"""
-BT.1.4.2.,publisher,,"The ""pre-assessment checklist"" link goes to the Spanish-language Google Form"
-BT.1.5.,publisher,"Change ""Publisher's country"" to Indonesia",
-BT.1.5.1.,publisher,,The checkbox is shown with the same wording
-BT.1.5.2.,publisher,,"The ""pre-assessment checklist"" link now goes to the English-language Google Form"
-BT.1.6.,publisher,"Change ""Publisher's country"" back to a country that is not Mexico or Indonesia",
-BT.1.6.1.,publisher,,The checkbox and its accompanying text disappear entirely
+BU.1.2.,publisher,"Complete page 1 (Open access compliance) and click Next, or skip to page 2 (About) using the progress bar. Do not touch the ""Publisher's country"" field yet",
+BU.1.2.1.,publisher,,"No pre-assessment checklist checkbox is visible below ""Publisher's country"""
+BU.1.3.,publisher,"In ""Publisher's country"", select any country other than Mexico or Indonesia (e.g. France)",
+BU.1.3.1.,publisher,,No checkbox appears
+BU.1.4.,publisher,"Change ""Publisher's country"" to Mexico",
+BU.1.4.1.,publisher,,"A checkbox appears below the field reading: ""I confirm that I have completed the pre-assessment checklist"""
+BU.1.4.2.,publisher,,"The ""pre-assessment checklist"" link goes to the Spanish-language Google Form"
+BU.1.5.,publisher,"Change ""Publisher's country"" to Indonesia",
+BU.1.5.1.,publisher,,The checkbox is shown with the same wording
+BU.1.5.2.,publisher,,"The ""pre-assessment checklist"" link now goes to the English-language Google Form"
+BU.1.6.,publisher,"Change ""Publisher's country"" back to a country that is not Mexico or Indonesia",
+BU.1.6.1.,publisher,,The checkbox and its accompanying text disappear entirely
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.2,----------,## Checklist help text and links,----------
-BT.2.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
-
-http://testdoaj.cottagelabs.com//apply",
-BT.2.2.,publisher,"Select Mexico or Indonesia in ""Publisher's country""",
-BT.2.2.1.,publisher,,"Below the checkbox there is an explanatory paragraph beginning ""We are launching a pre-assessment checklist..."" and ending ""...please see our blogpost"""
-BT.2.2.2.,publisher,,"Below that there are two separate lines: ""For Mexican journals, please use the Spanish version"" and ""For Indonesian journals, please use the English version"""
-BT.2.2.3.,publisher,,The two lines use the same font size and spacing as the paragraph above them
-BT.2.3.,publisher,"Click the ""blogpost"" link",
-BT.2.3.1.,publisher,,The DOAJ blog announcement post (blog.doaj.org/2026/09/28/...) opens in a new tab
-BT.2.4.,publisher,"Click the ""Spanish version"" link",
-BT.2.4.1.,publisher,,The Mexico (Spanish-language) checklist Google Form opens in a new tab
-BT.2.5.,publisher,"Click the ""English version"" link",
-BT.2.5.1.,publisher,,The Indonesia (English-language) checklist Google Form opens in a new tab
-BT.2.6.,publisher,"Click the ""pre-assessment checklist"" link in the checkbox label",
-BT.2.6.1.,publisher,,The checklist for the selected country opens in a new tab
-----------,----------,----------,----------
-
-----------,----------,----------,----------
-## BT.3,----------,## Checkbox is required to leave page 2,----------
-BT.3.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
+## BU.2,----------,## Checklist help text and links,----------
+BU.2.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
 
 http://testdoaj.cottagelabs.com//apply",
-BT.3.2.,publisher,"Fill in all the required fields on page 2, selecting Mexico or Indonesia in ""Publisher's country""",
-BT.3.3.,publisher,Leave the pre-assessment checklist checkbox unchecked and click Next,
-BT.3.3.1.,publisher,,You are not taken to page 3
-BT.3.3.2.,publisher,,"A red error message with a warning icon appears by the checkbox: ""You must confirm you have completed the pre-assessment checklist before continuing"""
-BT.3.3.3.,publisher,,The error looks the same as the other required-field errors on the page
-BT.3.4.,publisher,Tick the checkbox,
-BT.3.4.1.,publisher,,The error message disappears
-BT.3.5.,publisher,Click Next,
-BT.3.5.1.,publisher,,You are taken to page 3 (Copyright & licensing) as normal
-BT.3.6.,publisher,"Click Back to return to page 2, then change ""Publisher's country"" to a country that is not Mexico or Indonesia",
-BT.3.7.,publisher,Click Next,
-BT.3.7.1.,publisher,,You are taken to page 3 as normal; there is no checkbox and nothing blocks you
+BU.2.2.,publisher,"Select Mexico or Indonesia in ""Publisher's country""",
+BU.2.2.1.,publisher,,"Below the checkbox there is an explanatory paragraph beginning ""We are launching a pre-assessment checklist..."" and ending ""...please see our blogpost"""
+BU.2.2.2.,publisher,,"Below that there are two separate lines: ""For Mexican journals, please use the Spanish version"" and ""For Indonesian journals, please use the English version"""
+BU.2.2.3.,publisher,,The two lines use the same font size and spacing as the paragraph above them
+BU.2.3.,publisher,"Click the ""blogpost"" link",
+BU.2.3.1.,publisher,,The DOAJ blog announcement post (blog.doaj.org/2026/09/28/...) opens in a new tab
+BU.2.4.,publisher,"Click the ""Spanish version"" link",
+BU.2.4.1.,publisher,,The Mexico (Spanish-language) checklist Google Form opens in a new tab
+BU.2.5.,publisher,"Click the ""English version"" link",
+BU.2.5.1.,publisher,,The Indonesia (English-language) checklist Google Form opens in a new tab
+BU.2.6.,publisher,"Click the ""pre-assessment checklist"" link in the checkbox label",
+BU.2.6.1.,publisher,,The checklist for the selected country opens in a new tab
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.4,----------,## Checkbox cannot be bypassed using the progress menu,----------
-BT.4.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
-
-http://testdoaj.cottagelabs.com//apply",
-BT.4.2.,publisher,"Fill in all the required fields on page 2, selecting Mexico or Indonesia in ""Publisher's country"", and leave the pre-assessment checklist checkbox unchecked",
-BT.4.3.,publisher,"Instead of clicking Next, click on (3) in the application progress menu on the right",
-BT.4.3.1.,publisher,,The checklist error message is shown by the checkbox
-BT.4.3.2.,publisher,,"You are still taken to page 3, and page 2 is marked red in the progress menu"
-BT.4.4.,publisher,Complete pages 3 to 6 and go to page 7 (Review your answers),
-BT.4.4.1.,publisher,,A red alert is shown saying that you cannot submit the application because it contains some invalid fields
-BT.4.5.,publisher,Check the consent box at the bottom of the page,
-BT.4.5.1.,publisher,,The Submit button stays greyed out and cannot be clicked
-BT.4.6.,publisher,"Click ""Edit this section"" for the About section, tick the pre-assessment checklist checkbox, and click ""Review your answers"" in the progress menu",
-BT.4.6.1.,publisher,,The invalid-fields alert is no longer shown
-BT.4.7.,publisher,Check the consent box,
-BT.4.7.1.,publisher,,The Submit button becomes active and the application can be submitted
-----------,----------,----------,----------
-
-----------,----------,----------,----------
-## BT.5,----------,## Checkbox resets when the country is changed,----------
-BT.5.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
+## BU.3,----------,## Checkbox is required to leave page 2,----------
+BU.3.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
 
 http://testdoaj.cottagelabs.com//apply",
-BT.5.2.,publisher,"Select Mexico in ""Publisher's country"" and tick the checkbox",
-BT.5.3.,publisher,"Change ""Publisher's country"" to Indonesia",
-BT.5.3.1.,publisher,,"The checkbox is shown again, unchecked (the tick for Mexico is not carried over)"
-BT.5.4.,publisher,"Tick the checkbox again, then change ""Publisher's country"" to a country that is not Mexico or Indonesia",
-BT.5.4.1.,publisher,,The checkbox disappears
-BT.5.5.,publisher,"Change ""Publisher's country"" back to Mexico",
-BT.5.5.1.,publisher,,"The checkbox is shown again, unchecked"
+BU.3.2.,publisher,"Fill in all the required fields on page 2, selecting Mexico or Indonesia in ""Publisher's country""",
+BU.3.3.,publisher,Leave the pre-assessment checklist checkbox unchecked and click Next,
+BU.3.3.1.,publisher,,You are not taken to page 3
+BU.3.3.2.,publisher,,"A red error message with a warning icon appears by the checkbox: ""You must confirm you have completed the pre-assessment checklist before continuing"""
+BU.3.3.3.,publisher,,The error looks the same as the other required-field errors on the page
+BU.3.4.,publisher,Tick the checkbox,
+BU.3.4.1.,publisher,,The error message disappears
+BU.3.5.,publisher,Click Next,
+BU.3.5.1.,publisher,,You are taken to page 3 (Copyright & licensing) as normal
+BU.3.6.,publisher,"Click Back to return to page 2, then change ""Publisher's country"" to a country that is not Mexico or Indonesia",
+BU.3.7.,publisher,Click Next,
+BU.3.7.1.,publisher,,You are taken to page 3 as normal; there is no checkbox and nothing blocks you
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.6,----------,## Checkbox is shown when returning to a saved draft,----------
-BT.6.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
+## BU.4,----------,## Checkbox cannot be bypassed using the progress menu,----------
+BU.4.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
 
 http://testdoaj.cottagelabs.com//apply",
-BT.6.2.,publisher,"Fill in the journal title, select Mexico in ""Publisher's country"" and leave the checkbox unchecked",
-BT.6.3.,publisher,Save the application as a draft,
-BT.6.4.,publisher,Go to your publisher dashboard and re-open the draft application,
-BT.6.5.,publisher,Go to page 2 (About),
-BT.6.5.1.,publisher,,"Mexico is selected in ""Publisher's country"""
-BT.6.5.2.,publisher,,"The pre-assessment checklist checkbox is already shown, unchecked, without having to change the country"
-BT.6.6.,publisher,"Tick the checkbox, then save the application as a draft again",
-BT.6.7.,publisher,Re-open the draft from your publisher dashboard and go to page 2 (About),
-BT.6.7.1.,publisher,,"The checkbox is shown but is unchecked again. This is expected - the tick is not saved with the draft, so the applicant must confirm again before continuing."
-BT.6.8.,publisher,Click Next without ticking the checkbox,
-BT.6.8.1.,publisher,,You are not taken to page 3 and the checklist error message is shown
+BU.4.2.,publisher,"Fill in all the required fields on page 2, selecting Mexico or Indonesia in ""Publisher's country"", and leave the pre-assessment checklist checkbox unchecked",
+BU.4.3.,publisher,"Instead of clicking Next, click on (3) in the application progress menu on the right",
+BU.4.3.1.,publisher,,The checklist error message is shown by the checkbox
+BU.4.3.2.,publisher,,"You are still taken to page 3, and page 2 is marked red in the progress menu"
+BU.4.4.,publisher,Complete pages 3 to 6 and go to page 7 (Review your answers),
+BU.4.4.1.,publisher,,A red alert is shown saying that you cannot submit the application because it contains some invalid fields
+BU.4.5.,publisher,Check the consent box at the bottom of the page,
+BU.4.5.1.,publisher,,The Submit button stays greyed out and cannot be clicked
+BU.4.6.,publisher,"Click ""Edit this section"" for the About section, tick the pre-assessment checklist checkbox, and click ""Review your answers"" in the progress menu",
+BU.4.6.1.,publisher,,The invalid-fields alert is no longer shown
+BU.4.7.,publisher,Check the consent box,
+BU.4.7.1.,publisher,,The Submit button becomes active and the application can be submitted
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.7,----------,## Checkbox does not appear on the editorial application form,----------
-BT.7.1.,admin,"Find an existing application whose publisher's country is Mexico or Indonesia (or set one on any application), and open it for review/edit",
-BT.7.1.1.,admin,,"No pre-assessment checklist checkbox appears below ""Publisher's country"""
-BT.7.2.,admin,"Change ""Publisher's country"" between Mexico, Indonesia and another country",
-BT.7.2.1.,admin,,"The checkbox never appears, regardless of the country selected"
-BT.7.3.,admin,Repeat the above as an editor or associate editor on an application assigned to you,
-BT.7.3.1.,admin,,The checkbox never appears
+## BU.5,----------,## Checkbox resets when the country is changed,----------
+BU.5.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
+
+http://testdoaj.cottagelabs.com//apply",
+BU.5.2.,publisher,"Select Mexico in ""Publisher's country"" and tick the checkbox",
+BU.5.3.,publisher,"Change ""Publisher's country"" to Indonesia",
+BU.5.3.1.,publisher,,"The checkbox is shown again, unchecked (the tick for Mexico is not carried over)"
+BU.5.4.,publisher,"Tick the checkbox again, then change ""Publisher's country"" to a country that is not Mexico or Indonesia",
+BU.5.4.1.,publisher,,The checkbox disappears
+BU.5.5.,publisher,"Change ""Publisher's country"" back to Mexico",
+BU.5.5.1.,publisher,,"The checkbox is shown again, unchecked"
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.8,----------,## Checkbox does not appear on the journal form,----------
-BT.8.1.,admin,"Find a journal in DOAJ whose publisher's country is Mexico or Indonesia (or set one on any journal), and open it for editing",
-BT.8.1.1.,admin,,"No pre-assessment checklist checkbox appears below ""Publisher's country"""
-BT.8.2.,admin,"Change ""Publisher's country"" between Mexico, Indonesia and another country",
-BT.8.2.1.,admin,,"The checkbox never appears, regardless of the country selected"
-BT.8.3.,admin,"Click ""SAVE""",
-BT.8.3.1.,admin,,The journal saves without being blocked by any checklist validation
+## BU.6,----------,## Checkbox is shown when returning to a saved draft,----------
+BU.6.1.,publisher,"Go to the application form, skip to page 2 (About) using the progress bar
+
+http://testdoaj.cottagelabs.com//apply",
+BU.6.2.,publisher,"Fill in the journal title, select Mexico in ""Publisher's country"" and leave the checkbox unchecked",
+BU.6.3.,publisher,Save the application as a draft,
+BU.6.4.,publisher,Go to your publisher dashboard and re-open the draft application,
+BU.6.5.,publisher,Go to page 2 (About),
+BU.6.5.1.,publisher,,"Mexico is selected in ""Publisher's country"""
+BU.6.5.2.,publisher,,"The pre-assessment checklist checkbox is already shown, unchecked, without having to change the country"
+BU.6.6.,publisher,"Tick the checkbox, then save the application as a draft again",
+BU.6.7.,publisher,Re-open the draft from your publisher dashboard and go to page 2 (About),
+BU.6.7.1.,publisher,,"The checkbox is shown but is unchecked again. This is expected - the tick is not saved with the draft, so the applicant must confirm again before continuing."
+BU.6.8.,publisher,Click Next without ticking the checkbox,
+BU.6.8.1.,publisher,,You are not taken to page 3 and the checklist error message is shown
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.9,----------,## Checkbox does not appear on the update request form,----------
+## BU.7,----------,## Checkbox does not appear on the editorial application form,----------
+BU.7.1.,admin,"Find an existing application whose publisher's country is Mexico or Indonesia (or set one on any application), and open it for review/edit",
+BU.7.1.1.,admin,,"No pre-assessment checklist checkbox appears below ""Publisher's country"""
+BU.7.2.,admin,"Change ""Publisher's country"" between Mexico, Indonesia and another country",
+BU.7.2.1.,admin,,"The checkbox never appears, regardless of the country selected"
+BU.7.3.,admin,Repeat the above as an editor or associate editor on an application assigned to you,
+BU.7.3.1.,admin,,The checkbox never appears
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## BU.8,----------,## Checkbox does not appear on the journal form,----------
+BU.8.1.,admin,"Find a journal in DOAJ whose publisher's country is Mexico or Indonesia (or set one on any journal), and open it for editing",
+BU.8.1.1.,admin,,"No pre-assessment checklist checkbox appears below ""Publisher's country"""
+BU.8.2.,admin,"Change ""Publisher's country"" between Mexico, Indonesia and another country",
+BU.8.2.1.,admin,,"The checkbox never appears, regardless of the country selected"
+BU.8.3.,admin,"Click ""SAVE""",
+BU.8.3.1.,admin,,The journal saves without being blocked by any checklist validation
+----------,----------,----------,----------
+
+----------,----------,----------,----------
+## BU.9,----------,## Checkbox does not appear on the update request form,----------
 ,,Setup: You need a publisher account which owns a journal in DOAJ whose publisher's country is Mexico or Indonesia,
-BT.9.1.,publisher,Go to your publisher dashboard and start an update request for that journal,
-BT.9.2.,publisher,"Go to the ""Publisher's country"" field",
-BT.9.2.1.,publisher,,"No pre-assessment checklist checkbox appears, even though the country is Mexico or Indonesia"
-BT.9.3.,publisher,"Change ""Publisher's country"" to the other of Mexico/Indonesia",
-BT.9.3.1.,publisher,,The checkbox still does not appear
+BU.9.1.,publisher,Go to your publisher dashboard and start an update request for that journal,
+BU.9.2.,publisher,"Go to the ""Publisher's country"" field",
+BU.9.2.1.,publisher,,"No pre-assessment checklist checkbox appears, even though the country is Mexico or Indonesia"
+BU.9.3.,publisher,"Change ""Publisher's country"" to the other of Mexico/Indonesia",
+BU.9.3.1.,publisher,,The checkbox still does not appear
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BT.10,----------,## Checkbox state is not saved with the application,----------
-BT.10.1.,publisher,"Go to the application form and complete and submit an application with Mexico or Indonesia as ""Publisher's country"", ticking the pre-assessment checklist checkbox when prompted
+## BU.10,----------,## Checkbox state is not saved with the application,----------
+BU.10.1.,publisher,"Go to the application form and complete and submit an application with Mexico or Indonesia as ""Publisher's country"", ticking the pre-assessment checklist checkbox when prompted
 
 http://testdoaj.cottagelabs.com//apply",
-BT.10.1.1.,publisher,,The application submits successfully and you are shown the confirmation page
-BT.10.2.,publisher,"As an admin, open the submitted application (or inspect the Application record in Elasticsearch)",
-BT.10.2.1.,publisher,,There is no field anywhere in the application relating to the pre-assessment checklist checkbox. This is expected - the checkbox is UI-only and is not stored.
-BT.10.3.,publisher,"Note: the checkbox requirement is enforced in the browser only. Submitting via the API, or bypassing the JavaScript validation, is not blocked by it. This is a known and accepted limitation, not a bug.",
+BU.10.1.1.,publisher,,The application submits successfully and you are shown the confirmation page
+BU.10.2.,publisher,"As an admin, open the submitted application (or inspect the Application record in Elasticsearch)",
+BU.10.2.1.,publisher,,There is no field anywhere in the application relating to the pre-assessment checklist checkbox. This is expected - the checkbox is UI-only and is not stored.
+BU.10.3.,publisher,"Note: the checkbox requirement is enforced in the browser only. Submitting via the API, or bypassing the JavaScript validation, is not blocked by it. This is a known and accepted limitation, not a bug.",
 ----------,----------,----------,----------
 

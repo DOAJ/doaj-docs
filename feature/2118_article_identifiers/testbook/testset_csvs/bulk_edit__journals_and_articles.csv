@@ -4,185 +4,185 @@ Step Number,User/User Role,Action,Expected Test Results,Testers feedback on scri
 ~~~~~~~~~~,~~~~~~~~~~,bulk_edit/journals_and_articles,~~~~~~~~~~
 ~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
 ----------,----------,----------,----------
-## Z.1,----------,## Bulk Edit General,----------
-Z.1.1.,admin,Go to the admin journals and articles search page at /admin/admin_site_search,
-Z.1.1.1.,admin,,"On the top right, the ""Bulk Edit Records"" box is visible, and ""Submit"" is disabled"
-Z.1.2.,admin,"From the ""Select action"" pull-down choose ""Withdraw from DOAJ""",
-Z.1.2.1.,admin,,"Warning under the Submit button is displayed: ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"""
-Z.1.3.,admin,"From the ""Select action"" pull-down choose ""Reinstate into DOAJ""",
-Z.1.3.1.,admin,,"Warning under the Submit button is displayed: ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"""
-Z.1.4.,admin,"From the ""Select action"" pull-down choose ""Journal: edit metadata...""",
-Z.1.4.1.,admin,,"Additional options unfold under Bulk Edit Records pull down but Submit button is disabled and two warnings appear: ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"" is displayed under the Submit button; and a Note: 'Note that bulk editing journals via this form behaves as if you have used the individual Journal edit form for each selected record and selected the ""Allow incomplete form"" checkbox. You will NOT receive validation errors for records which are missing required fields'"
-Z.1.5.,admin,"From the ""Select action"" pull-down choose ""Journal: Assign to editor group...""",
-Z.1.5.1.,admin,,"""Enter new editor group"" pull down unfold below but submit button is disabled and warning ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"" is displayed under the Submit button"
-Z.1.5.2.,admin,,Click in the sub-pulldown and you are asked to type 1 or more character
-Z.1.6.,admin,"From the ""Select action"" pull-down choose ""Journal: Add a note...""",
-Z.1.6.1.,admin,,"""Type note here..."" text field show up below but submit button is disabled and warning ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"" is displayed under the button"
+## BA.1,----------,## Bulk Edit General,----------
+BA.1.1.,admin,Go to the admin journals and articles search page at /admin/admin_site_search,
+BA.1.1.1.,admin,,"On the top right, the ""Bulk Edit Records"" box is visible, and ""Submit"" is disabled"
+BA.1.2.,admin,"From the ""Select action"" pull-down choose ""Withdraw from DOAJ""",
+BA.1.2.1.,admin,,"Warning under the Submit button is displayed: ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"""
+BA.1.3.,admin,"From the ""Select action"" pull-down choose ""Reinstate into DOAJ""",
+BA.1.3.1.,admin,,"Warning under the Submit button is displayed: ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"""
+BA.1.4.,admin,"From the ""Select action"" pull-down choose ""Journal: edit metadata...""",
+BA.1.4.1.,admin,,"Additional options unfold under Bulk Edit Records pull down but Submit button is disabled and two warnings appear: ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"" is displayed under the Submit button; and a Note: 'Note that bulk editing journals via this form behaves as if you have used the individual Journal edit form for each selected record and selected the ""Allow incomplete form"" checkbox. You will NOT receive validation errors for records which are missing required fields'"
+BA.1.5.,admin,"From the ""Select action"" pull-down choose ""Journal: Assign to editor group...""",
+BA.1.5.1.,admin,,"""Enter new editor group"" pull down unfold below but submit button is disabled and warning ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"" is displayed under the Submit button"
+BA.1.5.2.,admin,,Click in the sub-pulldown and you are asked to type 1 or more character
+BA.1.6.,admin,"From the ""Select action"" pull-down choose ""Journal: Add a note...""",
+BA.1.6.1.,admin,,"""Type note here..."" text field show up below but submit button is disabled and warning ""You need to select ""Journal"" from the ""Journals vs. Articles facet"" to use this option"" is displayed under the button"
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## Z.2,----------,## Withdraw from DOAJ,----------
-Z.2.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
-Z.2.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
-Z.2.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals and from ""in DOAJ?"" choose ""True"" (note how many journals are not in DOAJ for future reference)",
-Z.2.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found  for future reference"
-Z.2.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""withdraw from DOAJ"" and click ""Submit"" button",
-Z.2.4.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
-Z.2.4.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
-Z.2.5.,admin,"Click ""Cancel"" on pop up",
-Z.2.5.1.,admin,,The operation is cancelled
-Z.2.6.,admin,"Click ""Submit"" button again",
-Z.2.7.,admin,"Click ""OK"" on the pop-up",
-Z.2.7.1.,admin,,Message banner appears on the top of the page that includes:
-Z.2.7.2.,admin,,Numer of journals queued for edit
-Z.2.7.3.,admin,,Link to the background job interface
-Z.2.7.4.,admin,,A link to dismiss the message
-Z.2.8.,admin,Click on the link provided to see the background job that was created,
-Z.2.8.1.,admin,,The set_in_doaj background job is created
-Z.2.9.,admin,"Click ""More Information""",
-Z.2.9.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and set_in_doaj__in_doaj -- true parameter is set
-Z.2.10.,admin,Close the background jobs window,
-Z.2.11.,admin,Click dismiss on the message banner,
-Z.2.11.1.,admin,,Banner disappears
+## BA.2,----------,## Withdraw from DOAJ,----------
+BA.2.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
+BA.2.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
+BA.2.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals and from ""in DOAJ?"" choose ""True"" (note how many journals are not in DOAJ for future reference)",
+BA.2.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found  for future reference"
+BA.2.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""withdraw from DOAJ"" and click ""Submit"" button",
+BA.2.4.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
+BA.2.4.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
+BA.2.5.,admin,"Click ""Cancel"" on pop up",
+BA.2.5.1.,admin,,The operation is cancelled
+BA.2.6.,admin,"Click ""Submit"" button again",
+BA.2.7.,admin,"Click ""OK"" on the pop-up",
+BA.2.7.1.,admin,,Message banner appears on the top of the page that includes:
+BA.2.7.2.,admin,,Numer of journals queued for edit
+BA.2.7.3.,admin,,Link to the background job interface
+BA.2.7.4.,admin,,A link to dismiss the message
+BA.2.8.,admin,Click on the link provided to see the background job that was created,
+BA.2.8.1.,admin,,The set_in_doaj background job is created
+BA.2.9.,admin,"Click ""More Information""",
+BA.2.9.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and set_in_doaj__in_doaj -- true parameter is set
+BA.2.10.,admin,Close the background jobs window,
+BA.2.11.,admin,Click dismiss on the message banner,
+BA.2.11.1.,admin,,Banner disappears
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## Z.3,----------,## Reinstate into DOAJ,----------
-Z.3.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
-Z.3.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
-Z.3.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals and from ""in DOAJ?"" choose ""False"" (note how many journals are not in DOAJ for future reference)",
-Z.3.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found  for future reference"
-Z.3.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""withdraw from DOAJ"" and click ""Submit"" button",
-Z.3.4.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
-Z.3.4.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
-Z.3.5.,admin,"Click ""Cancel"" on pop up",
-Z.3.5.1.,admin,,The operation is cancelled
-Z.3.6.,admin,"Click ""Submit"" button again",
-Z.3.7.,admin,"Click ""OK"" on the pop-up",
-Z.3.7.1.,admin,,Message banner appears on the top of the page that includes:
-Z.3.7.2.,admin,,Numer of journals queued for edit
-Z.3.7.3.,admin,,Link to the background job interface
-Z.3.8.,admin,Click on the link provided to see the background job that was created,
-Z.3.8.1.,admin,,The set_in_doaj background job is created
-Z.3.9.,admin,"Click ""More Information""",
-Z.3.9.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and set_in_doaj__in_doaj -- true parameter is set
-Z.3.10.,admin,Close the background jobs window,
-Z.3.11.,admin,Click dismiss on the message banner,
-Z.3.11.1.,admin,,Banner disappears
+## BA.3,----------,## Reinstate into DOAJ,----------
+BA.3.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
+BA.3.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
+BA.3.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals and from ""in DOAJ?"" choose ""False"" (note how many journals are not in DOAJ for future reference)",
+BA.3.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found  for future reference"
+BA.3.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""withdraw from DOAJ"" and click ""Submit"" button",
+BA.3.4.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
+BA.3.4.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
+BA.3.5.,admin,"Click ""Cancel"" on pop up",
+BA.3.5.1.,admin,,The operation is cancelled
+BA.3.6.,admin,"Click ""Submit"" button again",
+BA.3.7.,admin,"Click ""OK"" on the pop-up",
+BA.3.7.1.,admin,,Message banner appears on the top of the page that includes:
+BA.3.7.2.,admin,,Numer of journals queued for edit
+BA.3.7.3.,admin,,Link to the background job interface
+BA.3.8.,admin,Click on the link provided to see the background job that was created,
+BA.3.8.1.,admin,,The set_in_doaj background job is created
+BA.3.9.,admin,"Click ""More Information""",
+BA.3.9.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and set_in_doaj__in_doaj -- true parameter is set
+BA.3.10.,admin,Close the background jobs window,
+BA.3.11.,admin,Click dismiss on the message banner,
+BA.3.11.1.,admin,,Banner disappears
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## Z.4,----------,## Journal: edit metadata...,----------
-Z.4.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
-Z.4.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
-Z.4.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
-Z.4.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found for future reference"
-Z.4.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Journal: edit metadata ...""",
-Z.4.4.1.,admin,,"Form unfold below the pull down that includes fields: ""Publisher"", ""Platform, Host or Aggregator"", ""Country"", ""Owner"", ""Contact Name"", ""Contact's email address"""
-Z.4.5.,admin,Input value for one or many of the fields,
-Z.4.6.,admin,"Click ""Submit"" button",
-Z.4.6.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
-Z.4.6.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
-Z.4.7.,admin,"Click ""Cancel"" on pop up",
-Z.4.7.1.,admin,,The operation is cancelled
-Z.4.8.,admin,"Click ""Submit"" button again",
-Z.4.9.,admin,"Click ""OK"" on the pop-up",
-Z.4.9.1.,admin,,Message banner appears on the top of the page that includes:
-Z.4.9.2.,admin,,Numer of journals queued for edit
-Z.4.9.3.,admin,,Link to the background job interface
-Z.4.10.,admin,Click on the link provided to see the background job that was created,
-Z.4.10.1.,admin,,The set_in_doaj background job is created
-Z.4.11.,admin,"Click ""More Information""",
-Z.4.11.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and set_in_doaj__in_doaj -- true parameter is set
-Z.4.12.,admin,Close the background jobs window,
-Z.4.13.,admin,Click dismiss on the message banner,
-Z.4.13.1.,admin,,Banner disappears
+## BA.4,----------,## Journal: edit metadata...,----------
+BA.4.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
+BA.4.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
+BA.4.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
+BA.4.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found for future reference"
+BA.4.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Journal: edit metadata ...""",
+BA.4.4.1.,admin,,"Form unfold below the pull down that includes fields: ""Publisher"", ""Platform, Host or Aggregator"", ""Country"", ""Owner"", ""Contact Name"", ""Contact's email address"""
+BA.4.5.,admin,Input value for one or many of the fields,
+BA.4.6.,admin,"Click ""Submit"" button",
+BA.4.6.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
+BA.4.6.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
+BA.4.7.,admin,"Click ""Cancel"" on pop up",
+BA.4.7.1.,admin,,The operation is cancelled
+BA.4.8.,admin,"Click ""Submit"" button again",
+BA.4.9.,admin,"Click ""OK"" on the pop-up",
+BA.4.9.1.,admin,,Message banner appears on the top of the page that includes:
+BA.4.9.2.,admin,,Numer of journals queued for edit
+BA.4.9.3.,admin,,Link to the background job interface
+BA.4.10.,admin,Click on the link provided to see the background job that was created,
+BA.4.10.1.,admin,,The set_in_doaj background job is created
+BA.4.11.,admin,"Click ""More Information""",
+BA.4.11.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and set_in_doaj__in_doaj -- true parameter is set
+BA.4.12.,admin,Close the background jobs window,
+BA.4.13.,admin,Click dismiss on the message banner,
+BA.4.13.1.,admin,,Banner disappears
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## Z.5,----------,## Journal: Assign to editor group,----------
-Z.5.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
-Z.5.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
-Z.5.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
-Z.5.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found for future reference"
-Z.5.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Journal: assign to editor group ...""",
-Z.5.4.1.,admin,,"""Enter new editor group"" pull down appears below"
-Z.5.5.,admin,Choose editor group,
-Z.5.6.,admin,"Click ""Submit"" button",
-Z.5.6.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
-Z.5.6.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
-Z.5.7.,admin,"Click ""Cancel"" on pop up",
-Z.5.7.1.,admin,,The operation is cancelled
-Z.5.8.,admin,"Click ""Submit"" button again",
-Z.5.9.,admin,"Click ""OK"" on the pop-up",
-Z.5.9.1.,admin,,Message banner appears on the top of the page that includes:
-Z.5.9.2.,admin,,Numer of journals queued for edit
-Z.5.9.3.,admin,,Link to the background job interface
-Z.5.10.,admin,Click on the link provided to see the background job that was created,
-Z.5.10.1.,admin,,The journal_bulk_edit background job is created
-Z.5.11.,admin,"Click ""More Information""",
-Z.5.11.1.,admin,,"set_in_doaj__journal_ids parameter contains correct number of journals' ids and journal_bulk_edit__replacement_metadata -- {""editor_group"": ""<name>""} parameter is set - where <name> is the name of editors group you've chosen"
-Z.5.12.,admin,Close the background jobs window,
-Z.5.13.,admin,Click dismiss on the message banner,
-Z.5.13.1.,admin,,Banner disappears
+## BA.5,----------,## Journal: Assign to editor group,----------
+BA.5.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
+BA.5.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
+BA.5.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
+BA.5.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found for future reference"
+BA.5.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Journal: assign to editor group ...""",
+BA.5.4.1.,admin,,"""Enter new editor group"" pull down appears below"
+BA.5.5.,admin,Choose editor group,
+BA.5.6.,admin,"Click ""Submit"" button",
+BA.5.6.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
+BA.5.6.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
+BA.5.7.,admin,"Click ""Cancel"" on pop up",
+BA.5.7.1.,admin,,The operation is cancelled
+BA.5.8.,admin,"Click ""Submit"" button again",
+BA.5.9.,admin,"Click ""OK"" on the pop-up",
+BA.5.9.1.,admin,,Message banner appears on the top of the page that includes:
+BA.5.9.2.,admin,,Numer of journals queued for edit
+BA.5.9.3.,admin,,Link to the background job interface
+BA.5.10.,admin,Click on the link provided to see the background job that was created,
+BA.5.10.1.,admin,,The journal_bulk_edit background job is created
+BA.5.11.,admin,"Click ""More Information""",
+BA.5.11.1.,admin,,"set_in_doaj__journal_ids parameter contains correct number of journals' ids and journal_bulk_edit__replacement_metadata -- {""editor_group"": ""<name>""} parameter is set - where <name> is the name of editors group you've chosen"
+BA.5.12.,admin,Close the background jobs window,
+BA.5.13.,admin,Click dismiss on the message banner,
+BA.5.13.1.,admin,,Banner disappears
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## Z.6,----------,## Journal: Add a note,----------
-Z.6.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
-Z.6.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
-Z.6.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
-Z.6.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found for future reference"
-Z.6.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Journal: Add a note ...""",
-Z.6.4.1.,admin,,"""Type note here..."" text area appears below the pull-down"
-Z.6.5.,admin,"Add any note to the ""Type note here... "" text area",
-Z.6.6.,admin,"Click ""Submit"" button",
-Z.6.6.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
-Z.6.6.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
-Z.6.7.,admin,"Click ""Cancel"" on pop up",
-Z.6.7.1.,admin,,The operation is cancelled
-Z.6.8.,admin,Repeat step 2.4,
-Z.6.9.,admin,"Click ""OK""",
-Z.6.9.1.,admin,,Message banner appears on the top of the page that includes:
-Z.6.9.2.,admin,,Numer of journals queued for edit
-Z.6.9.3.,admin,,Link to the background job interface
-Z.6.10.,admin,Click on the link provided to see the background job that was created,
-Z.6.10.1.,admin,,The journal_bulk_edit background job is created
-Z.6.11.,admin,"Click ""More Information""",
-Z.6.11.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and journal_bulk_edit__note parameter is set to your note
-Z.6.12.,admin,Close the background jobs window,
-Z.6.13.,admin,Click dismiss on the message banner,
-Z.6.13.1.,admin,,Banner disappears
+## BA.6,----------,## Journal: Add a note,----------
+BA.6.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
+BA.6.2.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
+BA.6.3.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
+BA.6.3.1.,admin,,"Correct restricted search results appear, note the summary number of journals found for future reference"
+BA.6.4.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Journal: Add a note ...""",
+BA.6.4.1.,admin,,"""Type note here..."" text area appears below the pull-down"
+BA.6.5.,admin,"Add any note to the ""Type note here... "" text area",
+BA.6.6.,admin,"Click ""Submit"" button",
+BA.6.6.1.,admin,,"Pop up appears: ""This operation will affect #nr journals"" (#nr is number of journals, the same as number of journals in search result from 2.3.1)"
+BA.6.6.2.,admin,,"Options ""Cancel"" and ""OK"" is available"
+BA.6.7.,admin,"Click ""Cancel"" on pop up",
+BA.6.7.1.,admin,,The operation is cancelled
+BA.6.8.,admin,Repeat step 2.4,
+BA.6.9.,admin,"Click ""OK""",
+BA.6.9.1.,admin,,Message banner appears on the top of the page that includes:
+BA.6.9.2.,admin,,Numer of journals queued for edit
+BA.6.9.3.,admin,,Link to the background job interface
+BA.6.10.,admin,Click on the link provided to see the background job that was created,
+BA.6.10.1.,admin,,The journal_bulk_edit background job is created
+BA.6.11.,admin,"Click ""More Information""",
+BA.6.11.1.,admin,,set_in_doaj__journal_ids parameter contains correct number of journals' ids and journal_bulk_edit__note parameter is set to your note
+BA.6.12.,admin,Close the background jobs window,
+BA.6.13.,admin,Click dismiss on the message banner,
+BA.6.13.1.,admin,,Banner disappears
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## Z.7,----------,## Journal: Delete records,----------
-Z.7.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
-Z.7.2.,admin,Choose Delete records,
-Z.7.2.1.,admin,,"An message appears saying: You need to select an option in the ""Journals vs. Articles facet"" to use this option"
-Z.7.3.,admin,Select Journals from the facet,
-Z.7.3.1.,admin,,The message disappears
-Z.7.4.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
-Z.7.5.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
-Z.7.6.,admin,Choose the ISSN of one journal and enter it as a search term,
-Z.7.6.1.,admin,,You should have only one journal as your search result
-Z.7.7.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Delete records ...""",
-Z.7.8.,admin,Click Submit,
-Z.7.8.1.,admin,,Warning message appears asking if you sure and shows you OK and Cancel button
-Z.7.9.,admin,Click Cancel,
-Z.7.9.1.,admin,,Message disappears
-Z.7.10.,admin,Click Submit and click OK,
-Z.7.10.1.,admin,,Warning message appears showing the number of journals and articles affected
-Z.7.11.,admin,Click OK,
-Z.7.11.1.,admin,,Message appears showing number of journals and articles queued for edit.
-Z.7.11.2.,admin,,A link to the background job is available
-Z.7.11.3.,admin,,Link to dismiss
-Z.7.12.,admin,Click on the link provided to see the background job that was created,
-Z.7.12.1.,admin,,The journal_bulk_delete background job is created
-Z.7.13.,admin,"Click ""More Information""",
-Z.7.13.1.,admin,,journal_bulk_delete shows the the correct number of journal IDs you deleted. (Should be one if you followed the steps above). selection_query shows the ISSN of the journal.
-Z.7.14.,admin,Close the background jobs window,
-Z.7.15.,admin,Click dismiss on the message banner,
-Z.7.15.1.,admin,,Banner disappears
+## BA.7,----------,## Journal: Delete records,----------
+BA.7.1.,admin,Go to the admin applications search page at /admin/admin_site_search,
+BA.7.2.,admin,Choose Delete records,
+BA.7.2.1.,admin,,"An message appears saying: You need to select an option in the ""Journals vs. Articles facet"" to use this option"
+BA.7.3.,admin,Select Journals from the facet,
+BA.7.3.1.,admin,,The message disappears
+BA.7.4.,admin,"Restrict search journals to smaller number (eg. choose only ""Subject"" -> ""Technology"" and ""Country""-> ""Spain"")",
+BA.7.5.,admin,"From the ""Journals vs. Articles"" assets on the left choose Journals",
+BA.7.6.,admin,Choose the ISSN of one journal and enter it as a search term,
+BA.7.6.1.,admin,,You should have only one journal as your search result
+BA.7.7.,admin,"From Bulk Edit Records ""Select action..."" pull down choose ""Delete records ...""",
+BA.7.8.,admin,Click Submit,
+BA.7.8.1.,admin,,Warning message appears asking if you sure and shows you OK and Cancel button
+BA.7.9.,admin,Click Cancel,
+BA.7.9.1.,admin,,Message disappears
+BA.7.10.,admin,Click Submit and click OK,
+BA.7.10.1.,admin,,Warning message appears showing the number of journals and articles affected
+BA.7.11.,admin,Click OK,
+BA.7.11.1.,admin,,Message appears showing number of journals and articles queued for edit.
+BA.7.11.2.,admin,,A link to the background job is available
+BA.7.11.3.,admin,,Link to dismiss
+BA.7.12.,admin,Click on the link provided to see the background job that was created,
+BA.7.12.1.,admin,,The journal_bulk_delete background job is created
+BA.7.13.,admin,"Click ""More Information""",
+BA.7.13.1.,admin,,journal_bulk_delete shows the the correct number of journal IDs you deleted. (Should be one if you followed the steps above). selection_query shows the ISSN of the journal.
+BA.7.14.,admin,Close the background jobs window,
+BA.7.15.,admin,Click dismiss on the message banner,
+BA.7.15.1.,admin,,Banner disappears
 ----------,----------,----------,----------
 

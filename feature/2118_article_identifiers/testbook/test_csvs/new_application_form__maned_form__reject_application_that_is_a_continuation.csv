@@ -1,38 +1,38 @@
 ----------,----------,----------,----------
-## BS.3,----------,## Reject application that is a continuation,----------
-BS.3.1.,,go to /testdrive/reject_with_continuation,
-BS.3.2.,,login as ProfessorFrostfire (you may want to log in using an incognito window),
-BS.3.3.,,"open ""Advances in Cold Lava Mechanics"" application (available on your dashboard)",
-BS.3.4.,,"change the status to ""Rejected"" in the ""Change status"" input",
-BS.3.5.,,save the application,
-BS.3.5.1.,,,application is saved
-BS.3.5.2.,,,"a warning appears with information about an older journal and a link in ""focus"" mode"
-BS.3.5.3.,,,the form is dimmed; interactions outside the warning are blocked
-BS.3.5.4.,,,"the ""Got it!"" button is displayed at the bottom"
-BS.3.6.,,click the link in the warning,
-BS.3.6.1.,,,"the ""Annals of Cryovolcanic Ecology"" form opens in a new tab"
-BS.3.7.,,"Unlock & Close the journal form, close the tab, and return to the application form",
-BS.3.8.,,"click the ""Got it"" button",
-BS.3.8.1.,,,the warning is now in standard mode
-BS.3.8.2.,,,"the ""Got it!"" button is hidden"
-BS.3.8.3.,,,the application is active and can be unlocked & closed
-BS.3.9.,,Unlock & Close,
-BS.3.10.,,"open the application again (navigate to `/admin/application/<application_id>` or search for ""Advances in Cold Lava Mechanics"" in `/admin/applications`)",
-BS.3.10.1.,,,the warning about the older journal is displayed at the top
-BS.3.10.2.,,,the application is active and editable
-BS.3.10.3.,,,it can be unlocked & closed
-BS.3.11.,,"change the status back to ""In progress"" and save (do not close)",
-BS.3.11.1.,,,the warning disappears
-BS.3.12.,,"once saved, click the ""Quick Reject"" button",
-BS.3.13.,,"choose any rejection reason and click ""Quick Reject""",
-BS.3.13.1.,,,application is saved
-BS.3.13.2.,,,the warning appears again at the top
-BS.3.13.3.,,,the form is dimmed; interactions outside the warning are blocked
-BS.3.14.,,"click ""Got it""",
-BS.3.14.1.,,,the warning returns to standard mode
-BS.3.14.2.,,,the application is active and editable
-BS.3.14.3.,,,it can be unlocked & closed
-BS.3.15.,,change any information (except status) and save,
-BS.3.15.1.,,,the application is saved correctly
-BS.3.15.2.,,,the warning remains in standard mode
+## BT.3,----------,## Reject application that is a continuation,----------
+BT.3.1.,,go to /testdrive/reject_with_continuation,
+BT.3.2.,,login as ProfessorFrostfire (you may want to log in using an incognito window),
+BT.3.3.,,"open ""Advances in Cold Lava Mechanics"" application (available on your dashboard)",
+BT.3.4.,,"change the status to ""Rejected"" in the ""Change status"" input",
+BT.3.5.,,save the application,
+BT.3.5.1.,,,application is saved
+BT.3.5.2.,,,"a warning appears with information about an older journal and a link in ""focus"" mode"
+BT.3.5.3.,,,the form is dimmed; interactions outside the warning are blocked
+BT.3.5.4.,,,"the ""Got it!"" button is displayed at the bottom"
+BT.3.6.,,click the link in the warning,
+BT.3.6.1.,,,"the ""Annals of Cryovolcanic Ecology"" form opens in a new tab"
+BT.3.7.,,"Unlock & Close the journal form, close the tab, and return to the application form",
+BT.3.8.,,"click the ""Got it"" button",
+BT.3.8.1.,,,the warning is now in standard mode
+BT.3.8.2.,,,"the ""Got it!"" button is hidden"
+BT.3.8.3.,,,the application is active and can be unlocked & closed
+BT.3.9.,,Unlock & Close,
+BT.3.10.,,"open the application again (navigate to `/admin/application/<application_id>` or search for ""Advances in Cold Lava Mechanics"" in `/admin/applications`)",
+BT.3.10.1.,,,the warning about the older journal is displayed at the top
+BT.3.10.2.,,,the application is active and editable
+BT.3.10.3.,,,it can be unlocked & closed
+BT.3.11.,,"change the status back to ""In progress"" and save (do not close)",
+BT.3.11.1.,,,the warning disappears
+BT.3.12.,,"once saved, click the ""Quick Reject"" button",
+BT.3.13.,,"choose any rejection reason and click ""Quick Reject""",
+BT.3.13.1.,,,application is saved
+BT.3.13.2.,,,the warning appears again at the top
+BT.3.13.3.,,,the form is dimmed; interactions outside the warning are blocked
+BT.3.14.,,"click ""Got it""",
+BT.3.14.1.,,,the warning returns to standard mode
+BT.3.14.2.,,,the application is active and editable
+BT.3.14.3.,,,it can be unlocked & closed
+BT.3.15.,,change any information (except status) and save,
+BT.3.15.1.,,,the application is saved correctly
+BT.3.15.2.,,,the warning remains in standard mode
 ----------,----------,----------,----------

@@ -4,320 +4,320 @@ Step Number,User/User Role,Action,Expected Test Results,Testers feedback on scri
 ~~~~~~~~~~,~~~~~~~~~~,flagged_journals/flagged_journals,~~~~~~~~~~
 ~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
 ----------,----------,----------,----------
-## BK.1,----------,"## Admin - Add, Edit, Resolve",----------
+## BL.1,----------,"## Admin - Add, Edit, Resolve",----------
 ,,"Setup: At the top of the Testdrive page, the test title is shown followed by its ID, e.g. 'Flags (id: 234)'.",
 ,,"Setup: Usernames and record titles follow the `name__id` format. When the test says to log in as User__<id>, use the test ID, e.g. User__123.",
 ,,"Setup: During the test, you may see multiple records or users with the same name. Always select the one that matches your test ID.",
 ,,Setup: All data in the Testdrive dashboard includes a copy button. You can use it to quickly copy the correct value and use it in the relevant place in the test.,
-BK.1.1.,Admin,Navigate to /testdrive/flags,
-BK.1.2.,Admin,"In a separate tab, login as 'LordWiggleworth__<id>' (admin)",
-BK.1.3.,Admin,"Open the ""Feline Aerodynamics Review Journal__<id>"" admin form - the url is provided in the testdrive",
-BK.1.3.1.,Admin,,Above the notes there is the Add Flag button visible and active
-BK.1.4.,Admin,Click Add Flag button,
-BK.1.4.1.,Admin,,An empty flag form is displayed
-BK.1.5.,Admin,"In 'Assign an admin' input attempt to add username ""MadamPonderleaf__<id>""",
-BK.1.5.1.,Admin,,No matches are found it is not possible to assign this user
-BK.1.6.,Admin,"In 'Assign an admin' input add username ""ProfessorQuibbleton__<id>"" (admin)",
-BK.1.6.1.,Admin,,Username is found and it can be selected
-BK.1.7.,Admin,"Select ""ProfessorQuibbleton__<id>""",
-BK.1.8.,Admin,"In the ""Deadline"" input attempt to add an improbable date (e.g., 2025-02-31)",
-BK.1.8.1.,Admin,,It's not possible to enter an improbable date
-BK.1.9.,Admin,"In the ""Deadline"" input add a date in the past",
-BK.1.9.1.,Admin,,"A warning ""Provided deadline is in the past. Is it correct?"" is displayed under the deadline input"
-BK.1.10.,Admin,Save the form (do not close it),
-BK.1.10.1.,Admin,,Journal form is saved correctly
-BK.1.11.,Admin,In deadline input add a date in exactly 1 week,
-BK.1.11.1.,Admin,,Warning disappears
-BK.1.12.,Admin,In text area add flag's note (any text),
-BK.1.13.,Admin,Save application,
-BK.1.13.1.,Admin,,The flag is saved and additional data (Created by <i>user</i> at <i>date</i>) are displayed
-BK.1.13.2.,Admin,,All fields are editable
-BK.1.13.3.,Admin,,Add Flag button is disabled
-BK.1.14.,Admin,Close the application with Unlock & Close,
-BK.1.15.,Admin,"Open ""The Bermuda Triangle Journal of Lost and Found __<id>"" admin form - the url is provided in the testdrive",
-BK.1.15.1.,Admin,,The record has a flag assigned to MadamPonderleaf__<id>
-BK.1.15.2.,Admin,,All flag fields are editable
-BK.1.15.3.,Admin,,Add Flag button is disabled
-BK.1.16.,Admin,Click Resolve Flag button,
-BK.1.16.1.,Admin,,The flag is marked as resolved - a RESOLVED label is displayed and all related inputs become disabled.
-BK.1.16.2.,Admin,,Add Flag button is active
-BK.1.16.3.,Admin,,Undo Resolving button is active
-BK.1.17.,Admin,Click Undo Resolving,
-BK.1.17.1.,Admin,,The flag is displayed in normal mode
-BK.1.18.,Admin,Click Resolve Flag,
-BK.1.19.,Admin,Click Add Flag,
-BK.1.19.1.,Admin,,A new empty flag form is displayed above the resolved flag
-BK.1.19.2.,Admin,,Add Flag button is disabled
-BK.1.19.3.,Admin,,Resolve Flag under the previous flag is disabled
-BK.1.20.,Admin,Click Cancel to cancel adding a flag,
-BK.1.20.1.,Admin,,The empty form is hidden
-BK.1.20.2.,Admin,,Undo Resolving and Add Flag buttons are active
-BK.1.21.,Admin,Click Add Flag button,
-BK.1.22.,Admin,"Add a new flag, assign it to ProfessorQuibbleton__<id>, set a deadline in over 7 days in the future, and provide a note, then save the application",
-BK.1.22.1.,Admin,,The new flag is saved and displayed
-BK.1.22.2.,Admin,,The old flag was converted to a note with previous flag's details
-BK.1.23.,Admin,Click Unlock & Close to close the application,
-BK.1.24.,Admin,"Open ""Journal of Intergalactic Diplomacy record __<id>"" admin journal form - the url is provided in the testdrive",
-BK.1.24.1.,Admin,,This record has a flag assigned to you (LordWiggleworth__<id>)
-BK.1.24.2.,Admin,,The flag is marked with a red flag icon
-BK.1.24.3.,Admin,,Resolve Flag button is active and all fields are editable
-BK.1.25.,Admin,Unlock and Close the application,
+BL.1.1.,Admin,Navigate to /testdrive/flags,
+BL.1.2.,Admin,"In a separate tab, login as 'LordWiggleworth__<id>' (admin)",
+BL.1.3.,Admin,"Open the ""Feline Aerodynamics Review Journal__<id>"" admin form - the url is provided in the testdrive",
+BL.1.3.1.,Admin,,Above the notes there is the Add Flag button visible and active
+BL.1.4.,Admin,Click Add Flag button,
+BL.1.4.1.,Admin,,An empty flag form is displayed
+BL.1.5.,Admin,"In 'Assign an admin' input attempt to add username ""MadamPonderleaf__<id>""",
+BL.1.5.1.,Admin,,No matches are found it is not possible to assign this user
+BL.1.6.,Admin,"In 'Assign an admin' input add username ""ProfessorQuibbleton__<id>"" (admin)",
+BL.1.6.1.,Admin,,Username is found and it can be selected
+BL.1.7.,Admin,"Select ""ProfessorQuibbleton__<id>""",
+BL.1.8.,Admin,"In the ""Deadline"" input attempt to add an improbable date (e.g., 2025-02-31)",
+BL.1.8.1.,Admin,,It's not possible to enter an improbable date
+BL.1.9.,Admin,"In the ""Deadline"" input add a date in the past",
+BL.1.9.1.,Admin,,"A warning ""Provided deadline is in the past. Is it correct?"" is displayed under the deadline input"
+BL.1.10.,Admin,Save the form (do not close it),
+BL.1.10.1.,Admin,,Journal form is saved correctly
+BL.1.11.,Admin,In deadline input add a date in exactly 1 week,
+BL.1.11.1.,Admin,,Warning disappears
+BL.1.12.,Admin,In text area add flag's note (any text),
+BL.1.13.,Admin,Save application,
+BL.1.13.1.,Admin,,The flag is saved and additional data (Created by <i>user</i> at <i>date</i>) are displayed
+BL.1.13.2.,Admin,,All fields are editable
+BL.1.13.3.,Admin,,Add Flag button is disabled
+BL.1.14.,Admin,Close the application with Unlock & Close,
+BL.1.15.,Admin,"Open ""The Bermuda Triangle Journal of Lost and Found __<id>"" admin form - the url is provided in the testdrive",
+BL.1.15.1.,Admin,,The record has a flag assigned to MadamPonderleaf__<id>
+BL.1.15.2.,Admin,,All flag fields are editable
+BL.1.15.3.,Admin,,Add Flag button is disabled
+BL.1.16.,Admin,Click Resolve Flag button,
+BL.1.16.1.,Admin,,The flag is marked as resolved - a RESOLVED label is displayed and all related inputs become disabled.
+BL.1.16.2.,Admin,,Add Flag button is active
+BL.1.16.3.,Admin,,Undo Resolving button is active
+BL.1.17.,Admin,Click Undo Resolving,
+BL.1.17.1.,Admin,,The flag is displayed in normal mode
+BL.1.18.,Admin,Click Resolve Flag,
+BL.1.19.,Admin,Click Add Flag,
+BL.1.19.1.,Admin,,A new empty flag form is displayed above the resolved flag
+BL.1.19.2.,Admin,,Add Flag button is disabled
+BL.1.19.3.,Admin,,Resolve Flag under the previous flag is disabled
+BL.1.20.,Admin,Click Cancel to cancel adding a flag,
+BL.1.20.1.,Admin,,The empty form is hidden
+BL.1.20.2.,Admin,,Undo Resolving and Add Flag buttons are active
+BL.1.21.,Admin,Click Add Flag button,
+BL.1.22.,Admin,"Add a new flag, assign it to ProfessorQuibbleton__<id>, set a deadline in over 7 days in the future, and provide a note, then save the application",
+BL.1.22.1.,Admin,,The new flag is saved and displayed
+BL.1.22.2.,Admin,,The old flag was converted to a note with previous flag's details
+BL.1.23.,Admin,Click Unlock & Close to close the application,
+BL.1.24.,Admin,"Open ""Journal of Intergalactic Diplomacy record __<id>"" admin journal form - the url is provided in the testdrive",
+BL.1.24.1.,Admin,,This record has a flag assigned to you (LordWiggleworth__<id>)
+BL.1.24.2.,Admin,,The flag is marked with a red flag icon
+BL.1.24.3.,Admin,,Resolve Flag button is active and all fields are editable
+BL.1.25.,Admin,Unlock and Close the application,
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BK.2,----------,## Admin - Flags Notifications,----------
+## BL.2,----------,## Admin - Flags Notifications,----------
 ,,"Setup: If you haven't performed previous test (Admin - Add, Edit, Resolve) prepare the Journal by following all the steps; otherwise you may omit steps 2-9",
-BK.2.1.,Admin,Navigate to /testdrive/flags,
-BK.2.2.,Admin,In a separate tab login as LordWiggleworth__<id> (admin),
-BK.2.3.,Admin,"Feline Aerodynamics Review - a journal assigned to you, with no flags",
-BK.2.4.,Admin,Click Add Flag button,
-BK.2.5.,Admin,"Assign ""ProfessorQuibbleton__<id>""",
-BK.2.6.,Admin,Add deadline in exactly 1 week,
-BK.2.7.,Admin,In the text area add the flag's note (any text),
-BK.2.8.,Admin,"Save application, Unlock & Close the form",
-BK.2.9.,Admin,Log out,
-BK.2.10.,Admin,"In a separate tab log in as ""ProfessorQuibbleton__<id>""",
-BK.2.10.1.,Admin,,"At the top navbar ""Notifications"" indicate a new notification"
-BK.2.11.,Admin,Hover over Notifications button,
-BK.2.12.,Admin,"Click on the ""New flag"" notification",
-BK.2.12.1.,Admin,,"The form of the ""Feline Aerodynamics Review __<id>"" journal is opened in a new tab"
-BK.2.12.2.,Admin,,"On the right the flag is displayed and assigned to you (""ProfessorQuibbleton__<id>"")"
-BK.2.13.,Admin,"Unlock & Close the form, close the tab",
-BK.2.14.,Admin,Click the Notifications button at the top navigation bar,
-BK.2.14.1.,Admin,,/dashboard/notifications opens
-BK.2.14.2.,Admin,,"At the top of the list ""New flag"" notification is displayed."
-BK.2.14.3.,Admin,,"The long description says ""A new flag in 'Feline Aerodynamics Review __<id>' has been assigned to you"""
-BK.2.15.,Admin,Open the testdrive/flags page <b>do not close the page where you are logged in</b>,
-BK.2.16.,Admin,"Click ""Run background task"" button located at the bottom of the testdrive page, wait for the task to execute",
-BK.2.17.,Admin,Go back to the tab where you are logged as ProfessorQuibbleton,
-BK.2.18.,Admin,refresh the page,
-BK.2.19.,Admin,navigate to /dashboard/notifications if not already there,
-BK.2.19.1.,Admin,,"At the top of the notifications list a new notification ""Deadline reminder"" is listed"
-BK.2.19.2.,Admin,,"Long description says ""The deadline for the flag in 'Feline Aerodynamics Review__<id>' is in 7 days."""
-BK.2.19.3.,Admin,,At the top navbar Notifications button has a new notification marked
-BK.2.20.,Admin,"Click ""See action"" link at the right of the new ""Deadline reminder"" notification",
-BK.2.20.1.,Admin,,Feline Aerodynamics Review journal form is opened in a new tab
-BK.2.21.,Admin,"Unlock & Close the form, close the tab",
+BL.2.1.,Admin,Navigate to /testdrive/flags,
+BL.2.2.,Admin,In a separate tab login as LordWiggleworth__<id> (admin),
+BL.2.3.,Admin,"Feline Aerodynamics Review - a journal assigned to you, with no flags",
+BL.2.4.,Admin,Click Add Flag button,
+BL.2.5.,Admin,"Assign ""ProfessorQuibbleton__<id>""",
+BL.2.6.,Admin,Add deadline in exactly 1 week,
+BL.2.7.,Admin,In the text area add the flag's note (any text),
+BL.2.8.,Admin,"Save application, Unlock & Close the form",
+BL.2.9.,Admin,Log out,
+BL.2.10.,Admin,"In a separate tab log in as ""ProfessorQuibbleton__<id>""",
+BL.2.10.1.,Admin,,"At the top navbar ""Notifications"" indicate a new notification"
+BL.2.11.,Admin,Hover over Notifications button,
+BL.2.12.,Admin,"Click on the ""New flag"" notification",
+BL.2.12.1.,Admin,,"The form of the ""Feline Aerodynamics Review __<id>"" journal is opened in a new tab"
+BL.2.12.2.,Admin,,"On the right the flag is displayed and assigned to you (""ProfessorQuibbleton__<id>"")"
+BL.2.13.,Admin,"Unlock & Close the form, close the tab",
+BL.2.14.,Admin,Click the Notifications button at the top navigation bar,
+BL.2.14.1.,Admin,,/dashboard/notifications opens
+BL.2.14.2.,Admin,,"At the top of the list ""New flag"" notification is displayed."
+BL.2.14.3.,Admin,,"The long description says ""A new flag in 'Feline Aerodynamics Review __<id>' has been assigned to you"""
+BL.2.15.,Admin,Open the testdrive/flags page <b>do not close the page where you are logged in</b>,
+BL.2.16.,Admin,"Click ""Run background task"" button located at the bottom of the testdrive page, wait for the task to execute",
+BL.2.17.,Admin,Go back to the tab where you are logged as ProfessorQuibbleton,
+BL.2.18.,Admin,refresh the page,
+BL.2.19.,Admin,navigate to /dashboard/notifications if not already there,
+BL.2.19.1.,Admin,,"At the top of the notifications list a new notification ""Deadline reminder"" is listed"
+BL.2.19.2.,Admin,,"Long description says ""The deadline for the flag in 'Feline Aerodynamics Review__<id>' is in 7 days."""
+BL.2.19.3.,Admin,,At the top navbar Notifications button has a new notification marked
+BL.2.20.,Admin,"Click ""See action"" link at the right of the new ""Deadline reminder"" notification",
+BL.2.20.1.,Admin,,Feline Aerodynamics Review journal form is opened in a new tab
+BL.2.21.,Admin,"Unlock & Close the form, close the tab",
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BK.3,----------,## Admin - Flags Notifications,----------
+## BL.3,----------,## Admin - Flags Notifications,----------
 ,,"Setup: If you haven't performed previous test (Admin - Add, Edit, Resolve) prepare the Journal by following all the steps; otherwise you may omit steps 2-9",
-BK.3.1.,Admin,Navigate to /testdrive/flags,
-BK.3.2.,Admin,In a separate tab login as LordWiggleworth__<id> (admin),
-BK.3.3.,Admin,"Feline Aerodynamics Review - an update request assigned to you, with no flags",
-BK.3.4.,Admin,Click Add Flag button,
-BK.3.5.,Admin,"Assign ""ProfessorQuibbleton__<id>""",
-BK.3.6.,Admin,Add deadline in exactly 1 week,
-BK.3.7.,Admin,In the text area add the flag's note (any text),
-BK.3.8.,Admin,"Save application, Unlock & Close the form",
-BK.3.9.,Admin,Log out,
-BK.3.10.,Admin,"In a separate tab log in as ""ProfessorQuibbleton__<id>""",
-BK.3.10.1.,Admin,,"At the top navbar ""Notifications"" indicate a new notification"
-BK.3.11.,Admin,Hover over Notifications button,
-BK.3.12.,Admin,"Click on the ""New flag"" notification",
-BK.3.12.1.,Admin,,"The form of the ""Feline Aerodynamics Review __<id>"" journal is opened in a new tab"
-BK.3.12.2.,Admin,,"On the right the flag is displayed and assigned to you (""ProfessorQuibbleton__<id>"")"
-BK.3.13.,Admin,"Unlock & Close the form, close the tab",
-BK.3.14.,Admin,Click the Notifications button at the top navigation bar,
-BK.3.14.1.,Admin,,/dashboard/notifications opens
-BK.3.14.2.,Admin,,"At the top of the list ""New flag"" notification is displayed."
-BK.3.14.3.,Admin,,"The long description says ""A new flag in 'Feline Aerodynamics Review __<id>' has been assigned to you"""
-BK.3.15.,Admin,Open the testdrive/flags page <b>do not close the page where you are logged in</b>,
-BK.3.16.,Admin,"Click ""Run background task"" button located at the bottom of the testdrive page, wait for the task to execute",
-BK.3.17.,Admin,Go back to the tab where you are logged as ProfessorQuibbleton,
-BK.3.18.,Admin,refresh the page,
-BK.3.19.,Admin,navigate to /dashboard/notifications if not already there,
-BK.3.19.1.,Admin,,"At the top of the notifications list a new notification ""Deadline reminder"" is listed"
-BK.3.19.2.,Admin,,"Long description says ""The deadline for the flag in 'Feline Aerodynamics Review__<id>' is in 7 days."""
-BK.3.19.3.,Admin,,At the top navbar Notifications button has a new notification marked
-BK.3.20.,Admin,"Click ""See action"" link at the right of the new ""Deadline reminder"" notification",
-BK.3.20.1.,Admin,,Feline Aerodynamics Review journal form is opened in a new tab
-BK.3.21.,Admin,"Unlock & Close the form, close the tab",
+BL.3.1.,Admin,Navigate to /testdrive/flags,
+BL.3.2.,Admin,In a separate tab login as LordWiggleworth__<id> (admin),
+BL.3.3.,Admin,"Feline Aerodynamics Review - an update request assigned to you, with no flags",
+BL.3.4.,Admin,Click Add Flag button,
+BL.3.5.,Admin,"Assign ""ProfessorQuibbleton__<id>""",
+BL.3.6.,Admin,Add deadline in exactly 1 week,
+BL.3.7.,Admin,In the text area add the flag's note (any text),
+BL.3.8.,Admin,"Save application, Unlock & Close the form",
+BL.3.9.,Admin,Log out,
+BL.3.10.,Admin,"In a separate tab log in as ""ProfessorQuibbleton__<id>""",
+BL.3.10.1.,Admin,,"At the top navbar ""Notifications"" indicate a new notification"
+BL.3.11.,Admin,Hover over Notifications button,
+BL.3.12.,Admin,"Click on the ""New flag"" notification",
+BL.3.12.1.,Admin,,"The form of the ""Feline Aerodynamics Review __<id>"" journal is opened in a new tab"
+BL.3.12.2.,Admin,,"On the right the flag is displayed and assigned to you (""ProfessorQuibbleton__<id>"")"
+BL.3.13.,Admin,"Unlock & Close the form, close the tab",
+BL.3.14.,Admin,Click the Notifications button at the top navigation bar,
+BL.3.14.1.,Admin,,/dashboard/notifications opens
+BL.3.14.2.,Admin,,"At the top of the list ""New flag"" notification is displayed."
+BL.3.14.3.,Admin,,"The long description says ""A new flag in 'Feline Aerodynamics Review __<id>' has been assigned to you"""
+BL.3.15.,Admin,Open the testdrive/flags page <b>do not close the page where you are logged in</b>,
+BL.3.16.,Admin,"Click ""Run background task"" button located at the bottom of the testdrive page, wait for the task to execute",
+BL.3.17.,Admin,Go back to the tab where you are logged as ProfessorQuibbleton,
+BL.3.18.,Admin,refresh the page,
+BL.3.19.,Admin,navigate to /dashboard/notifications if not already there,
+BL.3.19.1.,Admin,,"At the top of the notifications list a new notification ""Deadline reminder"" is listed"
+BL.3.19.2.,Admin,,"Long description says ""The deadline for the flag in 'Feline Aerodynamics Review__<id>' is in 7 days."""
+BL.3.19.3.,Admin,,At the top navbar Notifications button has a new notification marked
+BL.3.20.,Admin,"Click ""See action"" link at the right of the new ""Deadline reminder"" notification",
+BL.3.20.1.,Admin,,Feline Aerodynamics Review journal form is opened in a new tab
+BL.3.21.,Admin,"Unlock & Close the form, close the tab",
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BK.4,----------,## Admin - Dashboard [NOT CURRENTLY USED],----------
-BK.4.1.,Admin,Navigate to /testdrive/flags,
-BK.4.2.,Admin,Login as an admin,
-BK.4.2.1.,Admin,,You are presented with your dashboard
-BK.4.2.2.,Admin,,The following records are displayed in your dashboard
-BK.4.2.3.,Admin,,"Journal of Intergalactic Diplomacy - an application flagged to you with an urgent deadline (within 7 days), assigned to an associate in a group you are not a member of, marked as Flagged to you (Urgent Deadline)"
-BK.4.2.4.,Admin,,"Journal of Quantum Homeopathy - an update request flagged to you with an urgent deadline (within 7 days), assigned to an associate from your group, marked as Flagged to you (Urgent Deadline)"
-BK.4.2.5.,Admin,,"The Mars Agricultural Review - an application with a non-urgent flag (deadline in more than 7 days), marked as Flagged to you"
-BK.4.2.6.,Admin,,"Cryptid Behavioral Studies Quarterly - an update request with a non-urgent flag (with no deadline), marked as Flagged to you"
-BK.4.2.7.,Admin,,"The Bermuda Triangle Journal of Lost and Found - an application assigned to an editor from your group, flagged to someone else, NOT marked as flagged"
-BK.4.2.8.,Admin,,"Feline Aerodynamics Review - an update request assigned to you, with no flags"
-BK.4.2.9.,Admin,,You DO NOT see the Applied Alchemy & Unstable Chemistry update request (flagged to someone else and not assigned to your group)
-BK.4.2.10.,Admin,,Records with deadlines are ordered from the most urgent to the least urgent
-BK.4.3.,Admin,Open Cryptid Behavioral Studies Quarterly journal,
-BK.4.4.,Admin,"Change the deadline of the flag to the past (e.g., 2020-01-01)",
-BK.4.5.,Admin,Save the record and then unlock and close,
-BK.4.6.,Admin,Go back to your dashboard and refresh the page,
-BK.4.6.1.,Admin,,"Cryptid Behavioral Studies Quarterly is now displayed first as the most urgent, and it is marked as Flagged to you (Urgent Deadline)"
-BK.4.7.,Admin,Click on the New Applications filter,
-BK.4.7.1.,Admin,,Records Journal of Intergalactic Diplomacy and The Mars Agricultural Review are listed
-BK.4.8.,Admin,Click on the Update Requests filter,
-BK.4.8.1.,Admin,,"Records Cryptid Behavioral Studies Quarterly, Journal of Quantum Homeopathy and Feline Aerodynamics Review are displayed"
-BK.4.9.,Admin,Click on the On Hold filter,
-BK.4.9.1.,Admin,,Record The Bermuda Triangle Journal of Lost and Found is listed
+## BL.4,----------,## Admin - Dashboard [NOT CURRENTLY USED],----------
+BL.4.1.,Admin,Navigate to /testdrive/flags,
+BL.4.2.,Admin,Login as an admin,
+BL.4.2.1.,Admin,,You are presented with your dashboard
+BL.4.2.2.,Admin,,The following records are displayed in your dashboard
+BL.4.2.3.,Admin,,"Journal of Intergalactic Diplomacy - an application flagged to you with an urgent deadline (within 7 days), assigned to an associate in a group you are not a member of, marked as Flagged to you (Urgent Deadline)"
+BL.4.2.4.,Admin,,"Journal of Quantum Homeopathy - an update request flagged to you with an urgent deadline (within 7 days), assigned to an associate from your group, marked as Flagged to you (Urgent Deadline)"
+BL.4.2.5.,Admin,,"The Mars Agricultural Review - an application with a non-urgent flag (deadline in more than 7 days), marked as Flagged to you"
+BL.4.2.6.,Admin,,"Cryptid Behavioral Studies Quarterly - an update request with a non-urgent flag (with no deadline), marked as Flagged to you"
+BL.4.2.7.,Admin,,"The Bermuda Triangle Journal of Lost and Found - an application assigned to an editor from your group, flagged to someone else, NOT marked as flagged"
+BL.4.2.8.,Admin,,"Feline Aerodynamics Review - an update request assigned to you, with no flags"
+BL.4.2.9.,Admin,,You DO NOT see the Applied Alchemy & Unstable Chemistry update request (flagged to someone else and not assigned to your group)
+BL.4.2.10.,Admin,,Records with deadlines are ordered from the most urgent to the least urgent
+BL.4.3.,Admin,Open Cryptid Behavioral Studies Quarterly journal,
+BL.4.4.,Admin,"Change the deadline of the flag to the past (e.g., 2020-01-01)",
+BL.4.5.,Admin,Save the record and then unlock and close,
+BL.4.6.,Admin,Go back to your dashboard and refresh the page,
+BL.4.6.1.,Admin,,"Cryptid Behavioral Studies Quarterly is now displayed first as the most urgent, and it is marked as Flagged to you (Urgent Deadline)"
+BL.4.7.,Admin,Click on the New Applications filter,
+BL.4.7.1.,Admin,,Records Journal of Intergalactic Diplomacy and The Mars Agricultural Review are listed
+BL.4.8.,Admin,Click on the Update Requests filter,
+BL.4.8.1.,Admin,,"Records Cryptid Behavioral Studies Quarterly, Journal of Quantum Homeopathy and Feline Aerodynamics Review are displayed"
+BL.4.9.,Admin,Click on the On Hold filter,
+BL.4.9.1.,Admin,,Record The Bermuda Triangle Journal of Lost and Found is listed
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BK.5,----------,## Admin - Search,----------
-BK.5.1.,Admin,Navigate to /testdrive/flags,
-BK.5.2.,Admin,Login as an admin,
-BK.5.3.,Admin,Navigate to /admin (admin journals search),
-BK.5.4.,Admin,Select Only Flagged Records,
-BK.5.4.1.,Admin,,Only flagged records are listed
-BK.5.4.2.,Admin,,Records flagged to someone else are marked with an empty flag
-BK.5.4.3.,Admin,,Records flagged to you are marked with a full flag
-BK.5.4.4.,Admin,,"When a flag has a deadline, it is displayed in the record's description."
-BK.5.5.,Admin,"Select ""Only Flagged to Me"" filter",
-BK.5.5.1.,Admin,,Only records flagged to you are listed
-BK.5.5.2.,Admin,,Records flagged to you are marked with a full flag
-BK.5.5.3.,Admin,,"When a flag has a deadline, it is displayed in the record's description."
+## BL.5,----------,## Admin - Search,----------
+BL.5.1.,Admin,Navigate to /testdrive/flags,
+BL.5.2.,Admin,Login as an admin,
+BL.5.3.,Admin,Navigate to /admin (admin journals search),
+BL.5.4.,Admin,Select Only Flagged Records,
+BL.5.4.1.,Admin,,Only flagged records are listed
+BL.5.4.2.,Admin,,Records flagged to someone else are marked with an empty flag
+BL.5.4.3.,Admin,,Records flagged to you are marked with a full flag
+BL.5.4.4.,Admin,,"When a flag has a deadline, it is displayed in the record's description."
+BL.5.5.,Admin,"Select ""Only Flagged to Me"" filter",
+BL.5.5.1.,Admin,,Only records flagged to you are listed
+BL.5.5.2.,Admin,,Records flagged to you are marked with a full flag
+BL.5.5.3.,Admin,,"When a flag has a deadline, it is displayed in the record's description."
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BK.6,----------,## Editor [NOT CURRENTLY USED] (Flags feature is available for Journal records only),----------
-BK.6.1.,Editor,Navigate to /testdrive/flags,
-BK.6.2.,Editor,Login as MadamPonderleaf__<id> (editor),
-BK.6.3.,Editor,Navigate to /applications,
-BK.6.4.,Editor,Open to Open Journal of Intergalactic Diplomacy - make sure you haven't resolved the flag while logged as an admin in one of the previous tests,
-BK.6.4.1.,Editor,,"There is no information about any flags and ""Add flag"" button is **not** displayed"
-BK.6.5.,Editor,Navigate to /editor/your_applications,
-BK.6.5.1.,Editor,,There is no information about any flags
-BK.6.5.2.,Editor,,"Only Flagged Records and Flagged to you"" facets are **not** displayed"
+## BL.6,----------,## Editor [NOT CURRENTLY USED] (Flags feature is available for Journal records only),----------
+BL.6.1.,Editor,Navigate to /testdrive/flags,
+BL.6.2.,Editor,Login as MadamPonderleaf__<id> (editor),
+BL.6.3.,Editor,Navigate to /applications,
+BL.6.4.,Editor,Open to Open Journal of Intergalactic Diplomacy - make sure you haven't resolved the flag while logged as an admin in one of the previous tests,
+BL.6.4.1.,Editor,,"There is no information about any flags and ""Add flag"" button is **not** displayed"
+BL.6.5.,Editor,Navigate to /editor/your_applications,
+BL.6.5.1.,Editor,,There is no information about any flags
+BL.6.5.2.,Editor,,"Only Flagged Records and Flagged to you"" facets are **not** displayed"
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BK.7,----------,## Flag Validation,----------
-BK.7.1.,admin,navigate to testdrive/flags,
-BK.7.2.,admin,In a separate tab log in as 'LordWiggleworth__<id>' (admin),
-BK.7.3.,admin,navigate to /admin (admin Journals search),
-BK.7.4.,admin,open any journal form **without** a flag,
-BK.7.5.,admin,"make any valid change in the form other than the flag, for example add/change ""Last Full Review Date""",
-BK.7.6.,admin,"click ""Save""",
-BK.7.6.1.,admin,,The form is saved correctly
-BK.7.7.,admin,"Click ""Add flag""",
-BK.7.8.,admin,"Click ""Save""",
-BK.7.8.1.,admin,,An error message is displayed under the flags note input
-BK.7.9.,admin,Enter a deadline only (leave assignee and note empty),
-BK.7.10.,admin,"Click ""Save""",
-BK.7.10.1.,admin,,An error message is displayed under the flags note input
-BK.7.11.,admin,"Remove the deadline, leave the deadline input empty",
-BK.7.12.,admin,Add assignee only (the note and the deadline inputs still are empty),
-BK.7.13.,admin,"Click ""Save""",
-BK.7.13.1.,admin,,An error message is displayed under the flags note input
-BK.7.14.,admin,"Click ""Cancel"" to clear the flag inputs and hide the flag form",
-BK.7.15.,admin,"Click ""Add flag""",
-BK.7.16.,admin,Enter a note only (leave assignee and deadline empty),
-BK.7.17.,admin,"Click ""Save""",
-BK.7.17.1.,admin,,An error message is displayed under the assignee input
-BK.7.17.2.,admin,,An error message is displayed under the deadline input
-BK.7.18.,admin,Enter a deadline,
-BK.7.19.,admin,"Click ""Save""",
-BK.7.19.1.,admin,,The error under the deadline input is cleared
-BK.7.19.2.,admin,,The error under the assignee input is still displayed
-BK.7.20.,admin,Clear the deadline input,
-BK.7.21.,admin,Add an assignee,
-BK.7.22.,admin,"Click ""Save""",
-BK.7.22.1.,admin,,The error under the assignee input is cleared
-BK.7.22.2.,admin,,The error under the deadline input is displayed
-BK.7.23.,admin,"Click ""Cancel""",
-BK.7.23.1.,admin,,The flag inputs are hidden
-BK.7.24.,admin,"Click ""Save""",
-BK.7.24.1.,admin,,The form is saved correctly
-BK.7.25.,admin,"Click ""Add flag""",
-BK.7.26.,admin,"Enter an assignee, a deadline and a note",
-BK.7.27.,admin,"Click ""Save""",
-BK.7.27.1.,admin,,The flag is saved successfully
-BK.7.27.2.,admin,,"The flag is displayed correctly with note, assignee, and deadline"
-BK.7.28.,admin,Edit the flag and remove the deadline value,
-BK.7.29.,admin,"Click ""Resolve flag""",
-BK.7.29.1.,admin,,The flag is marked as resolved - a RESOLVED label is displayed and all related inputs become disabled.
-BK.7.30.,admin,"Click ""Add flag""",
-BK.7.31.,admin,"Click ""Save""",
-BK.7.31.1.,admin,,An error message is displayed under the flags note input
-BK.7.32.,admin,Enter a deadline only (leave assignee and note empty),
-BK.7.33.,admin,"Click ""Save""",
-BK.7.33.1.,admin,,An error message is displayed under the flags note input
-BK.7.34.,admin,"Remove the deadline, leave the deadline input empty",
-BK.7.35.,admin,Add assignee only (the note and the deadline inputs still are empty),
-BK.7.36.,admin,"Click ""Save""",
-BK.7.36.1.,admin,,An error message is displayed under the flags note input
-BK.7.37.,admin,"Click ""Cancel"" to clear the flag inputs and hide the flag form",
-BK.7.38.,admin,"Click ""Add flag""",
-BK.7.39.,admin,Enter a note only (leave assignee and deadline empty),
-BK.7.40.,admin,"Click ""Save""",
-BK.7.40.1.,admin,,An error message is displayed under the assignee input
-BK.7.40.2.,admin,,An error message is displayed under the deadline input
-BK.7.41.,admin,Enter a deadline,
-BK.7.42.,admin,"Click ""Save""",
-BK.7.42.1.,admin,,The error under the deadline input is cleared
-BK.7.42.2.,admin,,The error under the assignee input is still displayed
-BK.7.43.,admin,Clear the deadline input,
-BK.7.44.,admin,Add an assignee,
-BK.7.45.,admin,"Click ""Save""",
-BK.7.45.1.,admin,,The error under the assignee input is cleared
-BK.7.45.2.,admin,,The error under the deadline input is displayed
-BK.7.46.,admin,"Click ""Cancel""",
-BK.7.46.1.,admin,,The flag inputs are hidden
-BK.7.47.,admin,"Click ""Save""",
-BK.7.47.1.,admin,,The form is saved correctly
-BK.7.48.,admin,"Click ""Add flag""",
-BK.7.49.,admin,"Enter an assignee, a deadline and a note",
-BK.7.50.,admin,"Click ""Save""",
-BK.7.50.1.,admin,,T
-BK.7.50.2.,admin,,h
-BK.7.50.3.,admin,,e
-BK.7.50.4.,admin,, 
-BK.7.50.5.,admin,,f
-BK.7.50.6.,admin,,o
-BK.7.50.7.,admin,,r
-BK.7.50.8.,admin,,m
-BK.7.50.9.,admin,, 
-BK.7.50.10.,admin,,i
-BK.7.50.11.,admin,,s
-BK.7.50.12.,admin,, 
-BK.7.50.13.,admin,,s
-BK.7.50.14.,admin,,a
-BK.7.50.15.,admin,,v
-BK.7.50.16.,admin,,e
-BK.7.50.17.,admin,,d
-BK.7.50.18.,admin,, 
-BK.7.50.19.,admin,,c
-BK.7.50.20.,admin,,o
-BK.7.50.21.,admin,,r
-BK.7.50.22.,admin,,r
-BK.7.50.23.,admin,,e
-BK.7.50.24.,admin,,c
-BK.7.50.25.,admin,,t
-BK.7.50.26.,admin,,l
-BK.7.50.27.,admin,,y
-BK.7.50.28.,admin,, 
-BK.7.50.29.,admin,,w
-BK.7.50.30.,admin,,i
-BK.7.50.31.,admin,,t
-BK.7.50.32.,admin,,h
-BK.7.50.33.,admin,, 
-BK.7.50.34.,admin,,a
-BK.7.50.35.,admin,, 
-BK.7.50.36.,admin,,n
-BK.7.50.37.,admin,,e
-BK.7.50.38.,admin,,w
-BK.7.50.39.,admin,, 
-BK.7.50.40.,admin,,f
-BK.7.50.41.,admin,,l
-BK.7.50.42.,admin,,a
-BK.7.50.43.,admin,,g
-BK.7.51.,admin,"Click ""Resolve"" to resolve the flag",
-BK.7.52.,admin,"Click ""Add flag""",
-BK.7.53.,admin,"Enter an assignee, a deadline and a note",
-BK.7.54.,admin,"Click ""Save""",
-BK.7.54.1.,admin,,The resolved flag is converted to a note
-BK.7.54.2.,admin,,The new flag is saved successfully
-BK.7.54.3.,admin,,"The new flag is displayed with note, assignee, and deadline"
+## BL.7,----------,## Flag Validation,----------
+BL.7.1.,admin,navigate to testdrive/flags,
+BL.7.2.,admin,In a separate tab log in as 'LordWiggleworth__<id>' (admin),
+BL.7.3.,admin,navigate to /admin (admin Journals search),
+BL.7.4.,admin,open any journal form **without** a flag,
+BL.7.5.,admin,"make any valid change in the form other than the flag, for example add/change ""Last Full Review Date""",
+BL.7.6.,admin,"click ""Save""",
+BL.7.6.1.,admin,,The form is saved correctly
+BL.7.7.,admin,"Click ""Add flag""",
+BL.7.8.,admin,"Click ""Save""",
+BL.7.8.1.,admin,,An error message is displayed under the flags note input
+BL.7.9.,admin,Enter a deadline only (leave assignee and note empty),
+BL.7.10.,admin,"Click ""Save""",
+BL.7.10.1.,admin,,An error message is displayed under the flags note input
+BL.7.11.,admin,"Remove the deadline, leave the deadline input empty",
+BL.7.12.,admin,Add assignee only (the note and the deadline inputs still are empty),
+BL.7.13.,admin,"Click ""Save""",
+BL.7.13.1.,admin,,An error message is displayed under the flags note input
+BL.7.14.,admin,"Click ""Cancel"" to clear the flag inputs and hide the flag form",
+BL.7.15.,admin,"Click ""Add flag""",
+BL.7.16.,admin,Enter a note only (leave assignee and deadline empty),
+BL.7.17.,admin,"Click ""Save""",
+BL.7.17.1.,admin,,An error message is displayed under the assignee input
+BL.7.17.2.,admin,,An error message is displayed under the deadline input
+BL.7.18.,admin,Enter a deadline,
+BL.7.19.,admin,"Click ""Save""",
+BL.7.19.1.,admin,,The error under the deadline input is cleared
+BL.7.19.2.,admin,,The error under the assignee input is still displayed
+BL.7.20.,admin,Clear the deadline input,
+BL.7.21.,admin,Add an assignee,
+BL.7.22.,admin,"Click ""Save""",
+BL.7.22.1.,admin,,The error under the assignee input is cleared
+BL.7.22.2.,admin,,The error under the deadline input is displayed
+BL.7.23.,admin,"Click ""Cancel""",
+BL.7.23.1.,admin,,The flag inputs are hidden
+BL.7.24.,admin,"Click ""Save""",
+BL.7.24.1.,admin,,The form is saved correctly
+BL.7.25.,admin,"Click ""Add flag""",
+BL.7.26.,admin,"Enter an assignee, a deadline and a note",
+BL.7.27.,admin,"Click ""Save""",
+BL.7.27.1.,admin,,The flag is saved successfully
+BL.7.27.2.,admin,,"The flag is displayed correctly with note, assignee, and deadline"
+BL.7.28.,admin,Edit the flag and remove the deadline value,
+BL.7.29.,admin,"Click ""Resolve flag""",
+BL.7.29.1.,admin,,The flag is marked as resolved - a RESOLVED label is displayed and all related inputs become disabled.
+BL.7.30.,admin,"Click ""Add flag""",
+BL.7.31.,admin,"Click ""Save""",
+BL.7.31.1.,admin,,An error message is displayed under the flags note input
+BL.7.32.,admin,Enter a deadline only (leave assignee and note empty),
+BL.7.33.,admin,"Click ""Save""",
+BL.7.33.1.,admin,,An error message is displayed under the flags note input
+BL.7.34.,admin,"Remove the deadline, leave the deadline input empty",
+BL.7.35.,admin,Add assignee only (the note and the deadline inputs still are empty),
+BL.7.36.,admin,"Click ""Save""",
+BL.7.36.1.,admin,,An error message is displayed under the flags note input
+BL.7.37.,admin,"Click ""Cancel"" to clear the flag inputs and hide the flag form",
+BL.7.38.,admin,"Click ""Add flag""",
+BL.7.39.,admin,Enter a note only (leave assignee and deadline empty),
+BL.7.40.,admin,"Click ""Save""",
+BL.7.40.1.,admin,,An error message is displayed under the assignee input
+BL.7.40.2.,admin,,An error message is displayed under the deadline input
+BL.7.41.,admin,Enter a deadline,
+BL.7.42.,admin,"Click ""Save""",
+BL.7.42.1.,admin,,The error under the deadline input is cleared
+BL.7.42.2.,admin,,The error under the assignee input is still displayed
+BL.7.43.,admin,Clear the deadline input,
+BL.7.44.,admin,Add an assignee,
+BL.7.45.,admin,"Click ""Save""",
+BL.7.45.1.,admin,,The error under the assignee input is cleared
+BL.7.45.2.,admin,,The error under the deadline input is displayed
+BL.7.46.,admin,"Click ""Cancel""",
+BL.7.46.1.,admin,,The flag inputs are hidden
+BL.7.47.,admin,"Click ""Save""",
+BL.7.47.1.,admin,,The form is saved correctly
+BL.7.48.,admin,"Click ""Add flag""",
+BL.7.49.,admin,"Enter an assignee, a deadline and a note",
+BL.7.50.,admin,"Click ""Save""",
+BL.7.50.1.,admin,,T
+BL.7.50.2.,admin,,h
+BL.7.50.3.,admin,,e
+BL.7.50.4.,admin,, 
+BL.7.50.5.,admin,,f
+BL.7.50.6.,admin,,o
+BL.7.50.7.,admin,,r
+BL.7.50.8.,admin,,m
+BL.7.50.9.,admin,, 
+BL.7.50.10.,admin,,i
+BL.7.50.11.,admin,,s
+BL.7.50.12.,admin,, 
+BL.7.50.13.,admin,,s
+BL.7.50.14.,admin,,a
+BL.7.50.15.,admin,,v
+BL.7.50.16.,admin,,e
+BL.7.50.17.,admin,,d
+BL.7.50.18.,admin,, 
+BL.7.50.19.,admin,,c
+BL.7.50.20.,admin,,o
+BL.7.50.21.,admin,,r
+BL.7.50.22.,admin,,r
+BL.7.50.23.,admin,,e
+BL.7.50.24.,admin,,c
+BL.7.50.25.,admin,,t
+BL.7.50.26.,admin,,l
+BL.7.50.27.,admin,,y
+BL.7.50.28.,admin,, 
+BL.7.50.29.,admin,,w
+BL.7.50.30.,admin,,i
+BL.7.50.31.,admin,,t
+BL.7.50.32.,admin,,h
+BL.7.50.33.,admin,, 
+BL.7.50.34.,admin,,a
+BL.7.50.35.,admin,, 
+BL.7.50.36.,admin,,n
+BL.7.50.37.,admin,,e
+BL.7.50.38.,admin,,w
+BL.7.50.39.,admin,, 
+BL.7.50.40.,admin,,f
+BL.7.50.41.,admin,,l
+BL.7.50.42.,admin,,a
+BL.7.50.43.,admin,,g
+BL.7.51.,admin,"Click ""Resolve"" to resolve the flag",
+BL.7.52.,admin,"Click ""Add flag""",
+BL.7.53.,admin,"Enter an assignee, a deadline and a note",
+BL.7.54.,admin,"Click ""Save""",
+BL.7.54.1.,admin,,The resolved flag is converted to a note
+BL.7.54.2.,admin,,The new flag is saved successfully
+BL.7.54.3.,admin,,"The new flag is displayed with note, assignee, and deadline"
 ----------,----------,----------,----------
 

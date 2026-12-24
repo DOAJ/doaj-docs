@@ -4,65 +4,65 @@ Step Number,User/User Role,Action,Expected Test Results,Testers feedback on scri
 ~~~~~~~~~~,~~~~~~~~~~,editorial_form_field_placement_changes/editorial_form_field_placement_changes,~~~~~~~~~~
 ~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
 ----------,----------,----------,----------
-## BJ.1,----------,## Admin – Updated Form Layout and Field Behaviour,----------
+## BK.1,----------,## Admin – Updated Form Layout and Field Behaviour,----------
 ,,Setup: Go to /testdrive/form_rearrangement,
-BJ.1.1.,admin,"Log in as DukeDingleberry, the admin",
-BJ.1.2.,admin,Access the journal form at /admin/journal_id,
-BJ.1.2.1.,admin,,The plagiarism questions appear in the Best Practice section
-BJ.1.2.2.,admin,,The keywords field is positioned at the end of the Editorial section
-BJ.1.2.3.,admin,,The subject classification field is positioned at the end of the Editorial section
-BJ.1.2.4.,admin,,There is no subject classification modal
-BJ.1.2.5.,admin,,The subject classification question is now displayed directly in the main form body
-BJ.1.3.,admin,Remove the currently selected subject,
-BJ.1.3.1.,admin,,The change is correctly reflected under the subject browser
-BJ.1.4.,admin,Use the search input to find any subject,
-BJ.1.4.1.,admin,,The subject browser behaves correctly when searched
-BJ.1.5.,admin,Select a subject,
-BJ.1.5.1.,admin,,The change is correctly reflected under the subject browser
-BJ.1.6.,admin,Save the form,
-BJ.1.6.1.,admin,,The new subject is saved correctly
-BJ.1.7.,admin,"Click ""Unlock & Close""",
-BJ.1.8.,admin,Access the application form at /application/application_id,
-BJ.1.8.1.,admin,,Same checks as above
-BJ.1.9.,admin,"Click ""Unlock & Close""",
-BJ.1.10.,admin,Access the update request form at /application/update_request_id,
-BJ.1.10.1.,admin,,Same checks as above
-BJ.1.11.,admin,"Click ""Unlock & Close""",
-BJ.1.12.,admin,Log out of the admin account,
+BK.1.1.,admin,"Log in as DukeDingleberry, the admin",
+BK.1.2.,admin,Access the journal form at /admin/journal_id,
+BK.1.2.1.,admin,,The plagiarism questions appear in the Best Practice section
+BK.1.2.2.,admin,,The keywords field is positioned at the end of the Editorial section
+BK.1.2.3.,admin,,The subject classification field is positioned at the end of the Editorial section
+BK.1.2.4.,admin,,There is no subject classification modal
+BK.1.2.5.,admin,,The subject classification question is now displayed directly in the main form body
+BK.1.3.,admin,Remove the currently selected subject,
+BK.1.3.1.,admin,,The change is correctly reflected under the subject browser
+BK.1.4.,admin,Use the search input to find any subject,
+BK.1.4.1.,admin,,The subject browser behaves correctly when searched
+BK.1.5.,admin,Select a subject,
+BK.1.5.1.,admin,,The change is correctly reflected under the subject browser
+BK.1.6.,admin,Save the form,
+BK.1.6.1.,admin,,The new subject is saved correctly
+BK.1.7.,admin,"Click ""Unlock & Close""",
+BK.1.8.,admin,Access the application form at /application/application_id,
+BK.1.8.1.,admin,,Same checks as above
+BK.1.9.,admin,"Click ""Unlock & Close""",
+BK.1.10.,admin,Access the update request form at /application/update_request_id,
+BK.1.10.1.,admin,,Same checks as above
+BK.1.11.,admin,"Click ""Unlock & Close""",
+BK.1.12.,admin,Log out of the admin account,
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BJ.2,----------,## Editor – Updated Form Layout and Field Behaviour,----------
+## BK.2,----------,## Editor – Updated Form Layout and Field Behaviour,----------
 ,,Setup: Go to /testdrive/form_rearrangement,
-BJ.2.1.,editor,"Log in as CountessCrumblewhisk, the editor",
-BJ.2.2.,editor,Access the application form at /editor/application/application_id,
-BJ.2.2.1.,editor,,The plagiarism questions appear in the Best Practice section
-BJ.2.2.2.,editor,,The keywords field is positioned at the end of the Editorial section
-BJ.2.2.3.,editor,,The subject classification field is positioned at the end of the Editorial section
-BJ.2.2.4.,editor,,There is no subject classification modal
-BJ.2.2.5.,editor,,The subject classification question is now displayed directly in the main form body
-BJ.2.3.,editor,Remove the currently selected subject,
-BJ.2.3.1.,editor,,The change is correctly reflected under the subject browser
-BJ.2.4.,editor,Use the search input to find any subject,
-BJ.2.4.1.,editor,,The subject browser behaves correctly when searched
-BJ.2.5.,editor,Select a subject,
-BJ.2.5.1.,editor,,The change is correctly reflected under the subject browser
-BJ.2.6.,editor,Save the form,
-BJ.2.6.1.,editor,,The new subject is saved correctly
-BJ.2.7.,editor,"Click ""Unlock & Close""",
-BJ.2.8.,editor,Log out of the editor account,
+BK.2.1.,editor,"Log in as CountessCrumblewhisk, the editor",
+BK.2.2.,editor,Access the application form at /editor/application/application_id,
+BK.2.2.1.,editor,,The plagiarism questions appear in the Best Practice section
+BK.2.2.2.,editor,,The keywords field is positioned at the end of the Editorial section
+BK.2.2.3.,editor,,The subject classification field is positioned at the end of the Editorial section
+BK.2.2.4.,editor,,There is no subject classification modal
+BK.2.2.5.,editor,,The subject classification question is now displayed directly in the main form body
+BK.2.3.,editor,Remove the currently selected subject,
+BK.2.3.1.,editor,,The change is correctly reflected under the subject browser
+BK.2.4.,editor,Use the search input to find any subject,
+BK.2.4.1.,editor,,The subject browser behaves correctly when searched
+BK.2.5.,editor,Select a subject,
+BK.2.5.1.,editor,,The change is correctly reflected under the subject browser
+BK.2.6.,editor,Save the form,
+BK.2.6.1.,editor,,The new subject is saved correctly
+BK.2.7.,editor,"Click ""Unlock & Close""",
+BK.2.8.,editor,Log out of the editor account,
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BJ.3,----------,## Publisher – Fields Remain in Existing Sections,----------
+## BK.3,----------,## Publisher – Fields Remain in Existing Sections,----------
 ,,Setup: Go to /testdrive/form_rearrangement,
-BJ.3.1.,publisher,"Log in as LordSniffleton, the publisher",
-BJ.3.2.,publisher,Access the update request form at /publisher/update_request/journal_id,
-BJ.3.2.1.,publisher,,The keywords question remains in the About section (not moved to the Editorial section)
-BJ.3.2.2.,publisher,,The plagiarism questions appear in the Best Practice section
-BJ.3.3.,publisher,"Click ""Unlock & Close""",
-BJ.3.4.,publisher,Access the new application form at /apply,
-BJ.3.4.1.,publisher,,Same checks as above
-BJ.3.5.,publisher,Log out of the publisher account,
+BK.3.1.,publisher,"Log in as LordSniffleton, the publisher",
+BK.3.2.,publisher,Access the update request form at /publisher/update_request/journal_id,
+BK.3.2.1.,publisher,,The keywords question remains in the About section (not moved to the Editorial section)
+BK.3.2.2.,publisher,,The plagiarism questions appear in the Best Practice section
+BK.3.3.,publisher,"Click ""Unlock & Close""",
+BK.3.4.,publisher,Access the new application form at /apply,
+BK.3.4.1.,publisher,,Same checks as above
+BK.3.5.,publisher,Log out of the publisher account,
 ----------,----------,----------,----------
 

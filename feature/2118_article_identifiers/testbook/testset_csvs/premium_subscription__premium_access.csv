@@ -4,304 +4,304 @@ Step Number,User/User Role,Action,Expected Test Results,Testers feedback on scri
 ~~~~~~~~~~,~~~~~~~~~~,premium_subscription/premium_access,~~~~~~~~~~
 ~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~,~~~~~~~~~~
 ----------,----------,----------,----------
-## BW.1,----------,## Unauthenticated access,----------
+## BX.1,----------,## Unauthenticated access,----------
 ,,Setup: Use the publisher_csv_upload testdrive to setup for this test at /testdrive/premium,
 ,,"Setup: At the end of the test please use the 'teardown' link provided by the testdrive to remove test assets from the system, unless you are going to continue with the other tests in this suite",
-BW.1.1.,Anonymous,Access the system as an unauthenticated user (i.e. don't log in),
-BW.1.1.1.,Anonymous,,The navigation bar indicates that you do not have premium access
-BW.1.2.,Anonymous,"Click the ""premium"" navigation bar item",
-BW.1.2.1.,Anonymous,,"You are taken to the ""premium"" page"
-BW.1.2.2.,Anonymous,,The page indicates that you do not have premium access
-BW.1.3.,Anonymous,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.1.1.,Anonymous,Access the system as an unauthenticated user (i.e. don't log in),
+BX.1.1.1.,Anonymous,,The navigation bar indicates that you do not have premium access
+BX.1.2.,Anonymous,"Click the ""premium"" navigation bar item",
+BX.1.2.1.,Anonymous,,"You are taken to the ""premium"" page"
+BX.1.2.2.,Anonymous,,The page indicates that you do not have premium access
+BX.1.3.,Anonymous,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/journal-csv",
-BW.1.3.1.,Anonymous,,There is a page that offers you documentation and information about the Journal CSV
-BW.1.4.,Anonymous,"Click the ""Download"" link to download the CSV
+BX.1.3.1.,Anonymous,,There is a page that offers you documentation and information about the Journal CSV
+BX.1.4.,Anonymous,"Click the ""Download"" link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.1.4.1.,Anonymous,,You are prompted to download a CSV file
-BW.1.4.2.,Anonymous,,"The file is called ""free.csv"""
-BW.1.5.,Anonymous,Download the file,
-BW.1.5.1.,Anonymous,,The file is successfully downloaded
-BW.1.6.,Anonymous,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.1.4.1.,Anonymous,,You are prompted to download a CSV file
+BX.1.4.2.,Anonymous,,"The file is called ""free.csv"""
+BX.1.5.,Anonymous,Download the file,
+BX.1.5.1.,Anonymous,,The file is successfully downloaded
+BX.1.6.,Anonymous,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.1.6.1.,Anonymous,,There is a page that offers you documentation and information about the Public Data Dump
-BW.1.6.2.,Anonymous,,There is no way to access the Public Data Dump file from the page
-BW.1.7.,Anonymous,"Go to the journal OAI feed, using the provided link
+BX.1.6.1.,Anonymous,,There is a page that offers you documentation and information about the Public Data Dump
+BX.1.6.2.,Anonymous,,There is no way to access the Public Data Dump file from the page
+BX.1.7.,Anonymous,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.1.7.1.,Anonymous,,Your are shown an XML document with a list of journal records
-BW.1.7.2.,Anonymous,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
-BW.1.8.,Anonymous,"Go to the article OAI feed, using the provided link
+BX.1.7.1.,Anonymous,,Your are shown an XML document with a list of journal records
+BX.1.7.2.,Anonymous,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
+BX.1.8.,Anonymous,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.1.8.1.,Anonymous,,Your are shown an XML document with a list of article records
-BW.1.8.2.,Anonymous,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
+BX.1.8.1.,Anonymous,,Your are shown an XML document with a list of article records
+BX.1.8.2.,Anonymous,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BW.2,----------,"## Authenticated, no premium or data dump access",----------
+## BX.2,----------,"## Authenticated, no premium or data dump access",----------
 ,,"Setup: If you have not done so already, use the premium testdrive to setup for this test at /testdrive/premium",
-BW.2.1.,Publisher,"Log in as the publisher account ""basic"" as specified by the testdrive result",
-BW.2.1.1.,Publisher,,The navigation bar indicates that you do not have premium access
-BW.2.2.,Publisher,"Click the ""premium"" navigation bar item",
-BW.2.2.1.,Publisher,,"You are taken to the ""premium"" page"
-BW.2.2.2.,Publisher,,The page indicates that you do not have premium access
-BW.2.3.,Publisher,Go to your account page (Dashboard -> Settings),
-BW.2.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.2.1.,Publisher,"Log in as the publisher account ""basic"" as specified by the testdrive result",
+BX.2.1.1.,Publisher,,The navigation bar indicates that you do not have premium access
+BX.2.2.,Publisher,"Click the ""premium"" navigation bar item",
+BX.2.2.1.,Publisher,,"You are taken to the ""premium"" page"
+BX.2.2.2.,Publisher,,The page indicates that you do not have premium access
+BX.2.3.,Publisher,Go to your account page (Dashboard -> Settings),
+BX.2.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com/docs/journal-csv",
-BW.2.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
-BW.2.5.,Publisher,"Click the Download link to download the CSV
+BX.2.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
+BX.2.5.,Publisher,"Click the Download link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.2.5.1.,Publisher,,You are prompted to download a CSV file
-BW.2.5.2.,Publisher,,"The file is called ""free.csv"""
-BW.2.6.,Publisher,Download the file,
-BW.2.6.1.,Publisher,,The file is successfully downloaded
-BW.2.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.2.5.1.,Publisher,,You are prompted to download a CSV file
+BX.2.5.2.,Publisher,,"The file is called ""free.csv"""
+BX.2.6.,Publisher,Download the file,
+BX.2.6.1.,Publisher,,The file is successfully downloaded
+BX.2.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.2.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
-BW.2.7.2.,Publisher,,There is no way to access the Public Data Dump file from the page
-BW.2.8.,Publisher,"Go to the journal OAI feed, using the provided link
+BX.2.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
+BX.2.7.2.,Publisher,,There is no way to access the Public Data Dump file from the page
+BX.2.8.,Publisher,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.2.8.1.,Publisher,,Your are shown an XML document with a list of journal records
-BW.2.8.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
-BW.2.9.,Publisher,"Go to the article OAI feed, using the provided link
+BX.2.8.1.,Publisher,,Your are shown an XML document with a list of journal records
+BX.2.8.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
+BX.2.9.,Publisher,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.2.9.1.,Publisher,,Your are shown an XML document with a list of article records
-BW.2.9.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
+BX.2.9.1.,Publisher,,Your are shown an XML document with a list of article records
+BX.2.9.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BW.3,----------,"## Authenticated, free PDD access",----------
+## BX.3,----------,"## Authenticated, free PDD access",----------
 ,,"Setup: If you have not done so already, use the premium testdrive to setup for this test at /testdrive/premium",
-BW.3.1.,Publisher,"Log in as the publisher account ""free_pdd"" as specified by the testdrive result",
-BW.3.1.1.,Publisher,,The navigation bar indicates that you do not have premium access
-BW.3.2.,Publisher,"Click the ""premium"" navigation bar item",
-BW.3.2.1.,Publisher,,"You are taken to the ""premium"" page"
-BW.3.2.2.,Publisher,,The page indicates that you do not have premium access
-BW.3.3.,Publisher,Go to your account page (Dashboard -> Settings),
-BW.3.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.3.1.,Publisher,"Log in as the publisher account ""free_pdd"" as specified by the testdrive result",
+BX.3.1.1.,Publisher,,The navigation bar indicates that you do not have premium access
+BX.3.2.,Publisher,"Click the ""premium"" navigation bar item",
+BX.3.2.1.,Publisher,,"You are taken to the ""premium"" page"
+BX.3.2.2.,Publisher,,The page indicates that you do not have premium access
+BX.3.3.,Publisher,Go to your account page (Dashboard -> Settings),
+BX.3.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com/docs/journal-csv",
-BW.3.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
-BW.3.5.,Publisher,"Click the Download link to download the CSV
+BX.3.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
+BX.3.5.,Publisher,"Click the Download link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.3.5.1.,Publisher,,You are prompted to download a CSV file
-BW.3.5.2.,Publisher,,"The file is called ""free.csv"""
-BW.3.6.,Publisher,Download the file,
-BW.3.6.1.,Publisher,,The file is successfully downloaded
-BW.3.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.3.5.1.,Publisher,,You are prompted to download a CSV file
+BX.3.5.2.,Publisher,,"The file is called ""free.csv"""
+BX.3.6.,Publisher,Download the file,
+BX.3.6.1.,Publisher,,The file is successfully downloaded
+BX.3.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.3.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
-BW.3.7.2.,Publisher,,There is are links to download the Public Data Dump files
-BW.3.7.3.,Publisher,,"The ""last updated"" dates state they are around (slightly less than) 30 days old"
-BW.3.8.,Publisher,"Click the link to download the Article Public Data Dump file
+BX.3.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
+BX.3.7.2.,Publisher,,There is are links to download the Public Data Dump files
+BX.3.7.3.,Publisher,,"The ""last updated"" dates state they are around (slightly less than) 30 days old"
+BX.3.8.,Publisher,"Click the link to download the Article Public Data Dump file
 
 http://testdoaj.cottagelabs.com//public-data-dump/article",
-BW.3.8.1.,Publisher,,You are prompted to download a file
-BW.3.8.2.,Publisher,,"The file is called ""article_free.tar.gz"""
-BW.3.9.,Publisher,Download the file,
-BW.3.9.1.,Publisher,,The file is successfully downloaded
-BW.3.10.,Publisher,"Return to the ""Public Data Dump"" page
+BX.3.8.1.,Publisher,,You are prompted to download a file
+BX.3.8.2.,Publisher,,"The file is called ""article_free.tar.gz"""
+BX.3.9.,Publisher,Download the file,
+BX.3.9.1.,Publisher,,The file is successfully downloaded
+BX.3.10.,Publisher,"Return to the ""Public Data Dump"" page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.3.11.,Publisher,Click the link to download the Journal Public Data Dump file,
-BW.3.11.1.,Publisher,,You are prompted to download a file
-BW.3.11.2.,Publisher,,"The file is called ""journal_free.tar.gz"""
-BW.3.12.,Publisher,Download the file,
-BW.3.12.1.,Publisher,,The file is successfully downloaded
-BW.3.13.,Publisher,"Go to the journal OAI feed, using the provided link
+BX.3.11.,Publisher,Click the link to download the Journal Public Data Dump file,
+BX.3.11.1.,Publisher,,You are prompted to download a file
+BX.3.11.2.,Publisher,,"The file is called ""journal_free.tar.gz"""
+BX.3.12.,Publisher,Download the file,
+BX.3.12.1.,Publisher,,The file is successfully downloaded
+BX.3.13.,Publisher,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.3.13.1.,Publisher,,Your are shown an XML document with a list of journal records
-BW.3.13.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
-BW.3.14.,Publisher,"Go to the article OAI feed, using the provided link
+BX.3.13.1.,Publisher,,Your are shown an XML document with a list of journal records
+BX.3.13.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
+BX.3.14.,Publisher,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.3.14.1.,Publisher,,Your are shown an XML document with a list of article records
-BW.3.14.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
+BX.3.14.1.,Publisher,,Your are shown an XML document with a list of article records
+BX.3.14.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BW.4,----------,"## Authenticated, full Premium access",----------
+## BX.4,----------,"## Authenticated, full Premium access",----------
 ,,"Setup: If you have not done so already, use the premium testdrive to setup for this test at /testdrive/premium",
-BW.4.1.,Publisher,"Log in as the publisher account ""premium"" as specified by the testdrive result",
-BW.4.1.1.,Publisher,,The navigation bar indicates that you have premium access
-BW.4.2.,Publisher,"Click the ""premium"" navigation bar item",
-BW.4.2.1.,Publisher,,"You are taken to the ""premium"" page"
-BW.4.2.2.,Publisher,,The page indicates that you have premium access
-BW.4.3.,Publisher,Go to your account page (Dashboard -> Settings),
-BW.4.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.4.1.,Publisher,"Log in as the publisher account ""premium"" as specified by the testdrive result",
+BX.4.1.1.,Publisher,,The navigation bar indicates that you have premium access
+BX.4.2.,Publisher,"Click the ""premium"" navigation bar item",
+BX.4.2.1.,Publisher,,"You are taken to the ""premium"" page"
+BX.4.2.2.,Publisher,,The page indicates that you have premium access
+BX.4.3.,Publisher,Go to your account page (Dashboard -> Settings),
+BX.4.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com/docs/journal-csv",
-BW.4.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
-BW.4.4.2.,Publisher,,There is a link to download the Journal CSV
-BW.4.4.3.,Publisher,,The CSV record indicates clearly that you have premium access
-BW.4.5.,Publisher,"Click the Download link to download the CSV
+BX.4.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
+BX.4.4.2.,Publisher,,There is a link to download the Journal CSV
+BX.4.4.3.,Publisher,,The CSV record indicates clearly that you have premium access
+BX.4.5.,Publisher,"Click the Download link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.4.5.1.,Publisher,,You are prompted to download a CSV file
-BW.4.5.2.,Publisher,,"The file is called ""premium.csv"""
-BW.4.6.,Publisher,Download the file,
-BW.4.6.1.,Publisher,,The file is successfully downloaded
-BW.4.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.4.5.1.,Publisher,,You are prompted to download a CSV file
+BX.4.5.2.,Publisher,,"The file is called ""premium.csv"""
+BX.4.6.,Publisher,Download the file,
+BX.4.6.1.,Publisher,,The file is successfully downloaded
+BX.4.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.4.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
-BW.4.7.2.,Publisher,,There is are links to download the Public Data Dump files
-BW.4.7.3.,Publisher,,"The ""last updated"" dates state they are new, and that you have premium access"
-BW.4.8.,Publisher,"Click the link to download the Article Public Data Dump file
+BX.4.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
+BX.4.7.2.,Publisher,,There is are links to download the Public Data Dump files
+BX.4.7.3.,Publisher,,"The ""last updated"" dates state they are new, and that you have premium access"
+BX.4.8.,Publisher,"Click the link to download the Article Public Data Dump file
 
 http://testdoaj.cottagelabs.com//public-data-dump/article",
-BW.4.8.1.,Publisher,,You are prompted to download a file
-BW.4.8.2.,Publisher,,"The file is called ""article_premium.tar.gz"""
-BW.4.9.,Publisher,Download the file,
-BW.4.9.1.,Publisher,,The file is successfully downloaded
-BW.4.10.,Publisher,"Return to the ""Public Data Dump"" page
+BX.4.8.1.,Publisher,,You are prompted to download a file
+BX.4.8.2.,Publisher,,"The file is called ""article_premium.tar.gz"""
+BX.4.9.,Publisher,Download the file,
+BX.4.9.1.,Publisher,,The file is successfully downloaded
+BX.4.10.,Publisher,"Return to the ""Public Data Dump"" page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.4.11.,Publisher,Click the link to download the Journal Public Data Dump file,
-BW.4.11.1.,Publisher,,You are prompted to download a file
-BW.4.11.2.,Publisher,,"The file is called ""journal_premium.tar.gz"""
-BW.4.12.,Publisher,Download the file,
-BW.4.12.1.,Publisher,,The file is successfully downloaded
-BW.4.13.,Publisher,"Go to the journal OAI feed, using the provided link
+BX.4.11.,Publisher,Click the link to download the Journal Public Data Dump file,
+BX.4.11.1.,Publisher,,You are prompted to download a file
+BX.4.11.2.,Publisher,,"The file is called ""journal_premium.tar.gz"""
+BX.4.12.,Publisher,Download the file,
+BX.4.12.1.,Publisher,,The file is successfully downloaded
+BX.4.13.,Publisher,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.4.13.1.,Publisher,,Your are shown an XML document with a list of journal records
-BW.4.13.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field well within the last 30 days (there will be a journal created on the date that the testdrive ran)
-BW.4.14.,Publisher,"Go to the article OAI feed, using the provided link
+BX.4.13.1.,Publisher,,Your are shown an XML document with a list of journal records
+BX.4.13.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field well within the last 30 days (there will be a journal created on the date that the testdrive ran)
+BX.4.14.,Publisher,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.4.14.1.,Publisher,,Your are shown an XML document with a list of article records
-BW.4.14.2.,Publisher,,The most recent article (the top one) has a `datestamp` field field well within the last 30 days (there will be an article created on the date that the testdrive ran)
+BX.4.14.1.,Publisher,,Your are shown an XML document with a list of article records
+BX.4.14.2.,Publisher,,The most recent article (the top one) has a `datestamp` field field well within the last 30 days (there will be an article created on the date that the testdrive ran)
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BW.5,----------,"## Authenticated, PDD Premium only",----------
+## BX.5,----------,"## Authenticated, PDD Premium only",----------
 ,,"Setup: If you have not done so already, use the premium testdrive to setup for this test at /testdrive/premium",
-BW.5.1.,Publisher,"Log in as the publisher account ""pdd_premium"" as specified by the testdrive result",
-BW.5.2.,Publisher,"Click the ""premium"" navigation bar item",
-BW.5.3.,Publisher,Go to your account page (Dashboard -> Settings),
-BW.5.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.5.1.,Publisher,"Log in as the publisher account ""pdd_premium"" as specified by the testdrive result",
+BX.5.2.,Publisher,"Click the ""premium"" navigation bar item",
+BX.5.3.,Publisher,Go to your account page (Dashboard -> Settings),
+BX.5.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com/docs/journal-csv",
-BW.5.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
-BW.5.5.,Publisher,"Click the Download link to download the CSV
+BX.5.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
+BX.5.5.,Publisher,"Click the Download link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.5.5.1.,Publisher,,You are prompted to download a CSV file
-BW.5.5.2.,Publisher,,"The file is called ""free.csv"""
-BW.5.6.,Publisher,Download the file,
-BW.5.6.1.,Publisher,,The file is successfully downloaded
-BW.5.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.5.5.1.,Publisher,,You are prompted to download a CSV file
+BX.5.5.2.,Publisher,,"The file is called ""free.csv"""
+BX.5.6.,Publisher,Download the file,
+BX.5.6.1.,Publisher,,The file is successfully downloaded
+BX.5.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.5.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
-BW.5.7.2.,Publisher,,There is are links to download the Public Data Dump files
-BW.5.7.3.,Publisher,,"The ""last updated"" dates state they are new, and that you have premium access"
-BW.5.8.,Publisher,"Click the link to download the Article Public Data Dump file
+BX.5.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
+BX.5.7.2.,Publisher,,There is are links to download the Public Data Dump files
+BX.5.7.3.,Publisher,,"The ""last updated"" dates state they are new, and that you have premium access"
+BX.5.8.,Publisher,"Click the link to download the Article Public Data Dump file
 
 http://testdoaj.cottagelabs.com//public-data-dump/article",
-BW.5.8.1.,Publisher,,You are prompted to download a file
-BW.5.8.2.,Publisher,,"The file is called ""article_premium.tar.gz"""
-BW.5.9.,Publisher,Download the file,
-BW.5.9.1.,Publisher,,The file is successfully downloaded
-BW.5.10.,Publisher,"Return to the ""Public Data Dump"" page
+BX.5.8.1.,Publisher,,You are prompted to download a file
+BX.5.8.2.,Publisher,,"The file is called ""article_premium.tar.gz"""
+BX.5.9.,Publisher,Download the file,
+BX.5.9.1.,Publisher,,The file is successfully downloaded
+BX.5.10.,Publisher,"Return to the ""Public Data Dump"" page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.5.11.,Publisher,Click the link to download the Journal Public Data Dump file,
-BW.5.11.1.,Publisher,,You are prompted to download a file
-BW.5.11.2.,Publisher,,"The file is called ""journal_premium.tar.gz"""
-BW.5.12.,Publisher,Download the file,
-BW.5.12.1.,Publisher,,The file is successfully downloaded
-BW.5.13.,Publisher,"Go to the journal OAI feed, using the provided link
+BX.5.11.,Publisher,Click the link to download the Journal Public Data Dump file,
+BX.5.11.1.,Publisher,,You are prompted to download a file
+BX.5.11.2.,Publisher,,"The file is called ""journal_premium.tar.gz"""
+BX.5.12.,Publisher,Download the file,
+BX.5.12.1.,Publisher,,The file is successfully downloaded
+BX.5.13.,Publisher,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.5.13.1.,Publisher,,Your are shown an XML document with a list of journal records
-BW.5.13.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
-BW.5.14.,Publisher,"Go to the article OAI feed, using the provided link
+BX.5.13.1.,Publisher,,Your are shown an XML document with a list of journal records
+BX.5.13.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
+BX.5.14.,Publisher,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.5.14.1.,Publisher,,Your are shown an XML document with a list of article records
-BW.5.14.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
+BX.5.14.1.,Publisher,,Your are shown an XML document with a list of article records
+BX.5.14.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BW.6,----------,"## Authenticated, OAI Premium only",----------
+## BX.6,----------,"## Authenticated, OAI Premium only",----------
 ,,"Setup: If you have not done so already, use the premium testdrive to setup for this test at /testdrive/premium",
-BW.6.1.,Publisher,"Log in as the publisher account ""pdd_premium"" as specified by the testdrive result",
-BW.6.2.,Publisher,"Click the ""premium"" navigation bar item",
-BW.6.3.,Publisher,Go to your account page (Dashboard -> Settings),
-BW.6.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.6.1.,Publisher,"Log in as the publisher account ""pdd_premium"" as specified by the testdrive result",
+BX.6.2.,Publisher,"Click the ""premium"" navigation bar item",
+BX.6.3.,Publisher,Go to your account page (Dashboard -> Settings),
+BX.6.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com/docs/journal-csv",
-BW.6.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
-BW.6.5.,Publisher,"Click the Download link to download the CSV
+BX.6.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
+BX.6.5.,Publisher,"Click the Download link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.6.5.1.,Publisher,,You are prompted to download a CSV file
-BW.6.5.2.,Publisher,,"The file is called ""free.csv"""
-BW.6.6.,Publisher,Download the file,
-BW.6.6.1.,Publisher,,The file is successfully downloaded
-BW.6.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.6.5.1.,Publisher,,You are prompted to download a CSV file
+BX.6.5.2.,Publisher,,"The file is called ""free.csv"""
+BX.6.6.,Publisher,Download the file,
+BX.6.6.1.,Publisher,,The file is successfully downloaded
+BX.6.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.6.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
-BW.6.7.2.,Publisher,,There is no way to access the Public Data Dump file from the page
-BW.6.8.,Publisher,"Go to the journal OAI feed, using the provided link
+BX.6.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
+BX.6.7.2.,Publisher,,There is no way to access the Public Data Dump file from the page
+BX.6.8.,Publisher,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.6.8.1.,Publisher,,Your are shown an XML document with a list of journal records
-BW.6.8.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field well within the last 30 days (there will be a journal created on the date that the testdrive ran)
-BW.6.9.,Publisher,"Go to the article OAI feed, using the provided link
+BX.6.8.1.,Publisher,,Your are shown an XML document with a list of journal records
+BX.6.8.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field well within the last 30 days (there will be a journal created on the date that the testdrive ran)
+BX.6.9.,Publisher,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.6.9.1.,Publisher,,Your are shown an XML document with a list of article records
-BW.6.9.2.,Publisher,,The most recent article (the top one) has a `datestamp` field field well within the last 30 days (there will be an article created on the date that the testdrive ran)
+BX.6.9.1.,Publisher,,Your are shown an XML document with a list of article records
+BX.6.9.2.,Publisher,,The most recent article (the top one) has a `datestamp` field field well within the last 30 days (there will be an article created on the date that the testdrive ran)
 ----------,----------,----------,----------
 
 ----------,----------,----------,----------
-## BW.7,----------,"## Authenticated, CSV Premium only",----------
+## BX.7,----------,"## Authenticated, CSV Premium only",----------
 ,,"Setup: If you have not done so already, use the premium testdrive to setup for this test at /testdrive/premium",
-BW.7.1.,Publisher,"Log in as the publisher account ""csv_premium"" as specified by the testdrive result",
-BW.7.2.,Publisher,"Click the ""premium"" navigation bar item",
-BW.7.3.,Publisher,Go to your account page (Dashboard -> Settings),
-BW.7.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
+BX.7.1.,Publisher,"Log in as the publisher account ""csv_premium"" as specified by the testdrive result",
+BX.7.2.,Publisher,"Click the ""premium"" navigation bar item",
+BX.7.3.,Publisher,Go to your account page (Dashboard -> Settings),
+BX.7.4.,Publisher,"Go to the 'Journal CSV' page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com/docs/journal-csv",
-BW.7.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
-BW.7.4.2.,Publisher,,There is a link to download the Journal CSV
-BW.7.4.3.,Publisher,,The CSV record indicates clearly that you have premium access
-BW.7.5.,Publisher,"Click the Download link to download the CSV
+BX.7.4.1.,Publisher,,There is a page that offers you documentation and information about the Journal CSV
+BX.7.4.2.,Publisher,,There is a link to download the Journal CSV
+BX.7.4.3.,Publisher,,The CSV record indicates clearly that you have premium access
+BX.7.5.,Publisher,"Click the Download link to download the CSV
 
 http://testdoaj.cottagelabs.com//csv",
-BW.7.5.1.,Publisher,,You are prompted to download a CSV file
-BW.7.5.2.,Publisher,,"The file is called ""premium.csv"""
-BW.7.6.,Publisher,Download the file,
-BW.7.6.1.,Publisher,,The file is successfully downloaded
-BW.7.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
+BX.7.5.1.,Publisher,,You are prompted to download a CSV file
+BX.7.5.2.,Publisher,,"The file is called ""premium.csv"""
+BX.7.6.,Publisher,Download the file,
+BX.7.6.1.,Publisher,,The file is successfully downloaded
+BX.7.7.,Publisher,"Go to the ""Public Data Dump"" page via the Data menu at the top of the home page
 
 http://testdoaj.cottagelabs.com//docs/public-data-dump",
-BW.7.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
-BW.7.7.2.,Publisher,,There is no way to access the Public Data Dump file from the page
-BW.7.8.,Publisher,"Go to the journal OAI feed, using the provided link
+BX.7.7.1.,Publisher,,There is a page that offers you documentation and information about the Public Data Dump
+BX.7.7.2.,Publisher,,There is no way to access the Public Data Dump file from the page
+BX.7.8.,Publisher,"Go to the journal OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai?verb=ListRecords&metadataPrefix=oai_dc",
-BW.7.8.1.,Publisher,,Your are shown an XML document with a list of journal records
-BW.7.8.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
-BW.7.9.,Publisher,"Go to the article OAI feed, using the provided link
+BX.7.8.1.,Publisher,,Your are shown an XML document with a list of journal records
+BX.7.8.2.,Publisher,,The most recent journal (the top one) has a `datestamp` field which is at least 30 days before today
+BX.7.9.,Publisher,"Go to the article OAI feed, using the provided link
 
 http://testdoaj.cottagelabs.com//oai.article?verb=ListRecords&metadataPrefix=oai_dc",
-BW.7.9.1.,Publisher,,Your are shown an XML document with a list of article records
-BW.7.9.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
+BX.7.9.1.,Publisher,,Your are shown an XML document with a list of article records
+BX.7.9.2.,Publisher,,The most recent article (the top one) has a `datestamp` field which is at least 30 days before today
 ----------,----------,----------,----------
 
