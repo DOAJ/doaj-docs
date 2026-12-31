@@ -1,6 +1,6 @@
 # Documentation Index for 4169_account_details
 
-generated 2026-11-30 11:43
+generated 2026-12-31 13:18
 
 ## Functional Tests
 
@@ -8,23 +8,23 @@ generated 2026-11-30 11:43
 
 ## Data Models
 
-* [IncomingAPIApplication](data_models/IncomingAPIApplication)
-* [Journal](data_models/Journal)
 * [OutgoingAPIJournal](data_models/OutgoingAPIJournal)
-* [IncomingAPIArticle](data_models/IncomingAPIArticle)
 * [Application](data_models/Application)
+* [IncomingAPIArticle](data_models/IncomingAPIArticle)
+* [Journal](data_models/Journal)
+* [IncomingAPIApplication](data_models/IncomingAPIApplication)
 
 
 ## Application/Journal Forms
 
+* [Application Admin](forms/application.admin.csv)
 * [Application Associate_Editor](forms/application.associate_editor.csv)
+* [Application Public](forms/application.public.csv)
+* [Application Editor](forms/application.editor.csv)
 * [Journal Associate_Editor](forms/journal.associate_editor.csv)
 * [Journal Admin](forms/journal.admin.csv)
-* [Application Update_Request](forms/application.update_request.csv)
-* [Application Public](forms/application.public.csv)
-* [Application Admin](forms/application.admin.csv)
-* [Application Editor](forms/application.editor.csv)
-* [Journal Editor](forms/journal.editor.csv)
 * [Journal Bulk_Edit](forms/journal.bulk_edit.csv)
+* [Application Update_Request](forms/application.update_request.csv)
+* [Journal Editor](forms/journal.editor.csv)
 
 
